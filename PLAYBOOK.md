@@ -1,0 +1,71 @@
+# Playbook: how the good ones were made (read this first, whatever model is running)
+
+Written 31 Dec 2026 from the review records of fables 1-9. Follow it literally; do not re-invent steps.
+Owner: Saurabh. Channel: Chhoti Kahani Badi Seekh (UC4MccbSTnyuvTi51BUdoCfg). Budget Rs 0.
+
+## Owner's rules (latest wins)
+- 31 Dec 2026: upload new videos as PRIVATE, then make them PUBLIC yourself. He reviews in the chat; do not wait.
+  So: send every finished video in the chat BEFORE it goes public, and only publish what passed review.
+- The FULL film comes first, its Short after it (the Short is the teaser). Link the Short to the film
+  (Studio > Short > Related video) and name the film in the description.
+- One publish a day per type, not a batch. Instagram: one Reel a day, account chhotikahani.badiseekh1 only.
+- Audience "not made for kids" (his decision); so never write "kids", "bachchon", "for children" anywhere.
+- Never touch Epic Bharat's channel or Instagram from this work. No payments. No passwords or keys.
+- Use the PUBLIC repo's workflows (free minutes), not the private repo's.
+
+## Which model of working gave the best results
+Best Short so far: fable 9 (doves): no angle under 77, final scores 80-88. Why it worked:
+1. A flock or a pair plus one clearly different leader. Text-only prompts hold such groups; one hero animal drifts.
+2. A visible, physical turning point (birds lift the net) used as the hook AND the loop at the end.
+3. Punch-ins on long shots, no shot over about 5 s in a Short, captions kept off faces.
+
+## Script
+- Real plot beats only; every action has a reason; if the king warns and then joins in, say why.
+- 14-18 Hindi words per 8 s clip (2.6 words a second). One idea per line. Dialogue beats narration.
+- Cheap first: have the SCRIPT and the PROMPTS reviewed by two cold reviewers before spending any clip.
+  On the first film they found 10 script faults and 11 prompt faults for free.
+
+## Prompts (one isolated 8 s clip; the model remembers nothing)
+- Same character words in every prompt, copied, never paraphrased. Say "pure snow-white, white head and white body".
+- ONE action per clip. Two actions = one of them is lost.
+- Name the light in every prompt and keep it per location. Name the place with the same words each time.
+- Nets and ropes: never near trees, never "carrying/hanging": it becomes a rope bridge or a noose. Say "bare open
+  ground, no trees" and "net lying flat on top of their backs like a blanket".
+- Colour changes (blue jackal): "solid ... all over including face, muzzle, chest and belly".
+- A character hanging by the mouth: Extend a clip where he already does it.
+- One hero animal: make scene 2 first, take a clean full-body frame as reference for the others (waits about 2x).
+  Or describe the look tightly ("cute cartoon ... big round expressive eyes"), check two clips, then go on.
+- Never use a reference frame without the character in it.
+- Ends with: natural ambient sounds only, no speech/narration/music/text/subtitles/logo/watermark. "No people" unless needed.
+- Avoid film look-alikes: lions "realistic-proportioned Asiatic lion"; no named studios or styles.
+
+## Queue
+- One job at a time; 100 a day; resets 05:30 IST. Night (23:00-10:00) is fast, 13:00-23:00 is slow (30-60 min).
+- tools/queue_runner.js in the generator tab keeps it busy without anyone watching. Look at every clip before use.
+- Close the "Upgrade your videos" pop-up if it covers the button. If any human check appears: stop, tell the owner.
+
+## Edit
+- Films: tools/film.py (per-line voices with exact word timings; captions, ducking, title, end card are automatic;
+  cut.json only for trims, zooms and split shots). Shorts: shorts/fable9/assemble.py is the pattern.
+- Cold open on the strongest shot with a question. No title card before it.
+- Trim the first 0.3-1 s of clips; cut before any morph; break shots over 5 s (Short) or 8 s (film) with a punch-in.
+- "He is free" must be said over a picture where he IS free. Check each line against its picture.
+- Sound in its own pass, never in the picture encode. -15 LUFS, peak <= -2 dBFS, no digital silence, hook not silent.
+- Captions: Poppins, letter spacing 0. Shorts: MarginV 520 or higher; bottom 25% and right edge belong to YouTube.
+
+## Review (always independent agents that did not make it)
+Story with sound off; consistency; captions and audio (measured); hook and pacing; fidelity + policy + packaging.
+Pass 75 for Shorts, 80 for films. Fix, then re-review only the failed angles, at most 3 rounds; then either publish
+with the leftovers written down in REVIEW.md, or regenerate the clip. Never call something passed that was not re-checked.
+Typical failures: the hero changes look between clips; hook does not show the event; one shot too long; caption late
+after a pause; caption on a face; picture contradicts the line.
+
+## Packaging
+- Title: Hindi question + Roman search phrase, under 100 characters; #shorts only on Shorts. Max 5 hashtags.
+- Description: teaser, seekh, Hindi + Roman story name, source credit, "AI-assisted animation and narration."
+- Instagram caption: line 1 "<Hindi naam> की कहानी | <Roman> Ki Kahani", 4 hashtags with a real #.
+- Make different films LOOK different (place, light, structure, hook type): YouTube's rules name templated AI content.
+
+## Upload
+See RUNBOOK in the private repo (shorts/RUNBOOK.md) "Uploading ... built-in browser": Studio takes a file fetched
+inside the page from this public repo. Works; the custom thumbnail input did not take on 31 Dec.
