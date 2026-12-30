@@ -44,7 +44,7 @@
         const n = newest();
         if (n && n !== Q.cur.last) { Q.results[Q.cur.id] = n; Q.log.push([Q.cur.id, Q.cur.at, Q.cur.ahead, now()]); Q.cur = null; Q.fails = 0; }
         else if (/fail|error/i.test(status()) || Date.now() - (Q.cur.ms || 0) > 5.4e6) { Q.log.push([Q.cur.id, Q.cur.at, Q.cur.ahead, 'FAILED ' + status()]); if (Q.cur.item && !Q.cur.item.again) { Q.cur.item.again = 1; Q.items.unshift(Q.cur.item); } Q.cur = null; }
-        else { Q.wait = (Q.wait || 0) + 1; if (Q.wait < 8) return; Q.wait = 0; Q.log.push([Q.cur.id, Q.cur.at, Q.cur.ahead, 'NO NEW CLIP ' + status()]); if (Q.cur.item && !Q.cur.item.again) { Q.cur.item.again = 1; Q.items.unshift(Q.cur.item); } Q.cur = null; }
+        else { Q.wait = (Q.wait || 0) + 1; if (Q.wait < 20) return; Q.wait = 0; Q.log.push([Q.cur.id, Q.cur.at, Q.cur.ahead, 'NO NEW CLIP ' + status()]); if (Q.cur.item && !Q.cur.item.again) { Q.cur.item.again = 1; Q.items.unshift(Q.cur.item); } Q.cur = null; }
         save();
       }
       if (!Q.items.length) return;
@@ -55,7 +55,7 @@
       save();
     } finally { Q.busy = false; }
   }
-  Q.timer = setInterval(tick, 10000);
+  Q.timer = setInterval(tick, 4000);
   Q.info = () => JSON.stringify({ t: now(), left: left(), btn: btn()?.innerText.trim(), st: status(), cur: Q.cur && [Q.cur.id, Q.cur.at, Q.cur.ahead], todo: Q.items.map(i => i.id).join(','), err: Q.err, stop: Q.stop, log: Q.log.slice(-8), res: Object.fromEntries(Object.entries(Q.results).map(([k, v]) => [k, v.split('/').pop()])) });
   return 'runner on';
 })()
