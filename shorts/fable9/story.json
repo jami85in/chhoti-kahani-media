@@ -1,0 +1,47 @@
+{
+ "slug": "fable9",
+ "title": "कबूतर और जाल (एकता में बल)",
+ "source": "The doves and the hunter's net: Hitopadesha (Mitralabha) / Panchatantra (Mitra-samprapti), public domain",
+ "voice": "hi-IN-MadhurNeural",
+ "style": "Vertical 9:16 video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. ",
+ "end": " Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+ "hook_idea": "cold open on the flock lifting the net into the sky: 'जाल में फँसे कबूतर उड़ कैसे गए?'",
+ "scenes": [
+  {
+   "id": 1,
+   "say": "कबूतरों का एक झुंड आसमान में उड़ रहा था। नीचे ज़मीन पर उन्हें चावल के दाने दिखे।",
+   "show": "A flock of eight plump grey rock doves led by one pure white dove flies across a bright morning sky above a green Indian forest clearing; below on the ground, white rice grains are scattered on a patch of bare earth. The doves look down. No people.",
+   "prompt": "Vertical 9:16 video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. A flock of eight plump grey rock doves led by one pure white dove flies across a bright morning sky above a green Indian forest clearing; below on the ground, white rice grains are scattered on a patch of bare earth. The doves look down. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 2,
+   "say": "उनका राजा बोला: रुको, यहाँ कुछ गड़बड़ है! पर भूखे कबूतर नीचे उतर गए।",
+   "show": "The same flock as in <Image 1>: a flock of eight plump grey rock doves led by one pure white dove lands on the bare earth of the forest clearing and the grey doves eagerly peck at scattered white rice grains, while the white dove stands apart looking around warily. No people.",
+   "prompt": "Vertical 9:16 video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. The same flock as in <Image 1>: a flock of eight plump grey rock doves led by one pure white dove lands on the bare earth of the forest clearing and the grey doves eagerly peck at scattered white rice grains, while the white dove stands apart looking around warily. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 3,
+   "say": "तभी उन पर एक जाल आ गिरा! सारे कबूतर उसमें फँस गए।",
+   "show": "The same doves as in <Image 1> on the forest clearing: a wide flat brown rope net drops flat over the whole flock on the ground; the grey doves and the white dove flutter in surprise under the net lying over them. No people.",
+   "prompt": "Vertical 9:16 video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. The same doves as in <Image 1> on the forest clearing: a wide flat brown rope net drops flat over the whole flock on the ground; the grey doves and the white dove flutter in surprise under the net lying over them. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 4,
+   "say": "राजा ने कहा: घबराओ मत। सब एक साथ ज़ोर लगाओ, और उड़ो!",
+   "show": "Close shot of the same doves as in <Image 1> under the flat brown rope net on the ground: the pure white dove stands tall in the middle and spreads his wings, and the grey doves around him turn to look at him and get ready. No people.",
+   "prompt": "Vertical 9:16 video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot of the same doves as in <Image 1> under the flat brown rope net on the ground: the pure white dove stands tall in the middle and spreads his wings, and the grey doves around him turn to look at him and get ready. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 5,
+   "say": "सबने एक साथ पंख फड़फड़ाए, और पूरा जाल लेकर आसमान में उड़ गए!",
+   "show": "The same doves as in <Image 1>: all the grey doves and the white dove flap their wings together and lift the whole flat brown rope net off the ground, flying up into the blue sky above the forest carrying the net between them. No people.",
+   "prompt": "Vertical 9:16 video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. The same doves as in <Image 1>: all the grey doves and the white dove flap their wings together and lift the whole flat brown rope net off the ground, flying up into the blue sky above the forest carrying the net between them. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 6,
+   "say": "उनके दोस्त चूहे ने जाल काट दिया, और सब आज़ाद हो गए। सीख: एकता में ही बल है।",
+   "show": "On a grassy hill near a small burrow, the same doves as in <Image 1> sit under the brown rope net while a small friendly brown mouse gnaws through the ropes; the net falls open and the grey doves and the white dove hop out free and flutter happily. No people.",
+   "prompt": "Vertical 9:16 video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. On a grassy hill near a small burrow, the same doves as in <Image 1> sit under the brown rope net while a small friendly brown mouse gnaws through the ropes; the net falls open and the grey doves and the white dove hop out free and flutter happily. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  }
+ ]
+}
