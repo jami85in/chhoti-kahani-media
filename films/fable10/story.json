@@ -24,8 +24,8 @@
  },
  "hook": {
   "who": "narrator",
-  "say": "मीठे अंगूर सामने थे... फिर लोमड़ी ने उन्हें खट्टा क्यों कहा?",
-  "scene": 10
+  "say": "लोमड़ी ने अंगूर चखे ही नहीं... फिर उन्हें खट्टा क्यों कहा?",
+  "scene": 9
  },
  "scenes": [
   {
@@ -37,50 +37,40 @@
      "say": "अंगूरों के एक हरे-भरे बाग़ के पास, एक लोमड़ी रहती थी।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Bright morning: a cute cartoon orange-red fox with big round expressive eyes, a fluffy white chest, a white tail tip and black legs stands on a small grassy hill and looks out over the long green rows of an Indian vineyard. The camera slowly moves closer. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Bright morning: a cute cartoon orange-red fox with big round amber eyes, a small slim body, natural four-legged fox shape, a fluffy white chest, a white tail tip and black legs stands on a small grassy hill and looks out over the long green rows of an Indian vineyard. The camera slowly moves closer. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 2,
    "lines": [
     {
      "who": "fox",
-     "say": "इस पूरे जंगल में मुझसे चालाक कोई नहीं!"
+     "say": "मैं जो चाहूँ, वह पाकर ही रहती हूँ!"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot on a small grassy hill in bright morning light: a cute cartoon orange-red fox with big round expressive eyes, a fluffy white chest, a white tail tip and black legs lifts her chin, puffs out her white chest and smiles proudly. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot on a small grassy hill in bright morning light: a cute cartoon orange-red fox with big round amber eyes, a small slim body, natural four-legged fox shape, a fluffy white chest, a white tail tip and black legs lifts her chin, puffs out her white chest and smiles proudly. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 3,
    "lines": [
     {
      "who": "narrator",
-     "say": "पर उस दिन, सुबह से उसे खाने को कुछ नहीं मिला था।"
+     "say": "पर सुबह से उसे कुछ नहीं मिला था, और पेट में चूहे दौड़ रहे थे।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Hot midday sun: a cute cartoon orange-red fox with big round expressive eyes, a fluffy white chest, a white tail tip and black legs walks slowly along a dusty path beside a green Indian vineyard, head low, tired and hungry. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Hot midday sun: a cute cartoon orange-red fox with big round amber eyes, a small slim body, natural four-legged fox shape, a fluffy white chest, a white tail tip and black legs walks slowly along a dusty path beside a green Indian vineyard, head low, tired and hungry. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 4,
-   "lines": [
-    {
-     "who": "fox",
-     "say": "हाय! पेट में चूहे दौड़ रहे हैं!"
-    }
-   ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot on a dusty vineyard path in hot midday sun: a cute cartoon orange-red fox with big round expressive eyes, a fluffy white chest, a white tail tip and black legs sits down, looks at her own belly with drooping ears and a sad hungry face. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
-  },
-  {
-   "id": 5,
    "lines": [
     {
      "who": "narrator",
      "say": "तभी हवा के साथ एक मीठी ख़ुशबू आई।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot beside a green vineyard in midday sun: a cute cartoon orange-red fox with big round expressive eyes, a fluffy white chest, a white tail tip and black legs suddenly lifts her nose, sniffs the air, and her eyes open wide with joy. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot beside a green vineyard in midday sun: a cute cartoon orange-red fox with big round amber eyes, a small slim body, natural four-legged fox shape, a fluffy white chest, a white tail tip and black legs suddenly lifts her nose, sniffs the air, and her eyes open wide with joy. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
-   "id": 6,
+   "id": 5,
    "chapter": "ऊँचे अंगूर",
    "lines": [
     {
@@ -88,40 +78,40 @@
      "say": "ऊँची बेल पर, पके हुए अंगूरों का बड़ा-सा गुच्छा लटक रहा था।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Low angle in bright midday sun: one big bunch of ripe purple grapes hangs very high from a tall wooden vine trellis in a green Indian vineyard, gently swinging, sunlight shining through the leaves. No animals. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Low angle in bright midday sun: one big bunch of ripe purple grapes hangs very high from a very tall vine trellis of two brown wooden posts and one top beam in a green Indian vineyard, four times the fox's height, gently swinging, sunlight shining through the leaves. No animals. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
-   "id": 7,
+   "id": 6,
    "lines": [
     {
      "who": "fox",
      "say": "वाह! आज तो दावत होगी!"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. In bright midday sun a cute cartoon orange-red fox with big round expressive eyes, a fluffy white chest, a white tail tip and black legs stands on the ground under a tall wooden vine trellis in a green Indian vineyard, looks up and licks her lips; one big bunch of purple grapes hanging very high from the trellis, far above her reach. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. In bright midday sun a cute cartoon orange-red fox with big round amber eyes, a small slim body, natural four-legged fox shape, a fluffy white chest, a white tail tip and black legs stands on the ground under a very tall vine trellis of two brown wooden posts and one top beam in a green Indian vineyard, four times the fox's height, looks up and licks her lips; one bunch of purple grapes hangs at the very top edge of the frame, with wide empty sky between. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
-   "id": 8,
+   "id": 7,
    "lines": [
     {
      "who": "narrator",
      "say": "लोमड़ी ने पूरी ताक़त से छलाँग लगाई... पर अंगूर बहुत ऊँचे थे।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Wide side view in bright midday sun: a cute cartoon orange-red fox with big round expressive eyes, a fluffy white chest, a white tail tip and black legs jumps up from the ground under a tall wooden vine trellis in a green Indian vineyard and lands back on the ground; one big bunch of purple grapes hanging very high from the trellis, far above her reach, she never touches them. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Wide side view in bright midday sun: a cute cartoon orange-red fox with big round amber eyes, a small slim body, natural four-legged fox shape, a fluffy white chest, a white tail tip and black legs leaps once below a very tall vine trellis of two brown wooden posts and one top beam in a green Indian vineyard, four times the fox's height, small in the lower third of the frame; one bunch of purple grapes hangs at the very top edge of the frame, with wide empty sky between. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
-   "id": 9,
+   "id": 8,
    "lines": [
     {
      "who": "narrator",
      "say": "दूसरी बार वह दूर से दौड़कर आई, और फिसलकर धूल में जा गिरी।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Wide side view in bright midday sun: a cute cartoon orange-red fox with big round expressive eyes, a fluffy white chest, a white tail tip and black legs runs fast along a dusty vineyard path, slips and slides on her belly through a cloud of dust. No grapes. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Low front view in bright midday sun: a cute cartoon orange-red fox with big round amber eyes, a small slim body, natural four-legged fox shape, a fluffy white chest, a white tail tip and black legs slides on her belly along a dusty vineyard path in a cloud of dust. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
-   "id": 10,
+   "id": 9,
    "lines": [
     {
      "who": "narrator",
@@ -132,20 +122,20 @@
      "say": "बस... थोड़ा-सा और!"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Side view in bright midday sun: a cute cartoon orange-red fox with big round expressive eyes, a fluffy white chest, a white tail tip and black legs stands on her hind legs on top of a round grey rock under a tall wooden vine trellis in a green Indian vineyard, wobbling and stretching her front paws up; one big bunch of purple grapes hanging very high from the trellis, far above her reach, a wide empty gap between her paws and the grapes. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Wide side view in bright midday sun: a cute cartoon orange-red fox with big round amber eyes, a small slim body, natural four-legged fox shape, a fluffy white chest, a white tail tip and black legs stands on her hind legs on top of a round grey rock below a very tall vine trellis of two brown wooden posts and one top beam in a green Indian vineyard, four times the fox's height, wobbling, small in the lower third of the frame, front paws reaching only halfway up the posts; one bunch of purple grapes hangs at the very top edge of the frame, with wide empty sky between. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
-   "id": 11,
+   "id": 10,
    "lines": [
     {
      "who": "narrator",
-     "say": "पत्थर लुढ़का, और लोमड़ी धम्म से नीचे!"
+     "say": "पत्थर लुढ़का, और लोमड़ी धड़ाम से नीचे आ गिरी!"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. In bright midday sun a cute cartoon orange-red fox with big round expressive eyes, a fluffy white chest, a white tail tip and black legs sits dazed on dusty ground in a green vineyard, legs spread, blinking and shaking her head, while a round grey rock slowly rolls away beside her. No grapes. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. In bright midday sun a cute cartoon orange-red fox with big round amber eyes, a small slim body, natural four-legged fox shape, a fluffy white chest, a white tail tip and black legs sits dazed on dusty ground in a green vineyard, legs spread, while a round grey rock slowly rolls away beside her. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
-   "id": 12,
+   "id": 11,
    "chapter": "गिलहरी की बात",
    "lines": [
     {
@@ -153,71 +143,61 @@
      "say": "ऊपर बैठी एक नन्ही गिलहरी यह सब देख रही थी।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot in warm afternoon light: a tiny brown Indian palm squirrel with three pale stripes on its back and a bushy tail sits on top of a wooden vine trellis among green leaves, looks down and tilts its head curiously. No fox. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Low wide shot looking up from the ground in warm afternoon light: a tiny brown Indian palm squirrel with three pale stripes on its back and a bushy tail sits on the top beam of a very tall wooden vine trellis among green leaves, looks down and tilts its head curiously. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
-   "id": 13,
+   "id": 12,
    "lines": [
     {
      "who": "squirrel",
-     "say": "लोमड़ी दीदी, मैं ऊपर से तोड़ दूँ?"
+     "say": "लोमड़ी दीदी, मैं अंगूर नीचे गिरा दूँ?"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot in warm afternoon light: a tiny brown Indian palm squirrel with three pale stripes on its back and a bushy tail leans down from the wooden top of a vine trellis with a friendly smile and waves one little paw. No fox. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot in warm afternoon light: a tiny brown Indian palm squirrel with three pale stripes on its back and a bushy tail leans down from the wooden top beam of a vine trellis with a friendly smile and waves one little paw. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
-   "id": 14,
+   "id": 13,
    "lines": [
     {
      "who": "fox",
      "say": "मुझे किसी की मदद नहीं चाहिए!"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot in warm afternoon light in a green vineyard: a cute cartoon orange-red fox with big round expressive eyes, a fluffy white chest, a white tail tip and black legs turns her head away with closed eyes and a proud, stubborn face, nose in the air. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot in warm afternoon light in a green vineyard: a cute cartoon orange-red fox with big round amber eyes, a small slim body, natural four-legged fox shape, a fluffy white chest, a white tail tip and black legs turns her head away with closed eyes and a proud, stubborn face, nose in the air. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
-   "id": 15,
+   "id": 14,
    "lines": [
     {
      "who": "narrator",
-     "say": "वह फिर कूदी, और फिर कूदी। पर अंगूर हाथ नहीं आए।"
+     "say": "वह बार-बार कूदी, और थककर चूर हो गई। पर हार माने कैसे?"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Front view in warm late afternoon light: a cute cartoon orange-red fox with big round expressive eyes, a fluffy white chest, a white tail tip and black legs hops up and down on the ground under a tall wooden vine trellis in a green Indian vineyard, tired and panting; one big bunch of purple grapes hanging very high from the trellis, far above her reach, she never touches them. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Warm late afternoon light, seen from high above: a cute cartoon orange-red fox with big round amber eyes, a small slim body, natural four-legged fox shape, a fluffy white chest, a white tail tip and black legs lies flat on her belly on bare dusty ground, tongue out, exhausted, breathing hard. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 15,
+   "chapter": "अंगूर खट्टे हैं!",
+   "lines": [
+    {
+     "who": "fox",
+     "say": "रहने दो! ये अंगूर तो खट्टे हैं! मुझे चाहिए ही नहीं।"
+    }
+   ],
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot in warm late afternoon light in front of green vine leaves: a cute cartoon orange-red fox with big round amber eyes, a small slim body, natural four-legged fox shape, a fluffy white chest, a white tail tip and black legs sits with her mouth closed, wrinkling her nose in a sulky, disgusted face. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 16,
    "lines": [
     {
      "who": "narrator",
-     "say": "अब वह थककर चूर थी। पर हार मानना उसे मंज़ूर नहीं था।"
+     "say": "वह मुँह फुलाकर चल दी। पर बात यहीं ख़त्म नहीं हुई।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Warm late afternoon light: a cute cartoon orange-red fox with big round expressive eyes, a fluffy white chest, a white tail tip and black legs lies flat on her belly on the dusty ground under a tall wooden vine trellis in a green Indian vineyard, tongue out, looking up with only her eyes; one big bunch of purple grapes hanging very high from the trellis, far above her reach. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Seen from behind in orange evening light: a cute cartoon orange-red fox with big round amber eyes, a small slim body, natural four-legged fox shape, a fluffy white chest, a white tail tip and black legs walks away along a dusty path between two rows of green vines, nose in the air, tail swinging. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 17,
-   "chapter": "अंगूर खट्टे हैं!",
-   "lines": [
-    {
-     "who": "fox",
-     "say": "हुँह! ये अंगूर तो खट्टे हैं! मुझे चाहिए ही नहीं।"
-    }
-   ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot in warm late afternoon light under a vine trellis: a cute cartoon orange-red fox with big round expressive eyes, a fluffy white chest, a white tail tip and black legs sits up, makes a sulky, disgusted face, as if tasting something sour, and turns her head away. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
-  },
-  {
-   "id": 18,
-   "lines": [
-    {
-     "who": "narrator",
-     "say": "और वह मुँह फुलाकर वहाँ से चल दी।"
-    }
-   ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Seen from behind in orange evening light: a cute cartoon orange-red fox with big round expressive eyes, a fluffy white chest, a white tail tip and black legs walks away along a dusty path between two rows of green vines, nose in the air, tail swinging. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
-  },
-  {
-   "id": 19,
    "lines": [
     {
      "who": "narrator",
@@ -228,41 +208,35 @@
      "say": "अरे! ये तो शहद जैसे मीठे हैं!"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot in orange evening light: a tiny brown Indian palm squirrel with three pale stripes on its back and a bushy tail sits on top of a wooden vine trellis among green leaves, holds one purple grape in both paws, nibbles it and beams with delight. No fox. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot in orange evening light: a tiny brown Indian palm squirrel with three pale stripes on its back and a bushy tail sits on the wooden top beam of a vine trellis among green leaves, holds one purple grape in both paws, nibbles it and beams with delight. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
-   "id": 20,
+   "id": 18,
    "lines": [
     {
      "who": "narrator",
      "say": "लोमड़ी ने सुन लिया। पर वह पीछे नहीं मुड़ी।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Front view in orange evening light: a cute cartoon orange-red fox with big round expressive eyes, a fluffy white chest, a white tail tip and black legs walks towards the camera on a dusty vineyard path, one ear turns back to listen, her proud face slowly becomes sad. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Front view in orange evening light: a cute cartoon orange-red fox with big round amber eyes, a small slim body, natural four-legged fox shape, a fluffy white chest, a white tail tip and black legs walks slowly towards the camera on a dusty vineyard path, one ear turned backwards, eyes sad. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
-   "id": 21,
+   "id": 19,
    "chapter": "रात और सुबह",
    "lines": [
     {
      "who": "narrator",
-     "say": "उस रात भूखे पेट, उसे नींद नहीं आई।"
-    }
-   ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Blue moonlit night: a cute cartoon orange-red fox with big round expressive eyes, a fluffy white chest, a white tail tip and black legs lies curled up in a small earthen den under tree roots, awake, looking out at the full moon. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
-  },
-  {
-   "id": 22,
-   "lines": [
+     "say": "उस रात उसे नींद नहीं आई।"
+    },
     {
      "who": "fox",
-     "say": "शायद... वे मीठे ही थे।"
+     "say": "शायद... वो अंगूर मीठे ही थे।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot in blue moonlight inside a small earthen den: a cute cartoon orange-red fox with big round expressive eyes, a fluffy white chest, a white tail tip and black legs rests her chin on her front paws, sighs softly and lowers her eyes. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, cool blue moonlight. Cool blue moonlight: a cute cartoon orange-red fox with big round amber eyes, a small slim body, natural four-legged fox shape, a fluffy white chest, a white tail tip and black legs lies curled up awake in a small earthen den under tree roots, chin on her front paws, eyes open and sad, a full moon outside. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
-   "id": 23,
+   "id": 20,
    "lines": [
     {
      "who": "narrator",
@@ -270,20 +244,34 @@
     },
     {
      "who": "fox",
-     "say": "गिलहरी बहन... मेरी मदद करोगी?"
+     "say": "गिलहरी बहन... मैंने झूठ कहा था। मदद करोगी?"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Soft pink dawn light: a cute cartoon orange-red fox with big round expressive eyes, a fluffy white chest, a white tail tip and black legs stands on the ground under a tall wooden vine trellis in a green Indian vineyard, looks up shyly with a small smile and lowered ears. A tiny brown squirrel sits on top of the trellis and looks down at her. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Soft pink dawn light: a cute cartoon orange-red fox with big round amber eyes, a small slim body, natural four-legged fox shape, a fluffy white chest, a white tail tip and black legs stands on the ground below a very tall vine trellis of two brown wooden posts and one top beam in a green Indian vineyard, four times the fox's height, looks up shyly with a small smile and lowered ears. A tiny brown Indian palm squirrel with three pale stripes on its back and a bushy tail sits on the top beam and looks down at her. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
-   "id": 24,
+   "id": 21,
+   "lines": [
+    {
+     "who": "squirrel",
+     "say": "लो दीदी, चखो!"
+    },
+    {
+     "who": "fox",
+     "say": "सच में... कितने मीठे हैं!"
+    }
+   ],
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot in soft pink dawn light on green grass: a cute cartoon orange-red fox with big round amber eyes, a small slim body, natural four-legged fox shape, a fluffy white chest, a white tail tip and black legs chews happily with closed eyes and a blissful smile, a big bunch of purple grapes lying on the grass in front of her paws. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 22,
    "lines": [
     {
      "who": "narrator",
-     "say": "सीख: जो चीज़ न मिले, उसे बुरा कहना आसान है। मदद माँगना समझदारी है।"
+     "say": "सीख: जो चीज़ हाथ न आए, उसे खट्टा कह देने से सच नहीं बदलता।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Golden sunrise: a cute cartoon orange-red fox with big round expressive eyes, a fluffy white chest, a white tail tip and black legs and a tiny brown Indian palm squirrel with three pale stripes on its back and a bushy tail sit side by side on green grass in front of a vineyard, a bunch of purple grapes on the grass between them, both smiling. The camera slowly moves back. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Golden sunrise: a cute cartoon orange-red fox with big round amber eyes, a small slim body, natural four-legged fox shape, a fluffy white chest, a white tail tip and black legs and a tiny brown Indian palm squirrel with three pale stripes on its back and a bushy tail sit side by side on green grass in front of a vineyard, the squirrel only as tall as the fox's front leg, a bunch of purple grapes on the grass between them, both smiling. The camera slowly moves back. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   }
  ]
 }
