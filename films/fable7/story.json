@@ -18,8 +18,8 @@
   },
   "tortoise": {
    "voice": "hi-IN-MadhurNeural",
-   "rate": "-10%",
-   "pitch": "-10Hz"
+   "rate": "-16%",
+   "pitch": "-22Hz"
   },
   "owl": {
    "voice": "hi-IN-MadhurNeural",
@@ -29,7 +29,7 @@
  },
  "hook": {
   "who": "narrator",
-  "say": "सबसे तेज़ खरगोश... सबसे धीमे कछुए से कैसे हार गया?",
+  "say": "सोता हुआ खरगोश... और पास से गुज़रता कछुआ। जगाए, या चुपचाप निकल जाए?",
   "scene": 18
  },
  "scenes": [
@@ -39,7 +39,7 @@
    "lines": [
     {
      "who": "narrator",
-     "say": "हरी पहाड़ियों के बीच एक खरगोश रहता था। दौड़ने में उसका कोई जवाब नहीं था।"
+     "say": "यह खरगोश हवा से बातें करता था। और यह बात सबको बताता भी था।"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Wide tracking shot in clear morning light: a lean sandy-brown cartoon hare with very long ears, big brown eyes, a white tail and a small red scarf around his neck runs very fast along a narrow dirt path through bright green rolling hills after the monsoon. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
@@ -59,7 +59,7 @@
    "lines": [
     {
      "who": "narrator",
-     "say": "वहीं रहता था एक कछुआ, जो हर काम आराम से करता था।"
+     "say": "और यह कछुआ... इसे कहीं पहुँचने की जल्दी ही नहीं थी।"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Low side view in clear morning light: a small cute 3D cartoon tortoise with a big round head, big round expressive black eyes, a friendly smile, smooth olive-green skin and a domed dark-brown shell walks slowly and calmly through green grass with small yellow flowers. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
@@ -79,7 +79,7 @@
    "lines": [
     {
      "who": "tortoise",
-     "say": "तो दौड़ लगा लो। उस पहाड़ी वाले आम के पेड़ तक!"
+     "say": "तो मुझसे दौड़ लगा लो। उस पहाड़ी वाले आम के पेड़ तक!"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Close shot in clear morning light: a small cute 3D cartoon tortoise with a big round head, big round expressive black eyes, a friendly smile, smooth olive-green skin and a domed dark-brown shell looks up with a calm, confident smile, one big mango tree on a distant hilltop behind him. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
@@ -110,7 +110,7 @@
    "lines": [
     {
      "who": "owl",
-     "say": "तैयार... एक... दो... तीन!"
+     "say": "सब तैयार? तो... दौड़ो!"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Close shot in misty early morning light: a plump brown cartoon owl with big yellow eyes sits on a low branch and raises one wing high. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
@@ -153,7 +153,7 @@
      "say": "आधे रास्ते पर उसने मुड़कर देखा। दूर-दूर तक कोई नहीं!"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Seen from behind in bright late morning light: a lean sandy-brown cartoon hare with very long ears, a white tail and a small red scarf stands on top of a green hill and looks down at a long empty dirt path winding far below. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Seen from behind in bright morning light: a lean sandy-brown cartoon hare with very long ears, a white tail and a small red scarf stands on top of a green hill and looks down at a long empty dirt path winding far below. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 13,
@@ -163,7 +163,7 @@
      "say": "कछुआ तो शाम तक आएगा। थोड़ी देर सो लेता हूँ।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Medium shot in bright late morning light: a lean sandy-brown cartoon hare with very long ears, big brown eyes, a white tail and a small red scarf around his neck sits under a big old banyan tree beside a dirt path, stretches his arms and yawns widely. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Medium shot in bright morning light: a lean sandy-brown cartoon hare with very long ears, big brown eyes, a white tail and a small red scarf around his neck sits under a big old banyan tree beside a dirt path, stretches his arms and yawns widely. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 14,
@@ -205,7 +205,7 @@
    "lines": [
     {
      "who": "narrator",
-     "say": "तेज़ धूप में पत्थर तप रहे थे। पर कछुआ चलता रहा।"
+     "say": "दोपहर ढलने लगी। और कछुआ अभी आधे रास्ते भी नहीं पहुँचा था!"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. High shot from above in hot afternoon sun: a small cute 3D cartoon tortoise with a big round head, big round expressive black eyes, a friendly smile, smooth olive-green skin and a domed dark-brown shell walks alone along a winding dirt path over green hills with pale sunbaked rocks. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
@@ -215,7 +215,7 @@
    "lines": [
     {
      "who": "narrator",
-     "say": "आगे पेड़ के नीचे खरगोश अब भी सो रहा था। कछुआ चुपचाप निकल गया।"
+     "say": "पेड़ के नीचे खरगोश सो रहा था। कछुए ने सोचा... जगा दूँ?"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Wide side view in warm afternoon light: a lean sandy-brown cartoon hare with very long ears, big brown eyes, a white tail and a small red scarf around his neck sleeps under a big old banyan tree beside a dirt path, while a small cute 3D cartoon tortoise with a big round head, big round expressive black eyes, a friendly smile, smooth olive-green skin and a domed dark-brown shell, half the hare's size, walks slowly past him. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
@@ -225,7 +225,7 @@
    "lines": [
     {
      "who": "tortoise",
-     "say": "मुझे तो बस चलते रहना है।"
+     "say": "नहीं। सोना उसका फ़ैसला है। मेरा काम है चलते रहना।"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Close front view in warm afternoon light: a small cute 3D cartoon tortoise with a big round head, big round expressive black eyes, a friendly smile, smooth olive-green skin and a domed dark-brown shell walks towards the camera with a calm, determined face. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
@@ -236,11 +236,11 @@
    "lines": [
     {
      "who": "narrator",
-     "say": "सूरज ढलने लगा, तब खरगोश की आँख खुली।"
+     "say": "पहाड़ी से शोर उठा, और खरगोश की आँख खुली।"
     },
     {
      "who": "hare",
-     "say": "अरे! इतनी देर!"
+     "say": "अरे! शाम हो गई!"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Close shot in low golden late-afternoon light: a lean sandy-brown cartoon hare with very long ears, big brown eyes, a white tail and a small red scarf around his neck sits up suddenly on the grass under a big old banyan tree, eyes wide with shock, ears straight up. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
@@ -250,7 +250,7 @@
    "lines": [
     {
      "who": "narrator",
-     "say": "वह जान लगाकर दौड़ा। इतना तेज़ वह पहले कभी नहीं दौड़ा था।"
+     "say": "वह जान लगाकर दौड़ा। पर कछुआ पेड़ से बस दो क़दम दूर था!"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Side tracking shot in low golden late-afternoon light: a lean sandy-brown cartoon hare with very long ears, big brown eyes, a white tail and a small red scarf around his neck sprints desperately up a steep green hill path, ears flat back, scarf flying. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
@@ -260,30 +260,44 @@
    "lines": [
     {
      "who": "narrator",
-     "say": "पर कछुआ आख़िरी क़दम रख चुका था। वह जीत गया!"
+     "say": "एक क़दम... फिर एक और..."
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Front view in orange sunset light on a hilltop: a small cute 3D cartoon tortoise with a big round head, big round expressive black eyes, a friendly smile, smooth olive-green skin and a domed dark-brown shell stands smiling under an arch of orange marigold flowers, a big mango tree behind him, while cartoon deer, cartoon monkeys and a cartoon peacock jump with joy on both sides. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Extreme close shot at ground level in orange sunset light: two chunky smooth olive-green cartoon tortoise feet under the rim of a domed dark-brown shell step slowly onto a dirt path covered with orange marigold petals. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 23,
    "lines": [
     {
-     "who": "hare",
-     "say": "तुम जीत गए, दोस्त। मैं अपने घमंड से हार गया।"
+     "who": "narrator",
+     "say": "लो, कछुआ जीत गया!"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Medium shot in orange sunset light on a hilltop: a lean sandy-brown cartoon hare with very long ears, big brown eyes, a white tail and a small red scarf around his neck, tired and sad, bows his head in front of a small cute 3D cartoon tortoise with a big round head, big round expressive black eyes, a friendly smile, smooth olive-green skin and a domed dark-brown shell, who smiles up at him kindly. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Front view in orange sunset light on a hilltop: a small cute 3D cartoon tortoise with a big round head, big round expressive black eyes, a friendly smile, smooth olive-green skin and a domed dark-brown shell stands smiling under an arch of orange marigold flowers, a big mango tree behind him, while cartoon deer, cartoon monkeys and a cartoon peacock jump with joy on both sides. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 24,
    "lines": [
     {
-     "who": "narrator",
-     "say": "सीख: सिर्फ़ तेज़ होना काफ़ी नहीं। जो रुकता नहीं, वही पहुँचता है।"
+     "who": "hare",
+     "say": "तुम जीत गए, दोस्त। मैं घमंड में सोता रहा, तुम चलते रहे।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Seen from behind in deep orange sunset light: a lean sandy-brown cartoon hare with very long ears, big brown eyes, a white tail and a small red scarf around his neck and a small cute 3D cartoon tortoise with a big round head, big round expressive black eyes, a friendly smile, smooth olive-green skin and a domed dark-brown shell sit side by side on a green hilltop under a big mango tree and look at the sunset over the hills. The camera slowly moves back. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Medium shot in orange sunset light on a hilltop: a lean sandy-brown cartoon hare with very long ears, big brown eyes, a white tail and a small red scarf around his neck, tired and sad, bows his head in front of a small cute 3D cartoon tortoise with a big round head, big round expressive black eyes, a friendly smile, smooth olive-green skin and a domed dark-brown shell, who smiles up at him kindly. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 25,
+   "lines": [
+    {
+     "who": "hare",
+     "say": "चलो दोस्त, घर चलें। इस बार तुम्हारी चाल से!"
+    },
+    {
+     "who": "narrator",
+     "say": "सीख: जो चलता रहता है, वही जीतता है।"
+    }
+   ],
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Seen from behind in deep orange sunset light: a lean sandy-brown cartoon hare with very long ears, big brown eyes, a white tail and a small red scarf around his neck walks slowly beside a small cute 3D cartoon tortoise with a big round head, big round expressive black eyes, a friendly smile, smooth olive-green skin and a domed dark-brown shell down a green hill path, matching his slow pace. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   }
  ]
 }
