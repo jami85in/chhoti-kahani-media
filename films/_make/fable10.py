@@ -12,7 +12,7 @@ A=[
 ([(X,"मैं जो चाहूँ, वह पाकर ही रहती हूँ!")],f"Close shot on a small grassy hill in bright morning light: {F} lifts her chin, puffs out her white chest and smiles proudly."),
 ([(N,"पर सुबह से उसे कुछ नहीं मिला था, और पेट में चूहे दौड़ रहे थे।")],f"Hot midday sun: {F} walks slowly along a dusty path beside a green Indian vineyard, head low, tired and hungry."),
 ([(N,"तभी हवा के साथ एक मीठी ख़ुशबू आई।")],f"Close shot beside a green vineyard in midday sun: {F} suddenly lifts her nose, sniffs the air, and her eyes open wide with joy."),
-([(N,"ऊँची बेल पर, पके हुए अंगूरों का बड़ा-सा गुच्छा लटक रहा था।")],f"Low angle in bright midday sun: one big bunch of ripe purple grapes hangs very high from {T}, gently swinging, sunlight shining through the leaves. No animals."),
+([(N,"ऊँची बेल पर, पके हुए अंगूरों का बड़ा-सा गुच्छा लटक रहा था।")],f"Low angle in bright midday sun: one big bunch of ripe purple grapes hangs very high from the top beam of a very tall wooden vine trellis in a green Indian vineyard, gently swinging, sunlight shining through the leaves. No animals."),
 ([(X,"वाह! आज तो दावत होगी!")],f"In bright midday sun {F} stands on the ground under {T}, looks up and licks her lips; {G}."),
 ([(N,"लोमड़ी ने पूरी ताक़त से छलाँग लगाई... पर अंगूर बहुत ऊँचे थे।")],f"Wide side view in bright midday sun: {F} leaps once below {T}, small in the lower third of the frame; {G}."),
 ([(N,"दूसरी बार वह दूर से दौड़कर आई, और फिसलकर धूल में जा गिरी।")],f"Low front view in bright midday sun: {F} slides on her belly along a dusty vineyard path in a cloud of dust."),
