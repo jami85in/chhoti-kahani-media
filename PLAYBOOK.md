@@ -72,3 +72,5 @@ inside the page from this public repo. Works; the custom thumbnail input did not
 
 **Colour words leak between characters (31 Dec, film fable9 clip 15).** "iridescent grey doves" gave the white king a green neck too. Leave special colour words off the crowd, and spell out every body part of the hero ("white head, plain white neck and white body").
 **Never show the thing the story says is out of reach being touched (fable 10).** Two reviewers failed the Short because the hook showed the fox holding the grapes. Cut before contact, or use a shot that misses.
+**Chrome can put the generator tab to sleep and change its tab id (31 Dec 03:36).** The job on the site keeps running. Open a new tab on the generator, set `window.Q=JSON.parse(localStorage.getItem('ckq'))`, eval tools/queue_runner.js, check `Q.info()`, close the sleeping tab.
+**Studio upload:** find the "Upload videos" item by textContent (offsetParent is null while the pane is hidden), and click each text box with a real click (computer tool, by ref) before execCommand('insertText'); without the click the title and description stay empty.
