@@ -82,7 +82,7 @@ def drone(total):
     return (y / (np.abs(y).max() + 1e-9))[:int(total * SR)]
 
 
-MAXC = 34 if LAND else 17
+MAXC = 32 if LAND else 17
 order = cut.get("order") or [s["id"] for s in st["scenes"]]
 scenes = {s["id"]: s for s in st["scenes"]}
 voice, amb, events, segs, chapters = [], [], [], [], []
@@ -142,7 +142,7 @@ events.sort()
 for k in range(len(events)):
     nxt = events[k + 1][0] if k + 1 < len(events) else end_at
     events[k][1] = min(max(events[k][1] + 0.25, events[k][0] + 0.7), nxt - 0.02)
-size, mv, hook, hmv = (66, 58, 104, 90) if LAND else (128, 520, 175, 1180)
+size, mv, hook, hmv = (82, 56, 118, 90) if LAND else (128, 520, 175, 1180)
 head = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {VW}
