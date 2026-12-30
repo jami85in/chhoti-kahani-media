@@ -1,0 +1,26 @@
+name: film clips
+# Fetches the clips listed in films/<slug>/clips.json (public CDN links) -> branch film-clips-<slug>.
+on:
+  workflow_dispatch:
+    inputs:
+      slug: { description: "folder under films/", default: "fable9" }
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - env: { SLUG: "${{ inputs.slug }}" }
+        run: |
+          mkdir -p /tmp/out
+          python3 - <<'PY'
+          import json, os, subprocess
+          for name, url in json.load(open(f"films/{os.environ['SLUG']}/clips.json")).items():
+              assert url.startswith("https://taaft-videogen.b-cdn.net/"), url
+              subprocess.run(["curl", "-fsSL", "--retry", "4", "-o", f"/tmp/out/{name}.mp4", url], check=True)
+          PY
+          git config user.name "chhoti-kahani-bot"; git config user.email "actions@users.noreply.github.com"
+          git checkout --orphan tmp && git rm -rfq . && git clean -fdq
+          cp -r /tmp/out/. . && git add -A && git commit -qm "film clips" && git push -f origin HEAD:film-clips-$SLUG
