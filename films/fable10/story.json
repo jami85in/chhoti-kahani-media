@@ -25,7 +25,7 @@
  "hook": {
   "who": "narrator",
   "say": "लोमड़ी ने अंगूर चखे ही नहीं... फिर उन्हें खट्टा क्यों कहा?",
-  "scene": 9
+  "scene": 15
  },
  "scenes": [
   {
@@ -54,7 +54,7 @@
    "lines": [
     {
      "who": "narrator",
-     "say": "पर सुबह से उसे कुछ नहीं मिला था, और पेट में चूहे दौड़ रहे थे।"
+     "say": "पर सुबह से खाने को कुछ नहीं मिला था, और पेट में चूहे दौड़ रहे थे।"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Hot midday sun: a cute cartoon orange-red fox with big round amber eyes, a small slim body, natural four-legged fox shape, a fluffy white chest, a white tail tip and black legs walks slowly along a dusty path beside a green Indian vineyard, head low, tired and hungry. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
@@ -170,7 +170,7 @@
    "lines": [
     {
      "who": "narrator",
-     "say": "वह बार-बार कूदी, और थककर चूर हो गई। पर हार माने कैसे?"
+     "say": "वह बार-बार कूदी, और थककर चूर हो गई। पर गिलहरी के सामने हार कैसे माने?"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Warm late afternoon light, seen from high above: a cute cartoon orange-red fox with big round amber eyes, a small slim body, natural four-legged fox shape, a fluffy white chest, a white tail tip and black legs lies flat on her belly on bare dusty ground, tongue out, exhausted, breathing hard. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
@@ -244,7 +244,7 @@
     },
     {
      "who": "fox",
-     "say": "गिलहरी बहन... मैंने झूठ कहा था। मदद करोगी?"
+     "say": "गिलहरी बहन... मैंने झूठ बोला था। मदद करोगी?"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Soft pink dawn light: a cute cartoon orange-red fox with big round amber eyes, a small slim body, natural four-legged fox shape, a fluffy white chest, a white tail tip and black legs stands on the ground below a very tall vine trellis, towering to four times her height, made of two brown wooden posts and one top beam in a green Indian vineyard, looks up shyly with a small smile and lowered ears. A tiny brown Indian palm squirrel with three pale stripes on its back and a bushy tail sits on the top beam and looks down at her. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
@@ -253,8 +253,8 @@
    "id": 21,
    "lines": [
     {
-     "who": "squirrel",
-     "say": "लो दीदी, चखो!"
+     "who": "narrator",
+     "say": "गिलहरी ने गुच्छा नीचे गिरा दिया।"
     },
     {
      "who": "fox",
