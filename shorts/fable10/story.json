@@ -1,0 +1,47 @@
+{
+ "slug": "fable10",
+ "title": "लोमड़ी और खट्टे अंगूर",
+ "source": "The fox and the grapes: Aesop's fable (Perry 15), public domain",
+ "voice": "hi-IN-MadhurNeural",
+ "style": "Vertical 9:16 video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. ",
+ "end": " Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+ "hook_idea": "cold open on the fox's biggest failed leap: 'लोमड़ी ने अंगूरों को\\Nखट्टा क्यों कहा?'",
+ "scenes": [
+  {
+   "id": 1,
+   "say": "एक भूखी लोमड़ी खाने की तलाश में भटक रही थी। दोपहर की धूप तेज़ थी।",
+   "show": "A slim orange-red fox with a white chest, a white tail tip and black legs walks slowly along a dusty path beside a sunny Indian vineyard at midday, looking tired and hungry, sniffing the air. No people.",
+   "prompt": "Vertical 9:16 video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. A slim orange-red fox with a white chest, a white tail tip and black legs walks slowly along a dusty path beside a sunny Indian vineyard at midday, looking tired and hungry, sniffing the air. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 2,
+   "say": "तभी उसे एक बेल पर रसीले अंगूरों का गुच्छा लटकता दिखा। उसके मुँह में पानी आ गया।",
+   "show": "A slim orange-red fox with a white chest, a white tail tip and black legs stops and looks up with wide happy eyes and licks her lips at a wooden vine trellis in a sunny Indian vineyard with one big bunch of purple grapes hanging high from it. Low angle showing the grapes high above the fox. No people.",
+   "prompt": "Vertical 9:16 video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. A slim orange-red fox with a white chest, a white tail tip and black legs stops and looks up with wide happy eyes and licks her lips at a wooden vine trellis in a sunny Indian vineyard with one big bunch of purple grapes hanging high from it. Low angle showing the grapes high above the fox. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 3,
+   "say": "लोमड़ी ने पूरी ताक़त से छलाँग लगाई। पर अंगूर बहुत ऊँचे थे।",
+   "show": "A slim orange-red fox with a white chest, a white tail tip and black legs crouches and jumps as high as she can toward a wooden vine trellis in a sunny Indian vineyard with one big bunch of purple grapes hanging high from it, her paws miss the grapes and she lands back on the ground. No people.",
+   "prompt": "Vertical 9:16 video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. A slim orange-red fox with a white chest, a white tail tip and black legs crouches and jumps as high as she can toward a wooden vine trellis in a sunny Indian vineyard with one big bunch of purple grapes hanging high from it, her paws miss the grapes and she lands back on the ground. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 4,
+   "say": "उसने बार-बार कोशिश की, दौड़कर भी कूदी। फिर भी अंगूर हाथ नहीं आए।",
+   "show": "A slim orange-red fox with a white chest, a white tail tip and black legs takes a short run and leaps again and again toward a wooden vine trellis in a sunny Indian vineyard with one big bunch of purple grapes hanging high from it, missing each time, then stands panting and tired below the grapes. No people.",
+   "prompt": "Vertical 9:16 video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. A slim orange-red fox with a white chest, a white tail tip and black legs takes a short run and leaps again and again toward a wooden vine trellis in a sunny Indian vineyard with one big bunch of purple grapes hanging high from it, missing each time, then stands panting and tired below the grapes. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 5,
+   "say": "थककर लोमड़ी बोली: ये अंगूर तो खट्टे हैं! मुझे चाहिए ही नहीं।",
+   "show": "Close shot of a slim orange-red fox with a white chest, a white tail tip and black legs sitting below a wooden vine trellis in a sunny Indian vineyard with one big bunch of purple grapes hanging high from it, turning her nose up with a proud, sulky face and looking away from the grapes. No people.",
+   "prompt": "Vertical 9:16 video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot of a slim orange-red fox with a white chest, a white tail tip and black legs sitting below a wooden vine trellis in a sunny Indian vineyard with one big bunch of purple grapes hanging high from it, turning her nose up with a proud, sulky face and looking away from the grapes. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 6,
+   "say": "और वह मुँह फुलाकर चली गई। सीख: जो चीज़ न मिले, उसे बुरा कहना आसान है।",
+   "show": "A slim orange-red fox with a white chest, a white tail tip and black legs walks away along the dusty vineyard path with her nose in the air, while in the foreground a big bunch of purple grapes still hangs from a wooden vine trellis in the evening light. No people.",
+   "prompt": "Vertical 9:16 video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. A slim orange-red fox with a white chest, a white tail tip and black legs walks away along the dusty vineyard path with her nose in the air, while in the foreground a big bunch of purple grapes still hangs from a wooden vine trellis in the evening light. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  }
+ ]
+}
