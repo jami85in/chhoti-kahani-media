@@ -1,0 +1,197 @@
+#!/usr/bin/env python3
+"""Assemble a full film (or a Short) from films/<slug>/story.json + clips + per-line voice with word timings.
+
+usage: film.py <slug> [--work /home/claude/films/<slug>] [--draft]
+work dir holds clips/<id>.mp4 (01.mp4 ...), audio/ (from branch film-audio-<slug>), out/.
+Optional films/<slug>/cut.json:
+  {"scenes": {"15": {"clip": "15b", "t0": 1.0, "t1": 7.0, "zoom": 1.2, "zx": .5, "zy": .5, "grade": "eq=...", "amb": 0.2,
+                     "tail": 0.4, "mv": 60, "shots": [{"t0":0,"t1":3,"zoom":1.3}, {"t0":3.5}]}},
+   "hook": {"clip": "15", "t0": 3.0, "zoom": 1.0}, "order": [1,2,...]}
+"shots" splits one scene's time equally (or by "w" weights) over several cuts of the same or another clip.
+Sound is mixed in numpy in its own pass (never in the picture encode): voice + ducked clip ambience + soft drone.
+"""
+import json, subprocess, sys, wave
+from pathlib import Path
+import numpy as np
+
+slug = sys.argv[1]
+REPO = Path(__file__).resolve().parent.parent
+SRC = REPO / "films" / slug
+W = Path(sys.argv[sys.argv.index("--work") + 1]) if "--work" in sys.argv else Path("/home/claude/films") / slug
+DRAFT = "--draft" in sys.argv
+st = json.load(open(SRC / "story.json", encoding="utf-8"))
+cut = json.load(open(SRC / "cut.json", encoding="utf-8")) if (SRC / "cut.json").exists() else {}
+LAND = st.get("format", "landscape") == "landscape"
+VW, VH = (1920, 1080) if LAND else (1080, 1920)
+FPS, SR = 24, 44100
+LEAD, GAP, TAIL = 0.30, 0.28, 0.42
+FONTS = "/usr/share/fonts/truetype/google-fonts"
+tmp = W / "tmp"; tmp.mkdir(parents=True, exist_ok=True); (W / "out").mkdir(exist_ok=True)
+q = lambda x: round(x * FPS) / FPS
+
+
+def ff(*a): subprocess.run(["ffmpeg", "-v", "error", "-y", *map(str, a)], check=True)
+def probe(p): return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)]))
+def ts(t): return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
+
+
+def pcm(p, a=0.0, d=None):
+    cmd = ["ffmpeg", "-v", "error", "-ss", f"{a:.3f}", "-i", str(p)] + (["-t", f"{d:.3f}"] if d else []) + ["-vn", "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"]
+    return np.frombuffer(subprocess.run(cmd, stdout=subprocess.PIPE).stdout, dtype=np.float32).copy()
+
+
+def fade(x, i=0.02, o=0.05):
+    n, m = min(len(x), int(i * SR)), min(len(x), int(o * SR))
+    if n: x[:n] *= np.linspace(0, 1, n)
+    if m: x[-m:] *= np.linspace(1, 0, m)
+    return x
+
+
+def chunks(say, words, maxc):
+    """Caption pieces with exact times: break at punctuation or at maxc characters."""
+    toks = [t for t in say.split() if any(c.isalnum() or '\u0900' <= c <= '\u097f' and c != '।' for c in t)]
+    if len(toks) != len(words):                       # engine split a token: spread evenly by characters
+        a, b = words[0][0], words[-1][1]; tot = sum(len(t) for t in toks); acc = 0; words2 = []
+        for t in toks: words2.append([a + (b - a) * acc / tot, a + (b - a) * (acc + len(t)) / tot, t]); acc += len(t)
+        words = words2
+    out, cur = [], []
+    for t, w in zip(toks, words):
+        if cur and len(" ".join(x for x, _ in cur)) + len(t) + 1 > maxc: out.append(cur); cur = []
+        cur.append((t, w))
+        if t[-1] in "।!?:" or (t[-1] in ",;" and len(" ".join(x for x, _ in cur)) > maxc * 0.45) or t.endswith("..."): out.append(cur); cur = []
+    if cur: out.append(cur)
+    merged = []
+    for c in out:                                     # no single short word alone if it fits the previous piece
+        if merged and len(c) == 1 and len(" ".join(x for x, _ in merged[-1] + c)) <= maxc * 1.15 and merged[-1][-1][0][-1] not in "।!?": merged[-1] += c
+        else: merged.append(c)
+    return [(" ".join(t for t, _ in c), c[0][1][0], c[-1][1][1]) for c in merged]
+
+
+def drone(total):
+    """Very soft tanpura-like drone (Karplus-Strong plucks, own synthesis, no samples)."""
+    n = int(total * SR) + SR; y = np.zeros(n); rng = np.random.default_rng(7)
+    notes = [110.0, 146.83, 146.83, 73.42]; step = 1.35; cache = {}
+    for f in set(notes):
+        N = int(SR / f); L = int(5.5 * SR); buf = rng.uniform(-1, 1, N); buf = np.convolve(buf, np.ones(9) / 9, "same"); o = np.zeros(L)
+        for i in range(0, L, N):
+            m = min(N, L - i); o[i:i + m] = buf[:m]; buf = 0.4985 * (buf + np.roll(buf, 1))
+        cache[f] = o * np.linspace(1, 0, L) ** 1.5
+    t, k = 0.0, 0
+    while t < total:
+        i = int(t * SR); o = cache[notes[k % 4]]; m = min(len(o), n - i); y[i:i + m] += o[:m]; t += step; k += 1
+    return (y / (np.abs(y).max() + 1e-9))[:int(total * SR)]
+
+
+MAXC = 34 if LAND else 17
+order = cut.get("order") or [s["id"] for s in st["scenes"]]
+scenes = {s["id"]: s for s in st["scenes"]}
+voice, amb, events, segs, chapters = [], [], [], [], []
+t = 0.0
+
+
+def clip_path(c):
+    c = str(c); p = W / "clips" / f"{c.zfill(2) if c.isdigit() else c}.mp4"
+    return p
+
+
+def picture(cp, t0, t1, d, o, name):
+    src = (t1 or probe(cp)) - t0; fac = max(1.0, d / src)
+    z = o.get("zoom", 1.0); vf = f"setpts={fac:.4f}*PTS,scale={VW}:{VH}:force_original_aspect_ratio=increase:flags=lanczos,crop={VW}:{VH}"
+    if o.get("flip"): vf += ",hflip"
+    if z != 1.0: vf += f",scale=iw*{z}:-2:flags=lanczos,crop={VW}:{VH}:(iw-{VW})*{o.get('zx', .5)}:(ih-{VH})*{o.get('zy', .5)}"
+    if o.get("push"): vf += f",fps={FPS},scale={VW*2}:-2,zoompan=z='1+{o['push']}*on/{int(d*FPS)}':x='iw/2-iw/zoom/2':y='ih*{o.get('zy',.5)}-ih/zoom*{o.get('zy',.5)}':d=1:s={VW}x{VH}:fps={FPS}"
+    vf += ",unsharp=5:5:0.6:5:5:0.0" + ("," + o["grade"] if o.get("grade") else "") + (("," + o["vf"]) if o.get("vf") else "")
+    seg = tmp / f"{name}.mp4"
+    ff("-ss", t0, "-i", cp, "-an", "-vf", vf + f",fps={FPS},format=yuv420p", "-t", f"{d:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-video_track_timescale", "12288", seg)
+    segs.append(seg); return fac
+
+
+def say(name, line, at, style="Cap", mv=0):
+    words = json.load(open(W / "audio" / f"{name}.json", encoding="utf-8")); a, b = words[0][0], words[-1][1]
+    voice.append((W / "audio" / f"{name}.mp3", max(0, a - 0.05), b - a + 0.22, at))
+    for c, x, y in chunks(line["say"], words, MAXC): events.append([at + x - a, at + y - a, c, style if style != "Cap" else ("Cap" if line["who"] == "narrator" else "Dlg"), mv])
+    return b - a
+
+
+# hook: cold open on the strongest shot with a spoken question
+if st.get("hook"):
+    h, hc = st["hook"], cut.get("hook", {}); wd = json.load(open(W / "audio/hook.json", encoding="utf-8")); L = wd[-1][1] - wd[0][0]
+    d = q(L + 0.9); cp = clip_path(hc.get("clip", h["scene"])); say("hook", h, 0.25, "Hook")
+    picture(cp, hc.get("t0", 2.5), hc.get("t1"), d, hc, "hook"); amb.append((cp, hc.get("t0", 2.5), d, 0.0, hc.get("amb", 0.5))); t = d
+title_at = t
+for n, sid in enumerate(order):
+    s, o = scenes[sid], cut.get("scenes", {}).get(str(sid), {})
+    x = LEAD + (o.get("lead", 0)) + (1.9 if n == 0 else 0)
+    for i, l in enumerate(s["lines"]):
+        x += say(f"s{sid:02d}_{i + 1}", l, t + x, mv=o.get("mv", 0)) + GAP
+    d = q(max(x - GAP + TAIL + o.get("tail", 0), o.get("min", 0)))
+    shots = o.get("shots") or [o]; tw = sum(k.get("w", 1) for k in shots); used = 0
+    for j, k in enumerate(shots):
+        k = {**{a: b for a, b in o.items() if a not in ("shots", "t0", "t1", "zoom")}, **k}
+        dd = q(d * k.get("w", 1) / tw) if j < len(shots) - 1 else q(d - used); cp = clip_path(k.get("clip", sid))
+        picture(cp, k.get("t0", 0.0), k.get("t1"), dd, k, f"s{sid:02d}_{j}"); amb.append((cp, k.get("t0", 0.0), dd, t + used, k.get("amb", 0.22))); used += dd
+    if s.get("chapter"): chapters.append((t if chapters else 0.0, s["chapter"]))
+    t += d
+end_at = t; END = 0.0 if not LAND else 7.0
+if END:
+    cp = clip_path(cut.get("scenes", {}).get(str(order[-1]), {}).get("clip", order[-1]))
+    picture(cp, max(0, probe(cp) - 2.5), None, END, {"vf": "gblur=sigma=18,eq=brightness=-0.08"}, "end"); amb.append((cp, 0, 7.0, t, 0.18)); t += END
+total = t
+# ---------- captions
+events.sort()
+for k in range(len(events)):
+    nxt = events[k + 1][0] if k + 1 < len(events) else end_at
+    events[k][1] = min(max(events[k][1] + 0.25, events[k][0] + 0.7), nxt - 0.02)
+size, mv, hook, hmv = (66, 58, 104, 90) if LAND else (128, 520, 175, 1180)
+head = f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: {VW}
+PlayResY: {VH}
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins,{size},&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,{5 if LAND else 10},2,2,90,90,{mv},1
+Style: Dlg,Poppins,{size},&H008CE6FF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,{5 if LAND else 10},2,2,90,90,{mv},1
+Style: Hook,Poppins,{hook},&H0040D8FF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,{8 if LAND else 11},4,2,80,80,{hmv},1
+Style: Title,Poppins,{170 if LAND else 190},&H0040D8FF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,11,5,5,60,60,0,1
+Style: Sub,Poppins,{58 if LAND else 70},&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,5,2,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+L = [f"Dialogue: 0,{ts(a)},{ts(b)},{sty},,0,0,{m},,{{\\fad(40,40)}}{c}" for a, b, c, sty, m in events]
+if LAND:
+    L += [f"Dialogue: 2,{ts(title_at + .15)},{ts(title_at + 2.0)},Title,,0,0,0,,{{\\fad(200,250)\\pos({VW // 2},{int(VH * .44)})}}{st['title']}",
+          f"Dialogue: 2,{ts(title_at + .15)},{ts(title_at + 2.0)},Sub,,0,0,0,,{{\\fad(200,250)\\pos({VW // 2},{int(VH * .60)})}}छोटी कहानी, बड़ी सीख",
+          f"Dialogue: 2,{ts(end_at + .2)},{ts(total - .1)},Sub,,0,0,0,,{{\\fad(300,300)\\pos({VW // 2},{int(VH * .16)})}}कहानी अच्छी लगी? चैनल को Subscribe कीजिए"]
+(tmp / "caps.ass").write_text(head + "\n".join(L) + "\n", encoding="utf-8")
+# ---------- sound (own pass)
+N = int(total * SR); vo, am = np.zeros(N), np.zeros(N)
+def put(buf, x, at): i = int(at * SR); m = min(len(x), N - i); buf[i:i + m] += x[:m]
+lev = lambda x: np.sqrt(np.mean(x[np.abs(x) > 0.01] ** 2)) if (np.abs(x) > 0.01).any() else 1
+for p, a, d, at in voice:
+    x = fade(pcm(p, a, d).astype(float), 0.01, 0.06); put(vo, x * (0.12 / lev(x)), at - 0.05)
+for p, a, d, at, v in amb:
+    x = pcm(p, a, d).astype(float)
+    if len(x) < SR // 5: continue
+    need = int(d * SR)
+    while len(x) < need: x = np.concatenate([x, x[::-1]])
+    x = np.clip(x[:need], -.9, .9); r = np.sqrt(np.mean(x ** 2)) + 1e-6; put(am, fade(x * min(3.0, 0.07 / r), 0.25, 0.25) * v / 0.5, at)
+env = np.convolve(np.abs(vo), np.ones(SR // 5) / (SR // 5), "same"); duck = 1 - 0.6 * np.clip(env / 0.03, 0, 1)
+mix = vo + am * duck + drone(total) * st.get("drone", 0.016)
+mix[-int(1.2 * SR):] *= np.linspace(1, 0, int(1.2 * SR)); mix *= min(1, 0.95 / np.abs(mix).max())
+with wave.open(str(tmp / "mix.wav"), "wb") as f: f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes((mix * 32767).astype("<i2").tobytes())
+r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(tmp / "mix.wav"), "-af", "loudnorm=I=-15:TP=-2:LRA=11:print_format=json", "-f", "null", "-"], stderr=subprocess.PIPE, text=True).stderr
+m = json.loads(r[r.rindex("{"):r.rindex("}") + 1])
+ff("-i", tmp / "mix.wav", "-af", f"loudnorm=I=-15:TP=-2:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true,alimiter=limit=0.79:level=0", "-ar", SR, "-ac", 2, tmp / "final.wav")
+# ---------- picture + mux
+(tmp / "list.txt").write_text("".join(f"file '{s}'\n" for s in segs)); ff("-f", "concat", "-safe", 0, "-i", tmp / "list.txt", "-c", "copy", tmp / "joined.mp4")
+out = W / "out" / f"{st['out']}.mp4"; br = "3600k" if LAND else "4200k"
+ff("-i", tmp / "joined.mp4", "-i", tmp / "final.wav", "-filter_complex", f"[0:v]ass={tmp}/caps.ass:fontsdir={FONTS},fade=t=out:st={total - .6:.3f}:d=0.6[v]", "-map", "[v]", "-map", "1:a", "-t", f"{total:.3f}",
+   "-c:v", "libx264", "-preset", "veryfast" if DRAFT else "medium", "-b:v", br, "-maxrate", "5500k", "-bufsize", "9000k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out)
+json.dump([[round(a, 3), round(b, 3), c, s_] for a, b, c, s_, _ in events], open(W / "out/events.json", "w"), ensure_ascii=False)
+srt = lambda t: f"{int(t // 3600):02d}:{int(t % 3600 // 60):02d}:{int(t % 60):02d},{int(t % 1 * 1000):03d}"
+(W / "out/captions_hi.srt").write_text("".join(f"{i + 1}\n{srt(a)} --> {srt(b)}\n{c}\n\n" for i, (a, b, c, *_ ) in enumerate(events)), encoding="utf-8")
+(W / "out/chapters.txt").write_text("".join(f"{int(a // 60)}:{int(a % 60):02d} {c}\n" for a, c in chapters), encoding="utf-8")
+print(out, f"{total:.2f}s", len(events), "captions, shortest", round(min(e[1] - e[0] for e in events), 2), "| scenes end", round(end_at, 1))

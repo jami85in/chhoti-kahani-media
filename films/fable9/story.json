@@ -35,10 +35,11 @@
  "scenes": [
   {
    "id": 1,
+   "chapter": "चित्रग्रीव का झुंड",
    "lines": [
     {
      "who": "narrator",
-     "say": "घने जंगल के किनारे, बरगद के एक पुराने पेड़ पर, कबूतरों का एक झुंड रहता था।"
+     "say": "घने जंगल के किनारे, एक पुराने बरगद पर, कबूतरों का झुंड रहता था।"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Early golden morning at the edge of a green Indian forest: eight plump iridescent grey rock doves and one pure snow-white dove with a white head and white body sit together on a thick branch of a huge old banyan tree with hanging roots. The camera slowly moves closer. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
@@ -58,10 +59,10 @@
    "lines": [
     {
      "who": "narrator",
-     "say": "एक दिन जंगल में एक शिकारी आया। उसने ज़मीन पर चावल बिखेरे, और जाल बिछा दिया।"
+     "say": "एक दिन जंगल में एक शिकारी आया। उसने ज़मीन पर चावल बिखेरे, और अपना जाल तैयार रखा।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Seen from behind, a hunter in a brown turban and plain cream dhoti walks in a green forest clearing and scatters white rice grains from a small cloth bag onto the bare brown earth; a folded brown rope net lies beside him. His face is not visible. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Seen from behind, a hunter in a brown turban and plain cream dhoti stands on a wide open patch of bare brown earth in bright morning light, a green forest far in the background, and scatters white rice grains from a small cloth bag onto the ground; a folded brown rope net hangs over his shoulder. His face is not visible. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 4,
@@ -71,7 +72,7 @@
      "say": "फिर वह झाड़ियों के पीछे छिपकर इंतज़ार करने लगा।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. In the foreground white rice grains lie on bare brown earth in a green forest clearing; in the background a hunter in a brown turban and plain cream dhoti crouches down and hides behind thick green bushes until only the top of his turban shows. No birds. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. In the foreground white rice grains lie on bare brown earth in bright morning light; in the background, behind thick green bushes, only the top of a brown turban is visible, slowly sinking down until it is hidden. No birds. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 5,
@@ -108,34 +109,35 @@
    "lines": [
     {
      "who": "dove",
-     "say": "महाराज, बहुत भूख लगी है। बस थोड़ा सा!"
+     "say": "महाराज, बहुत भूख लगी है। बस थोड़ा-सा!"
     },
     {
      "who": "narrator",
-     "say": "और पूरा झुंड नीचे उतर गया।"
+     "say": "कोई नहीं माना। राजा भी पीछे-पीछे उतरा।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Eight plump iridescent grey rock doves fly down and land on the bare brown earth of a green forest clearing and eagerly peck at scattered white rice grains, while one pure snow-white dove with a white head and white body lands last behind them, looking around carefully. No net, no people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Eight plump iridescent grey rock doves fly down and land on a wide open patch of bare brown earth in bright morning light, a green forest far in the background, and eagerly peck at scattered white rice grains; one pure snow-white dove with a white head and white body lands last behind them and looks around carefully. No net, no people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 9,
+   "chapter": "जाल में फँसे",
    "lines": [
     {
      "who": "narrator",
      "say": "और तभी... ऊपर से जाल आ गिरा!"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Eight plump iridescent grey rock doves and one pure snow-white dove with a white head and white body peck at white rice grains on the bare earth of a forest clearing; suddenly a wide brown rope net drops flat over the whole flock from above and covers all of them, and they flutter in surprise under it. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. On a wide open patch of bare brown earth in bright morning light, a green forest far in the background, eight plump iridescent grey rock doves and one pure snow-white dove with a white head and white body peck at white rice grains; suddenly a wide brown rope net drops flat from above over the whole flock and covers all of them on the ground, and they flutter in surprise under it. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 10,
    "lines": [
     {
      "who": "narrator",
-     "say": "सब घबरा गए। हर कोई अलग दिशा में भागा, और जाल कसता ही गया।"
+     "say": "सब घबरा गए। हर कोई अपनी-अपनी ओर खींचने लगा, और जाल कसता ही गया।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. On the bare earth of a forest clearing, eight plump iridescent grey rock doves and one pure snow-white dove with a white head and white body are all under a brown rope net lying over them; each bird pulls in a different direction, flapping in a messy way, and the net stays on the ground. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. High angle: on a wide open patch of bare brown earth in bright morning light, a green forest far in the background, eight plump iridescent grey rock doves and one pure snow-white dove with a white head and white body are all under a flat brown rope net lying on top of them on the ground; each bird pulls in a different direction, flapping in a messy way, and the net stays on the ground. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 11,
@@ -149,7 +151,7 @@
      "say": "अब कबूतर आपस में झगड़ने लगे।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot under a brown rope net on the ground: two plump grey rock doves face each other and argue with ruffled feathers and open beaks, while other grey doves around them look upset. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot of two plump grey rock doves under a brown rope net lying on the ground, bright morning light: they face each other and argue with ruffled feathers and open beaks. Bare brown earth around them. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 12,
@@ -159,7 +161,7 @@
      "say": "बस! मुसीबत में दोष नहीं, उपाय ढूँढते हैं।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot under a brown rope net on the ground of a forest clearing: one pure snow-white dove with a white head and white body stands up tall in the middle with a calm, firm face, and the grey rock doves around him stop and turn to look at him. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot in bright morning light: one pure snow-white dove with a white head and white body stands up tall with a calm, firm face under a brown rope net lying over him on bare brown earth, and grey rock doves around him stop and turn to look at him. No trees, no people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 13,
@@ -169,7 +171,7 @@
      "say": "अकेले हम कमज़ोर हैं। पर सब एक साथ उड़ें, तो यह जाल भी उठ जाएगा।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Under a brown rope net on the ground of a forest clearing, one pure snow-white dove with a white head and white body spreads his wings wide while speaking, and eight plump iridescent grey rock doves gather close around him in a circle, looking at him with hope. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Extreme close shot on bare brown earth in bright morning light: one small plump grey rock dove under a brown rope net tugs one thick rope with his beak; the heavy net lies flat on the ground and does not move. No trees, no people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 14,
@@ -179,17 +181,18 @@
      "say": "मेरे साथ! एक... दो... तीन... उड़ो!"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Low angle: under a brown rope net on the ground, eight plump iridescent grey rock doves and one pure snow-white dove with a white head and white body crouch side by side, all raise their wings at the same moment and begin to flap together strongly, dust and leaves blowing around them. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Low angle on bare brown earth in bright morning light: under a brown rope net lying over them, eight plump iridescent grey rock doves and one pure snow-white dove with a white head and white body crouch side by side, all raise their wings at the same moment and flap strongly together, dust blowing around them. No trees, no people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 15,
+   "chapter": "एक साथ उड़ान",
    "lines": [
     {
      "who": "narrator",
-     "say": "सारे पंख एक साथ चले। जाल ज़मीन से उठा... और ऊपर, और ऊपर!"
+     "say": "सारे पंख एक साथ फड़फड़ाए। जाल ज़मीन से उठा... और ऊपर, और ऊपर!"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Eight plump iridescent grey rock doves and one pure snow-white dove with a white head and white body fly straight up from a forest clearing into the blue sky, lifting a big brown rope net that is draped over their backs and hangs down around them; the camera rises with them. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Camera high above, looking straight down: eight plump iridescent grey rock doves and one pure snow-white dove with a white head and white body fly up towards the camera, wings flapping together, a wide brown rope net lying flat on top of their backs like a blanket; bare brown earth far below. No trees, no people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 16,
@@ -199,17 +202,17 @@
      "say": "शिकारी दौड़ता हुआ आया। पर कबूतर तो उसका जाल ही ले उड़े थे!"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Seen from behind, a hunter in a brown turban and plain cream dhoti runs across a forest clearing with his arms raised, looking up at a small faraway flock of doves carrying a brown net high in the blue sky. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Seen from behind, a hunter in a brown turban and plain cream dhoti runs across a wide open field of bare brown earth with his arms raised, looking up at a small faraway flock of doves flying away high in the bright blue sky. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 17,
    "lines": [
     {
      "who": "narrator",
-     "say": "उसने सोचा, ये अभी थकेंगे, लड़ेंगे, और गिर पड़ेंगे। पर वे साथ उड़ते रहे।"
+     "say": "उसने सोचा, ये लड़ेंगे और गिर पड़ेंगे। पर वे साथ उड़ते रहे, और वह पीछे छूट गया।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Wide shot at golden hour: eight plump iridescent grey rock doves and one pure snow-white dove with a white head and white body fly together in a tight group over green hills and a shining river, carrying a big brown rope net draped over them. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Very wide shot at golden hour: a tiny tight flock of doves, bundled under a brown rope net, crosses a huge open sky above green hills and a shining river. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 18,
@@ -220,20 +223,21 @@
     },
     {
      "who": "king",
-     "say": "मेरा एक पुराना मित्र है। चूहा हिरण्यक।"
+     "say": "मेरा पुराना मित्र, चूहा हिरण्यक, इसे काट देगा।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close side shot in the golden evening sky: one pure snow-white dove with a white head and white body flies in front and turns his head back to speak kindly to a small grey rock dove flying beside him, a brown rope net draped over both of them. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot of two heads in golden evening sky, seen through the brown rope mesh covering them: one pure snow-white dove with a white head and white body turns to speak kindly to one small grey rock dove. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 19,
+   "chapter": "मित्र हिरण्यक",
    "lines": [
     {
      "who": "narrator",
-     "say": "वे एक पहाड़ी पर उतरे, जहाँ हिरण्यक का बिल था।"
+     "say": "वे एक पहाड़ी पर उतरे। आहट सुनकर हिरण्यक ने बिल से झाँका।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. On a grassy hill with small white flowers, eight plump iridescent grey rock doves and one pure snow-white dove with a white head and white body land softly on the grass under a brown rope net lying over them, next to a small round mouse burrow; a small friendly brown mouse with big round ears peeks out of the burrow. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Low shot on a treeless grassy hill in golden evening light: in the foreground a small friendly brown mouse with big round ears peeks out of a small round burrow; behind him a flock of grey doves and one pure snow-white dove with a white head and white body sits on the grass under a flat brown rope net. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 20,
@@ -243,31 +247,31 @@
      "say": "मित्र चित्रग्रीव! यह क्या हुआ? रुको, मैं अभी तुम्हारा जाल काटता हूँ।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. On a grassy hill, a small friendly brown mouse with big round ears runs out of his burrow to one pure snow-white dove with a white head and white body who sits under a brown rope net, and the mouse grabs the rope with his little paws, looking worried. Grey doves sit behind under the net. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. On a treeless grassy hill in golden evening light: a small friendly brown mouse with big round ears stands beside one pure snow-white dove with a white head and white body, who sits under a brown rope net lying over him; the mouse holds one thick rope with his little paws and looks worried. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 21,
    "lines": [
     {
      "who": "king",
-     "say": "नहीं मित्र। पहले मेरे साथियों को छुड़ाओ। मुझे सबसे आख़िर में।"
+     "say": "नहीं मित्र, पहले मेरे साथी। ये मेरे भरोसे हैं। मुझे आख़िर में छुड़ाना।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot on a grassy hill: one pure snow-white dove with a white head and white body under a brown rope net gently shakes his head and points with one wing to the grey rock doves beside him, while a small friendly brown mouse with big round ears looks up at him with big touched eyes. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot on a treeless grassy hill in golden evening light: one pure snow-white dove with a white head and white body under a brown rope net gently shakes his head and points with one wing towards grey rock doves beside him, while a small friendly brown mouse with big round ears looks up at him with big touched eyes. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 22,
    "lines": [
     {
      "who": "mouse",
-     "say": "सच्चा राजा वही है, जो पहले अपनों की सोचे!"
+     "say": "सच्चा राजा वही, जो पहले अपनों की सोचे!"
     },
     {
      "who": "narrator",
-     "say": "और चूहे ने एक-एक रस्सी काट दी।"
+     "say": "फिर उसने सारी रस्सियाँ कुतर डालीं।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot on a grassy hill: a small friendly brown mouse with big round ears quickly gnaws through the thick ropes of a brown net with his teeth, the ropes snap one by one, and grey rock doves step out free from under the net. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Extreme close shot in golden evening light: a small friendly brown mouse with big round ears gnaws one thick brown rope with his teeth until it snaps. Blurred grass behind. No birds, no people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 23,
@@ -277,10 +281,11 @@
      "say": "आख़िर में राजा भी आज़ाद हुआ, और पूरा झुंड ख़ुशी से झूम उठा।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. On a grassy hill, eight plump iridescent grey rock doves and one pure snow-white dove with a white head and white body flutter and hop happily, completely free, around a small friendly brown mouse with big round ears who jumps with joy; a torn brown rope net lies on the grass behind them. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. On a treeless grassy hill in golden evening light, eight plump iridescent grey rock doves and one pure snow-white dove with a white head and white body flutter and hop happily, completely free, around a small friendly brown mouse with big round ears who jumps with joy; a torn brown rope net lies flat on the grass behind them. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 24,
+   "chapter": "सीख",
    "lines": [
     {
      "who": "narrator",
