@@ -1,3 +1,4 @@
+# First draft only: films/fable9/story.json was edited by hand afterwards and is the version in use. Do not re-run.
 import json
 style="Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. "
 end=" Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."

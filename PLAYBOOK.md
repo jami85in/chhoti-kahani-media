@@ -69,3 +69,6 @@ after a pause; caption on a face; picture contradicts the line.
 ## Upload
 See RUNBOOK in the private repo (shorts/RUNBOOK.md) "Uploading ... built-in browser": Studio takes a file fetched
 inside the page from this public repo. Works; the custom thumbnail input did not take on 31 Dec.
+
+**Colour words leak between characters (31 Dec, film fable9 clip 15).** "iridescent grey doves" gave the white king a green neck too. Leave special colour words off the crowd, and spell out every body part of the hero ("white head, plain white neck and white body").
+**Never show the thing the story says is out of reach being touched (fable 10).** Two reviewers failed the Short because the hook showed the fox holding the grapes. Cut before contact, or use a shot that misses.
