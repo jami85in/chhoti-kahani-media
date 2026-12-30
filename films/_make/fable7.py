@@ -27,7 +27,7 @@ A=[
 ([(N,"फिर खड़ी चढ़ाई आई।"),(T,"एक क़दम... बस एक और।")],f"Low angle in hot noon light: {KD} climbs slowly up a steep stony hill path, straining but determined."),
 ([(N,"दोपहर हो गई। और कछुआ अभी आधे रास्ते भी नहीं पहुँचा था!")],f"High shot from above in hot midday sun: {K} walks alone along a winding dirt path over green hills with pale sunbaked rocks."),
 ([(N,"पेड़ के नीचे खरगोश सो रहा था। कछुए ने सोचा... जगा दूँ?")],f"Wide side view in warm afternoon light: {H} sleeps under {B} beside a dirt path, while {K}, half the hare's size, walks slowly past, his head turned towards the sleeping hare."),
-([(T,"नहीं। दौड़ में सो जाना उसका फ़ैसला है। मेरा काम है चलते रहना।")],f"Close front view in warm afternoon light: {KD} walks towards the camera with a calm, determined face."),
+([(T,"नहीं। सो जाना उसका फ़ैसला है। मेरा काम है चलते रहना।")],f"Close front view in warm afternoon light: {KD} walks towards the camera with a calm, determined face."),
 ([(N,"पहाड़ी से शोर उठा, और खरगोश की आँख खुली।"),(X,"अरे! शाम हो गई!")],f"Close shot in low golden late-afternoon light: {H} sits up suddenly on the grass under {B}, eyes wide with shock, ears straight up."),
 ([(N,"वह जान लगाकर दौड़ा। पर कछुआ पेड़ से बस दो क़दम दूर था!")],f"Side tracking shot in low golden late-afternoon light: {H} sprints desperately up a steep green hill path, ears flat back, scarf flying."),
 ([(N,"एक क़दम... और यह आख़िरी!")],f"Extreme close shot at ground level in low golden late-afternoon light: two chunky smooth olive-green cartoon tortoise feet under the rim of a domed dark-brown shell step slowly onto a dirt path covered with orange marigold petals."),
@@ -44,7 +44,7 @@ for i,(l,p) in enumerate(A,1):
 v=lambda n,r,p:{"voice":f"hi-IN-{n}Neural","rate":r,"pitch":p}
 d={"slug":"fable7","kind":"film","format":"landscape","title":"खरगोश और कछुआ","out":"Khargosh_aur_Kachhua_Full",
 "source":"Aesop, Perry 226 (public domain), widely retold in India. Own Hindi retelling; the owl, the stream and the climb are our additions.",
-"voices":{"narrator":v("Madhur","+0%","+0Hz"),"hare":v("Swara","+10%","+22Hz"),"tortoise":v("Madhur","-16%","-22Hz"),"owl":v("Madhur","-4%","+14Hz")},
-"hook":{"who":"narrator","say":"सोता हुआ खरगोश... और पास से गुज़रता कछुआ। जगाए, या चुपचाप निकल जाए?","scene":18},"scenes":sc}
+"voices":{"narrator":v("Madhur","+0%","+0Hz"),"hare":v("Swara","+10%","+22Hz"),"tortoise":v("Madhur","-9%","-22Hz"),"owl":v("Madhur","-4%","+14Hz")},
+"hook":{"who":"narrator","say":"कछुए ने सोते खरगोश को देखा... जगाए, या चुपचाप निकल जाए?","scene":18},"scenes":sc}
 json.dump(d,open("films/fable7/story.json","w"),ensure_ascii=False,indent=1)
 print(len(sc),"scenes",sum(len(x["say"].split()) for s in sc for x in s["lines"]),"words")

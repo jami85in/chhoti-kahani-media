@@ -18,7 +18,7 @@
   },
   "tortoise": {
    "voice": "hi-IN-MadhurNeural",
-   "rate": "-16%",
+   "rate": "-9%",
    "pitch": "-22Hz"
   },
   "owl": {
@@ -29,7 +29,7 @@
  },
  "hook": {
   "who": "narrator",
-  "say": "सोता हुआ खरगोश... और पास से गुज़रता कछुआ। जगाए, या चुपचाप निकल जाए?",
+  "say": "कछुए ने सोते खरगोश को देखा... जगाए, या चुपचाप निकल जाए?",
   "scene": 18
  },
  "scenes": [
@@ -225,7 +225,7 @@
    "lines": [
     {
      "who": "tortoise",
-     "say": "नहीं। दौड़ में सो जाना उसका फ़ैसला है। मेरा काम है चलते रहना।"
+     "say": "नहीं। सो जाना उसका फ़ैसला है। मेरा काम है चलते रहना।"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Close front view in warm afternoon light: a small cute 3D cartoon tortoise with a big round head, big round expressive black eyes, smooth olive-green skin and a domed dark-brown shell walks towards the camera with a calm, determined face. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
