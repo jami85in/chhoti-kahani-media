@@ -1,0 +1,39 @@
+name: shorts voice
+# Draft Hindi narration (free Edge voice) for a Short: one mp3 per scene, pushed to branch shorts-audio.
+on:
+  workflow_dispatch:
+    inputs:
+      slug: { description: "folder under shorts/", default: "fable1" }
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          pip install -q "edge-tts>=7.3.1"
+          python - <<'PY'
+          import json, subprocess, pathlib, time
+          slug = "${{ inputs.slug }}"
+          st = json.load(open(f"shorts/{slug}/story.json", encoding="utf-8"))
+          out = pathlib.Path("/tmp/out") / slug; out.mkdir(parents=True)
+          for s in st["scenes"]:
+              base = out / f"s{s['id']}"
+              for attempt in range(8):
+                  r = subprocess.run(["edge-tts", "--voice", st["voice"], "--rate=+0%", "--text", s["say"],
+                                      "--write-media", f"{base}.mp3", "--write-subtitles", f"{base}.vtt"])
+                  if r.returncode == 0 and (base.parent / (base.name + ".mp3")).stat().st_size > 2000:
+                      break
+                  time.sleep(8 + 6 * attempt)
+              else:
+                  raise SystemExit(f"voice failed for scene {s['id']}")
+          PY
+      - run: |
+          git config user.name "chhoti-kahani-bot"; git config user.email "actions@users.noreply.github.com"
+          git checkout --orphan shorts-audio-tmp && git rm -rfq . && git clean -fdq
+          cp -r /tmp/out/. . && git add -A && git commit -qm "shorts audio $(date -u +%F' '%H:%M)"
+          git push -f origin HEAD:shorts-audio

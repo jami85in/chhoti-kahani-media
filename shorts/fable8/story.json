@@ -1,0 +1,48 @@
+{
+ "slug": "fable8",
+ "title": "लालची कुत्ता",
+ "source": "The dog and its reflection: Aesop's fable (Perry 133), widely retold in India (public domain)",
+ "voice": "hi-IN-MadhurNeural",
+ "style": "Vertical 9:16 video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. ",
+ "dog": "a scruffy brown street dog with floppy ears",
+ "end": " Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+ "hook_idea": "cold open on the roti falling into the water: 'कुत्ते की रोटी पानी में क्यों गिरी?'",
+ "scenes": [
+  {
+   "id": 1,
+   "say": "एक भूखे कुत्ते को कहीं से एक रोटी मिल गई। वह उसे मुँह में दबाकर ख़ुशी-ख़ुशी चल पड़ा।",
+   "show": "In a quiet Indian village lane, a scruffy brown street dog with floppy ears finds a round roti lying on a clean stone step, picks it up in his mouth, wags his tail and trots away happily. No people.",
+   "prompt": "Vertical 9:16 video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. In a quiet Indian village lane, a scruffy brown street dog with floppy ears finds a round roti lying on a clean stone step, picks it up in his mouth, wags his tail and trots away happily. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 2,
+   "say": "रास्ते में एक नदी थी। कुत्ता लकड़ी के पुल से उसे पार करने लगा।",
+   "show": "A scruffy brown street dog with floppy ears (the same dog as in <Image 1>), carrying a round roti in his mouth, walks onto a narrow wooden plank bridge over a calm clear stream in the countryside. Side view. No people.",
+   "prompt": "Vertical 9:16 video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. A scruffy brown street dog with floppy ears (the same dog as in <Image 1>), carrying a round roti in his mouth, walks onto a narrow wooden plank bridge over a calm clear stream in the countryside. Side view. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 3,
+   "say": "तभी उसने नीचे पानी में देखा। वहाँ एक और कुत्ता था, और उसके मुँह में भी रोटी थी!",
+   "show": "A scruffy brown street dog with floppy ears (the same dog as in <Image 1>) stops in the middle of the wooden bridge with the roti in his mouth and looks down; in the calm water below, his own reflection looks back, a dog with a roti in its mouth. His eyes widen.",
+   "prompt": "Vertical 9:16 video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. A scruffy brown street dog with floppy ears (the same dog as in <Image 1>) stops in the middle of the wooden bridge with the roti in his mouth and looks down; in the calm water below, his own reflection looks back, a dog with a roti in its mouth. His eyes widen. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 4,
+   "say": "लालची कुत्ते ने सोचा: वह रोटी भी मैं ही ले लूँगा!",
+   "show": "Close shot of a scruffy brown street dog with floppy ears (the same dog as in <Image 1>) on the wooden bridge, roti in his mouth, staring greedily down at the reflection in the water, narrowing his eyes and leaning forward.",
+   "prompt": "Vertical 9:16 video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. Close shot of a scruffy brown street dog with floppy ears (the same dog as in <Image 1>) on the wooden bridge, roti in his mouth, staring greedily down at the reflection in the water, narrowing his eyes and leaning forward. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 5,
+   "say": "वह ज़ोर से भौंका। मुँह खुलते ही उसकी अपनी रोटी पानी में गिर गई!",
+   "show": "A scruffy brown street dog with floppy ears (the same dog as in <Image 1>) on the wooden bridge opens his mouth wide to bark at the water, and the roti falls out of his mouth and drops into the stream with a splash and floats away.",
+   "prompt": "Vertical 9:16 video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. A scruffy brown street dog with floppy ears (the same dog as in <Image 1>) on the wooden bridge opens his mouth wide to bark at the water, and the roti falls out of his mouth and drops into the stream with a splash and floats away. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 6,
+   "say": "अब न वह रोटी रही, न यह। सीख: लालच का फल हमेशा बुरा होता है।",
+   "show": "A scruffy brown street dog with floppy ears (the same dog as in <Image 1>) sits on the wooden bridge with his ears drooping, looking sadly at the empty rippling water where only his own reflection, with no roti, looks back. Soft evening light.",
+   "prompt": "Vertical 9:16 video, 8 seconds, stylised 3D animated family film look, warm colourful lighting. A scruffy brown street dog with floppy ears (the same dog as in <Image 1>) sits on the wooden bridge with his ears drooping, looking sadly at the empty rippling water where only his own reflection, with no roti, looks back. Soft evening light. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  }
+ ]
+}

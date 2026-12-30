@@ -1,0 +1,29 @@
+name: shorts clips
+# Fetches the generated clips listed in shorts/<slug>/clips.json (public CDN links) and pushes them to branch shorts-clips.
+on:
+  workflow_dispatch:
+    inputs:
+      slug: { description: "folder under shorts/", default: "fable1" }
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p /tmp/out/${{ inputs.slug }}
+          python3 - <<'PY'
+          import json, subprocess
+          slug = "${{ inputs.slug }}"
+          for name, url in json.load(open(f"shorts/{slug}/clips.json")).items():
+              assert url.startswith("https://taaft-videogen.b-cdn.net/"), url
+              subprocess.run(["curl", "-fsSL", "--retry", "4", "-o", f"/tmp/out/{slug}/{name}.mp4", url], check=True)
+          PY
+          ls -la /tmp/out/${{ inputs.slug }}
+      - run: |
+          git config user.name "chhoti-kahani-bot"; git config user.email "actions@users.noreply.github.com"
+          git checkout --orphan shorts-clips-tmp && git rm -rfq . && git clean -fdq
+          cp -r /tmp/out/. . && git add -A && git commit -qm "shorts clips $(date -u +%F' '%H:%M)"
+          git push -f origin HEAD:shorts-clips
