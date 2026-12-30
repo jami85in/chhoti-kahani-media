@@ -2,7 +2,7 @@
 // allowance. Stops by itself on any check/captcha, on two failed submits, or at 0 videos left.
 // Q.items: {id, prompt, ori:'landscape'|'portrait', ref?:{id|src, t}}   Q.results: {id:url}   Q.log: [id, submitted, ahead, done]
 (() => {
-  if (window.Q && Q.timer) clearInterval(Q.timer);
+  if (window.Q && window.Q.timer) clearInterval(window.Q.timer);
   const old = window.Q || {};
   const Q = window.Q = { items: old.items || [], results: old.results || {}, log: old.log || [], cur: old.cur || null, fails: 0, busy: false, stop: '' };
   const now = () => new Date().toTimeString().slice(0, 5);
