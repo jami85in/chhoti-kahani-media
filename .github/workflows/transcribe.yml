@@ -1,0 +1,25 @@
+name: transcribe
+on:
+  workflow_dispatch:
+    inputs:
+      ref_branch: {required: true}
+      files: {required: true, description: "space separated paths in that branch"}
+permissions: {contents: read}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ inputs.ref_branch }}"}
+      - run: pip install -q faster-whisper
+      - env: {FILES: "${{ inputs.files }}"}
+        run: |
+          python3 - <<'PY'
+          import os
+          from faster_whisper import WhisperModel
+          m = WhisperModel("small", device="cpu", compute_type="int8")
+          for f in os.environ["FILES"].split():
+              s, i = m.transcribe(f, vad_filter=True)
+              print("TR", f, i.language, round(i.language_probability, 2), "|", " ".join(x.text.strip() for x in s), flush=True)
+          PY
