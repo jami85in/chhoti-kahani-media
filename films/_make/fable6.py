@@ -37,6 +37,6 @@ v=lambda n,r,p:{"voice":f"hi-IN-{n}Neural","rate":r,"pitch":p}
 d={"slug":"fable6","kind":"film","format":"landscape","title":"प्यासा कौआ","out":"Pyaasa_Kauaa_Full",
 "source":"Aesop, Perry 390 (public domain), told in Indian schools. Own Hindi retelling; the sparrow and the falling pebble are our additions.",
 "voices":{"narrator":v("Madhur","-3%","+0Hz"),"crow":v("Madhur","+8%","+28Hz"),"sparrow":v("Swara","+6%","+38Hz")},
-"hook":{"who":"narrator","say":"यह कहानी आप जानते हैं... पर पहला कंकड़ कौए ने नहीं डाला था!","scene":10},"scenes":sc}
+"hook":{"who":"narrator","say":"यह कहानी सब जानते हैं... पर पहला कंकड़ कौए ने नहीं डाला!","scene":10},"scenes":sc}
 json.dump(d,open("films/fable6/story.json","w"),ensure_ascii=False,indent=1)
 print(len(sc),"scenes",sum(len(x["say"].split()) for s in sc for x in s["lines"]),"words")
