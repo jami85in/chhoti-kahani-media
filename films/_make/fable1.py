@@ -42,6 +42,6 @@ v=lambda n,r,p:{"voice":f"hi-IN-{n}Neural","rate":r,"pitch":p}
 d={"slug":"fable1","kind":"film","format":"landscape","title":"शेर और चतुर खरगोश","out":"Sher_aur_Chatur_Khargosh_Full",
 "source":"Panchatantra, Mitra-bheda: Bhasuraka the lion and the hare (public domain). Own Hindi retelling.",
 "voices":{"narrator":v("Madhur","+0%","+0Hz"),"rabbit":v("Swara","+4%","+35Hz"),"lion":v("Madhur","-4%","-26Hz"),"deer":v("Swara","+0%","-6Hz")},
-"hook":{"who":"narrator","say":"एक नन्हा खरगोश... भूखे शेर के सामने। और वह जान-बूझकर देर से आया है।","scene":13},"scenes":sc}
+"hook":{"who":"narrator","say":"भूखे शेर के सामने नन्हा खरगोश... और वह जान-बूझकर देर से आया है!","scene":13},"scenes":sc}
 json.dump(d,open("films/fable1/story.json","w"),ensure_ascii=False,indent=1)
 print(len(sc),"scenes",sum(len(x["say"].split()) for s in sc for x in s["lines"]),"words")
