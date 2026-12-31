@@ -186,27 +186,18 @@ def put(buf, x, at): i = int(at * SR); m = min(len(x), N - i); buf[i:i + m] += x
 lev = lambda x: np.sqrt(np.mean(x[np.abs(x) > 0.01] ** 2)) if (np.abs(x) > 0.01).any() else 1
 for p, a, d, at in voice:
     x = fade(pcm(p, a, d).astype(float), 0.01, 0.06); put(vo, x * (0.12 / lev(x)), at - 0.05)
-sys.path.insert(0, str(Path(__file__).parent)); from voicecheck import share
-talk = {}
-def bed(sid):                                          # cut.json "beds": {"1-16": "04", "17-24": "17b"}  clean clip used where the scene's own clip talks
-    for k, c in cut.get("beds", {}).items():
-        lo, hi = (k.split("-") + [k])[:2]
-        if int(lo) <= sid <= int(hi): return clip_path(c)
-for p, a, d, at, v, sid in amb:
-    if p not in talk: talk[p] = share(p)
-    if talk[p] > 0.01:
-        p, a = bed(sid), 0.0
-        if p is None: continue
-        if p not in talk: talk[p] = share(p)
-        assert talk[p] <= 0.01, f"bed clip {p} contains speech"
-    x = pcm(p, a, d).astype(float)
-    if len(x) < SR // 5: continue
-    need = int(d * SR)
-    while len(x) < need: x = np.concatenate([x, x[::-1]])
-    x = np.clip(x[:need], -.9, .9); r = np.sqrt(np.mean(x ** 2)) + 1e-6; put(am, fade(x * min(3.0, 0.07 / r), 0.25, 0.25) * v / 0.5, at)
+# The generator's own sound is NEVER used: most clips carry babbling voices (owner heard "a call centre", 31 Dec). Our own soft breeze instead.
+def breeze(total):
+    n = int(total * SR); rng = np.random.default_rng(11); f = np.fft.rfftfreq(n, 1 / SR); sp = np.fft.rfft(rng.standard_normal(n))
+    x = np.fft.irfft(sp * np.where(f < 40, 0, 1 / np.sqrt(np.maximum(f, 40))) / (1 + (f / 650) ** 2), n); x /= np.sqrt(np.mean(x ** 2))
+    k = np.interp(np.arange(n), np.arange(0, n + 3 * SR, 3 * SR), rng.uniform(0.45, 1.0, len(np.arange(0, n + 3 * SR, 3 * SR))))
+    return x * k
+am = breeze(total) * st.get("breeze", 0.011)
 env = np.convolve(np.abs(vo), np.ones(SR // 5) / (SR // 5), "same"); duck = 1 - 0.6 * np.clip(env / 0.03, 0, 1)
-mix = vo + am * duck + drone(total) * st.get("drone", 0.016)
+back = am * duck + drone(total) * st.get("drone", 0.022)
+mix = vo + back
 mix[-int(1.2 * SR):] *= np.linspace(1, 0, int(1.2 * SR)); mix *= min(1, 0.95 / np.abs(mix).max())
+with wave.open(str(tmp / "background_only.wav"), "wb") as f: f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes((np.clip(back, -1, 1) * 32767).astype("<i2").tobytes())
 with wave.open(str(tmp / "mix.wav"), "wb") as f: f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes((mix * 32767).astype("<i2").tobytes())
 r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(tmp / "mix.wav"), "-af", "loudnorm=I=-14.5:TP=-2:LRA=11:print_format=json", "-f", "null", "-"], stderr=subprocess.PIPE, text=True).stderr
 m = json.loads(r[r.rindex("{"):r.rindex("}") + 1])
