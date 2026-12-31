@@ -1,3 +1,10 @@
+// The site stops polling a job's status while its tab is hidden, so finished clips waited until someone looked (found 31 Dec).
+// Keep the page thinking it is visible so status keeps updating in a background tab. One job at a time and the daily limit are unchanged.
+(() => { if (window.__visfix) return; window.__visfix = 1;
+  Object.defineProperty(document, 'visibilityState', { configurable: true, get: () => 'visible' });
+  Object.defineProperty(document, 'hidden', { configurable: true, get: () => false });
+  window.addEventListener('visibilitychange', e => e.stopImmediatePropagation(), true);
+})();
 // Paste into the generator tab (theresanaiforthat.com/@taaft/video-generator/). One job at a time, inside the daily
 // allowance. Stops by itself on any check/captcha, on two failed submits, or at 0 videos left.
 // Q.items: {id, prompt, ori:'landscape'|'portrait', ref?:{id|src, t}}   Q.results: {id:url}   Q.log: [id, submitted, ahead, done]
