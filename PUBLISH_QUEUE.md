@@ -41,3 +41,9 @@ Instagram and Threads profile photo set 31 Dec; Threads bio and YouTube link set
 
 # Clip queue note, 31 Dec 21:27 (overrides the 23:22 reminder text)
 The ORIGINAL generator tab is still alive outside our tab group and runs the queue by itself (it wrote 'ckq' at 21:23: F10_14 done 21:22, F10_16 since 21:23, then 17-22, then fable7). Tab 900467624 is only an observer: its timer is off, read results with JSON.parse(localStorage.getItem('ckq')). Do NOT start a second runner while the other one lives. Retakes F10_08b and F10_10b are NOT in that list; their prompts are in tab 900467624's Q.items[0..1] and must be added once the first tab stops or is closed.
+
+## Instagram and Facebook link (31 Dec, 21:55)
+- Instagram @chhotikahani.badiseekh1 is connected to the Chhoti Kahani Facebook Page; seen on both sides.
+- "Recommend on Facebook" is not offered on this account's website settings and the owner cannot find it in the app. Do not ask him for it again.
+- Accounts Center > Cross-profile experiences > Your stories, reels and posts: Instagram stories and posts are set to share automatically to the owner's PERSONAL Facebook profile (both switches on, no Reels switch). Not changed; waiting for his yes to switch both off.
+- Keep posting to the Page by hand. Check the Page before each post, in case a Reel arrives there by itself.
