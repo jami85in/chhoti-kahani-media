@@ -12,7 +12,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: "${{ inputs.ref_branch }}"}
-      - run: pip install -q faster-whisper
+      - run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - run: pip install -q faster-whisper "av<16"
       - env: {FILES: "${{ inputs.files }}"}
         run: |
           python3 - <<'PY'
@@ -20,6 +21,6 @@ jobs:
           from faster_whisper import WhisperModel
           m = WhisperModel("small", device="cpu", compute_type="int8")
           for f in os.environ["FILES"].split():
-              s, i = m.transcribe(f, vad_filter=True)
+              import subprocess; subprocess.run(["ffmpeg","-v","error","-y","-i",f,"-vn","-ac","1","-ar","16000","/tmp/a.wav"]); s, i = m.transcribe("/tmp/a.wav", vad_filter=True)
               print("TR", f, i.language, round(i.language_probability, 2), "|", " ".join(x.text.strip() for x in s), flush=True)
           PY
