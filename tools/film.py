@@ -58,7 +58,7 @@ def chunks(say, words, maxc):
     phrases, cur = [], []
     for t, w in pairs:                                # 1) break at sentence ends and pauses, and at commas once the phrase is long enough
         cur.append((t, w))
-        if t[-1] in "।!?" or (t[-1] == ":" and width(cur) > 8) or t.endswith("...") or (t[-1] in ",;" and width(cur) > maxc * 0.4): phrases.append(cur); cur = []
+        if t[-1] in "।!?" or (t[-1] == ":" and width(cur) > 8) or t.endswith("...") or (t[-1] in ",;" and width(cur) > maxc * 0.3): phrases.append(cur); cur = []
     if cur: phrases.append(cur)
     out = []
     for c in phrases:                                 # 2) a phrase that is still too long is cut into even pieces, never leaving an orphan word
@@ -210,5 +210,5 @@ ff("-i", tmp / "joined.mp4", "-i", tmp / "final.wav", "-filter_complex", f"[0:v]
 json.dump([[round(a, 3), round(b, 3), c, s_] for a, b, c, s_, _ in events], open(W / "out/events.json", "w"), ensure_ascii=False)
 srt = lambda t: f"{int(t // 3600):02d}:{int(t % 3600 // 60):02d}:{int(t % 60):02d},{int(t % 1 * 1000):03d}"
 (W / "out/captions_hi.srt").write_text("".join(f"{i + 1}\n{srt(a)} --> {srt(b)}\n{c}\n\n" for i, (a, b, c, *_ ) in enumerate(events)), encoding="utf-8")
-(W / "out/chapters.txt").write_text("".join(f"{int(-(-a // 1) // 60)}:{int(-(-a // 1) % 60):02d} {c}\n" for a, c in chapters), encoding="utf-8")
+(W / "out/chapters.txt").write_text("".join(f"{round(a) // 60}:{round(a) % 60:02d} {c}\n" for a, c in chapters), encoding="utf-8")
 print(out, f"{total:.2f}s", len(events), "captions, shortest", round(min(e[1] - e[0] for e in events), 2), "| scenes end", round(end_at, 1))

@@ -14,12 +14,12 @@
   "fox": {
    "voice": "hi-IN-SwaraNeural",
    "rate": "+2%",
-   "pitch": "+4Hz"
+   "pitch": "-12Hz"
   },
   "squirrel": {
    "voice": "hi-IN-SwaraNeural",
-   "rate": "+8%",
-   "pitch": "+45Hz"
+   "rate": "+14%",
+   "pitch": "+95Hz"
   }
  },
  "hook": {
