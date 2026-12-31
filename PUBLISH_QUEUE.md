@@ -95,3 +95,4 @@ The ORIGINAL generator tab is still alive outside our tab group and runs the que
 - fable7 realistic clips checked and good: L7_hare, L7_tort, L7_meet, L7_hook, R7_01, 07, 08, 09, 11, place. Queue holds the other 22; Generator limit resets 05:30.
 - fable1 realistic list: films/fable1/shots_v2.json (built by an outside script; edit the json directly).
 - YouTube Studio: after choosing Public and Done, press Save and wait for the message "Changes saved"; the first click is sometimes ignored.
+- READY for Instagram 1 Jan 19:03: reels/f2_r2.mp4 (edited repeat of f2: opens on the laugh, new hook, shorter, clean sound), caption reels/f2_r2.txt. Not yet posted.
