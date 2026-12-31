@@ -75,3 +75,9 @@ The ORIGINAL generator tab is still alive outside our tab group and runs the que
 - The old generator tab holds those items in memory; the owner is asked to close it. When it is closed: reload tab 900467624, eval tools/queue_runner.js, set Q.items = remaining F10 items from localStorage 'ckq' + 08b, 10b (prompts in localStorage 'ckq_next') + look_test items, Q.results from 'ckq'. First check no job is running.
 - Reference pictures switch the generator to "Quality" (slower, richer motion; about 40 min instead of 19). The site also takes our own voice as audio for talking characters, untested.
 - Real-looking video: set "altered content" to Yes in YouTube Studio.
+
+## Queue taken over, 31 Dec 23:14 (this is the current state)
+- The owner closed the old tab. Tab 900467624 now runs tools/queue_runner.js; tone on; guard stops it if another tab writes the old list (Q.stop "another runner"). Backup of the old list: localStorage 'ckq_backup'.
+- Order: F10_21 (since 23:10), F10_22, L7_hare, L7_tort (realistic masters, text only), F10_08b, F10_10b, L7_meet, L7_face, L7_feet, L7_hook (with reference pictures, about 40 min each). 49 videos left at 23:13, reset 05:30.
+- fable10 in hand and good: 01, 02b, 03-09, 11-20. 14: use only the first 2.5 s (later the eyes are closed and she looks dead). 20: camera tilts up, best from 2 s.
+- CHECK after L7_tort: choose reference times (full body, side view), update t in Q.items for the four later clips before L7_meet starts.
