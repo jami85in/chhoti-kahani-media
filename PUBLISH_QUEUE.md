@@ -13,7 +13,9 @@ When a film goes Public, set Related video on the NEW id. fable1 Short stays zmo
 Deleted for good (owner said yes): wQlJ3NL_9vw, 1babB5BaxLs.
 
 # Instagram Reels posted
-f2 (29 Dec), f4 (30 Dec), f10 and f9 (31 Dec, owner asked for the new ones). Next daily: f5, f6, f7, f8.
+f2 (29 Dec), f4 (30 Dec), f10, f9, f5, f7, f6, f8, f1 (31 Dec; owner said post all at once, then repeat a few in the coming days). ALL shorts so far are posted.
+f2 and f4 on Instagram still have the old background voices.
+REPEATS: never the identical file. Instagram's own page (creators.instagram.com/recommendations-and-Originality) says of identical content only the original is recommended; edited content counts as original. So a repeat = new opening shot, new hook text, new caption (or a scene cut from the full film). Order: f2 and f4 first (clean sound, new opening), then whichever had the most views (INSTAGRAM insights). One a day, a new Short takes the slot when there is one.
 Instagram check 31 Dec 18:20: 4 Reels, 419 people reached, 538 views, 11 interactions, 0 profile visits, 0 link taps, 0 followers. Film address added as a comment on the f9 Reel.
 
 # Threads (owner approved 31 Dec 18:54: sign in, first post, then ONE post a day)
