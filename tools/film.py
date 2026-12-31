@@ -54,15 +54,21 @@ def chunks(say, words, maxc):
         a, b = words[0][0], words[-1][1]; tot = sum(len(t) for t in toks); acc = 0; words2 = []
         for t in toks: words2.append([a + (b - a) * acc / tot, a + (b - a) * (acc + len(t)) / tot, t]); acc += len(t)
         words = words2
-    out, cur = [], []
-    for t, w in zip(toks, words):
-        if cur and len(" ".join(x for x, _ in cur)) + len(t) + 1 > maxc: out.append(cur); cur = []
+    pairs = list(zip(toks, words)); width = lambda c: len(" ".join(x for x, _ in c))
+    phrases, cur = [], []
+    for t, w in pairs:                                # 1) break at sentence ends and pauses, and at commas once the phrase is long enough
         cur.append((t, w))
-        if t[-1] in "।!?:" or (t[-1] in ",;" and len(" ".join(x for x, _ in cur)) > maxc * 0.45) or t.endswith("..."): out.append(cur); cur = []
-    if cur: out.append(cur)
+        if t[-1] in "।!?:" or t.endswith("...") or (t[-1] in ",;" and width(cur) > maxc * 0.4): phrases.append(cur); cur = []
+    if cur: phrases.append(cur)
+    out = []
+    for c in phrases:                                 # 2) a phrase that is still too long is cut into even pieces, never leaving an orphan word
+        while c:
+            k = -(-width(c) // maxc)
+            if k <= 1: out.append(c); break
+            goal = width(c) / k; i = min(range(1, len(c)), key=lambda i: abs(width(c[:i]) - goal)); out.append(c[:i]); c = c[i:]
     merged = []
-    for c in out:                                     # no single short word alone if it fits the previous piece
-        if merged and len(c) == 1 and len(" ".join(x for x, _ in merged[-1] + c)) <= maxc * 1.15 and merged[-1][-1][0][-1] not in "।!?": merged[-1] += c
+    for c in out:                                     # 3) a lone short word joins the piece before it when it fits
+        if merged and len(c) == 1 and width(merged[-1] + c) <= maxc and merged[-1][-1][0][-1] not in "।!?": merged[-1] += c
         else: merged.append(c)
     return [(" ".join(t for t, _ in c), c[0][1][0], c[-1][1][1]) for c in merged]
 
@@ -82,7 +88,7 @@ def drone(total):
     return (y / (np.abs(y).max() + 1e-9))[:int(total * SR)]
 
 
-MAXC = 32 if LAND else 17
+MAXC = 38 if LAND else 17
 order = cut.get("order") or [s["id"] for s in st["scenes"]]
 scenes = {s["id"]: s for s in st["scenes"]}
 voice, amb, events, segs, chapters = [], [], [], [], []
@@ -142,7 +148,7 @@ events.sort()
 for k in range(len(events)):
     nxt = events[k + 1][0] if k + 1 < len(events) else end_at
     events[k][1] = min(max(events[k][1] + 0.25, events[k][0] + 0.7), nxt - 0.02)
-size, mv, hook, hmv = (82, 56, 118, 90) if LAND else (128, 520, 175, 1180)
+size, mv, hook, hmv = (102, 50, 132, 80) if LAND else (128, 520, 175, 1180)
 head = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {VW}
@@ -155,15 +161,15 @@ Style: Cap,Poppins,{size},&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,10
 Style: Dlg,Poppins,{size},&H008CE6FF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,{5 if LAND else 10},2,2,90,90,{mv},1
 Style: Hook,Poppins,{hook},&H0040D8FF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,{8 if LAND else 11},4,2,80,80,{hmv},1
 Style: Title,Poppins,{170 if LAND else 190},&H0040D8FF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,11,5,5,60,60,0,1
-Style: Sub,Poppins,{58 if LAND else 70},&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,5,2,5,60,60,0,1
+Style: Sub,Poppins,{84 if LAND else 70},&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,5,2,5,60,60,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
 L = [f"Dialogue: 0,{ts(a)},{ts(b)},{sty},,0,0,{m},,{{\\fad(40,40)}}{c}" for a, b, c, sty, m in events]
 if LAND:
-    L += [f"Dialogue: 2,{ts(title_at + .15)},{ts(title_at + 2.0)},Title,,0,0,0,,{{\\fad(200,250)\\pos({VW // 2},{int(VH * .44)})}}{st['title']}",
-          f"Dialogue: 2,{ts(title_at + .15)},{ts(title_at + 2.0)},Sub,,0,0,0,,{{\\fad(200,250)\\pos({VW // 2},{int(VH * .60)})}}छोटी कहानी, बड़ी सीख",
+    L += [f"Dialogue: 2,{ts(title_at + .15)},{ts(title_at + 2.0)},Title,,0,0,0,,{{\\fad(200,250)\\pos({VW // 2},{int(VH * cut.get("title_y", .20))})}}{st['title']}",
+          f"Dialogue: 2,{ts(title_at + .15)},{ts(title_at + 2.0)},Sub,,0,0,0,,{{\\fad(200,250)\\pos({VW // 2},{int(VH * (cut.get("title_y", .20) + .15))})}}छोटी कहानी, बड़ी सीख",
           f"Dialogue: 2,{ts(end_at + .2)},{ts(total - .1)},Sub,,0,0,0,,{{\\fad(300,300)\\pos({VW // 2},{int(VH * .16)})}}कहानी अच्छी लगी? चैनल को Subscribe कीजिए"]
 (tmp / "caps.ass").write_text(head + "\n".join(L) + "\n", encoding="utf-8")
 # ---------- sound (own pass)
@@ -182,9 +188,9 @@ env = np.convolve(np.abs(vo), np.ones(SR // 5) / (SR // 5), "same"); duck = 1 - 
 mix = vo + am * duck + drone(total) * st.get("drone", 0.016)
 mix[-int(1.2 * SR):] *= np.linspace(1, 0, int(1.2 * SR)); mix *= min(1, 0.95 / np.abs(mix).max())
 with wave.open(str(tmp / "mix.wav"), "wb") as f: f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes((mix * 32767).astype("<i2").tobytes())
-r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(tmp / "mix.wav"), "-af", "loudnorm=I=-15:TP=-2:LRA=11:print_format=json", "-f", "null", "-"], stderr=subprocess.PIPE, text=True).stderr
+r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(tmp / "mix.wav"), "-af", "loudnorm=I=-14.5:TP=-2:LRA=11:print_format=json", "-f", "null", "-"], stderr=subprocess.PIPE, text=True).stderr
 m = json.loads(r[r.rindex("{"):r.rindex("}") + 1])
-ff("-i", tmp / "mix.wav", "-af", f"loudnorm=I=-15:TP=-2:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true,alimiter=limit=0.79:level=0", "-ar", SR, "-ac", 2, tmp / "final.wav")
+ff("-i", tmp / "mix.wav", "-af", f"loudnorm=I=-14.5:TP=-2:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true,alimiter=limit=0.79:level=0", "-ar", SR, "-ac", 2, tmp / "final.wav")
 # ---------- picture + mux
 (tmp / "list.txt").write_text("".join(f"file '{s}'\n" for s in segs)); ff("-f", "concat", "-safe", 0, "-i", tmp / "list.txt", "-c", "copy", tmp / "joined.mp4")
 out = W / "out" / f"{st['out']}.mp4"; br = "3600k" if LAND else "4200k"
