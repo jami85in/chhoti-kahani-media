@@ -87,3 +87,11 @@ The ORIGINAL generator tab is still alive outside our tab group and runs the que
 - fable10 review round 1: pictures 76 FAIL, sound 84, packaging 82. Fix clips F10_21b (grapes fall), F10_09b (eyes with pupils), F10_20b (tall trellis with grapes), F10_07c (evening jump) are next in the queue; cut.json, voices (squirrel higher, fox lower), captions, chapters and description already changed. When the four are in: fetch, look, adjust t0, render, new contact sheets, re-review ONLY the picture reviewer's points (and voices), then publish.
 - Speed: 13 min a clip 00:38-01:03 (22 min in the evening).
 - Clips are 864x480 enlarged to 1080p. Idea for the owner's yes: free open-source upscaler (Real-ESRGAN) in the public repo's Actions.
+
+## State 1 Jan 03:50 (overrides older fox, Facebook and queue lines)
+- FOX PUBLIC on YouTube: film https://youtu.be/e3ECYIhGck0 , Short nvMGOugh0DQ (Related video = film, film link on top). Both checked in Studio: no notices.
+- Threads (Buffer): fox film 1 Jan 19:03; fable 1 moved to 3 Jan 21:41. Next free: 4 Jan (fox Short nvMGOugh0DQ is unused on Threads).
+- Facebook Reels: fox 1 Jan 19:11; fable 5 moved to 8 Jan; others unchanged (2 to 7 Jan). 9 Jan on is empty.
+- fable7 realistic clips checked and good: L7_hare, L7_tort, L7_meet, L7_hook, R7_01, 07, 08, 09, 11, place. Queue holds the other 22; Generator limit resets 05:30.
+- fable1 realistic list: films/fable1/shots_v2.json (built by an outside script; edit the json directly).
+- YouTube Studio: after choosing Public and Done, press Save and wait for the message "Changes saved"; the first click is sometimes ignored.

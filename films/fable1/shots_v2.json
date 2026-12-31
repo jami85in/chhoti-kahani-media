@@ -1,0 +1,459 @@
+{
+ "note": "fable1 (lion and hare) in the realistic look (v2). Script lines unchanged except where edit_notes says so. Masters K1_lion, K1_hare, K1_well first (text only); check them and choose reference times before the clips with refs run.",
+ "items": [
+  {
+   "id": "K1_lion",
+   "scene": 2,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Medium side shot at the animal's eye level, camera still. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, soft misty early-morning light, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a scar-free broad nose and amber eyes stands on the forest floor, body facing right, whole body in frame, then slowly turns its head towards the camera. Only one lion. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "K1_hare",
+   "scene": 8,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Medium side shot at the animal's eye level, camera still. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, soft misty early-morning light, a real wild Indian hare (Lepus nigricollis, not a rabbit) with a long lean body, warm brown fur flecked with grey, very long ears, a black patch on the back of the neck and large dark-brown eyes sits upright and alert on brown leaves, body facing left, ears raised, whole body in frame, then slowly turns its head towards the camera. Only one hare. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "K1_well",
+   "scene": 9,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, empty landscape, filmed on a 35mm cinema camera, deep focus, lifelike stone and leaf texture, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Wide shot, camera still. A wide old round stone well with a low mossy stone rim about knee-high, in a clearing of an open dry teak forest with brown fallen leaves, bright soft midday light through the leaves, dry leaves drifting down. No animals. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "K1_01",
+   "scene": 1,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Low wide shot, camera slowly moving forward. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, soft misty early-morning light, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a scar-free broad nose and amber eyes stands side-on between the trunks, facing right, lifts its head and roars powerfully, breath visible in the cold air. Only one lion. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "K1_birds",
+   "scene": 1,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, real birds, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Wide shot looking across the treetops, camera still. Above an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, soft misty early-morning light, a large flock of green parakeets bursts out of the trees and flies away to the left. No other animals. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "K1_02b",
+   "scene": 2,
+   "size": "detail",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Close shot at ground level, camera moving back slowly. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, soft misty early-morning light, the heavy front paws of a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a scar-free broad nose and amber eyes walk slowly towards the camera over dry leaves, dust rising. Only the legs and paws in frame. Only one lion. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "K1_03",
+   "scene": 3,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, real animals, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Side tracking shot, camera moving fast beside the animals. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, soft misty early-morning light, a herd of five real spotted deer runs at full speed from left to right between the trunks, leaves flying. The running never stops during the whole video. Only deer. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "K1_03b",
+   "scene": 3,
+   "size": "close",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, real animals, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Medium shot from below, camera still. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, soft misty early-morning light, three real grey langur monkeys with black faces leap one after another from branch to branch, moving to the right. Only monkeys. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "K1_04b",
+   "scene": 4,
+   "size": "close",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Close shot, three-quarter view, camera still. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, soft morning light, the head of one real female spotted deer without antlers, facing right, ears slowly folding back, then its head bows low. Only one deer. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "K1_06",
+   "scene": 6,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Wide shot, camera very slowly moving forward. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, dim blue dusk light, one real female spotted deer without antlers stands alone with lowered head beside an empty round bed of flattened grass under a big tree. Only one deer. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "K1_06b",
+   "scene": 6,
+   "size": "detail",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, empty landscape, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Close shot at ground level, camera still. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, dim blue dusk light, an empty round bed of flattened grass between tree roots, one dry leaf falls slowly onto it. No animals. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "K1_12b",
+   "scene": 12,
+   "size": "detail",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Close shot at ground level, camera still. In front of a dark rock cave with a flat grey boulder in front, in an open dry teak forest with brown fallen leaves, hot hard afternoon light, the dark tail tuft of a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a scar-free broad nose and amber eyes whips from side to side above dry dusty ground. Only the tail and hind legs in frame. Only one lion. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "K1_21",
+   "scene": 21,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, empty landscape, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Wide shot, camera still. From a wide old round stone well with a low mossy stone rim about knee-high, in a clearing of an open dry teak forest with brown fallen leaves, low warm golden late-afternoon light, a huge fountain of water suddenly bursts high out of the well and falls back over the rim, drops shining in the light. No animals. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "K1_21b",
+   "scene": 21,
+   "size": "detail",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, empty landscape, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Close shot looking straight down from above, camera still. In low warm golden late-afternoon light, the dark round water surface inside an old stone well, wide rings spreading and slowly becoming calm. No animals. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "K1_22b",
+   "scene": 22,
+   "size": "close",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, real animals, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Medium shot, camera still. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, golden evening light, one real female spotted deer without antlers on the left and two real grey langur monkeys on the right stand close together facing the camera, and all lift their heads at the same moment, alert. Only these three animals. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "K1_23b",
+   "scene": 23,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, real animals, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Very wide shot, camera slowly rising. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, golden evening light, a herd of real spotted deer grazes calmly in a clearing, one real peacock walks between them. Only these animals. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "K1_02",
+   "scene": 2,
+   "size": "face",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Medium front shot at eye level, camera slowly moving back. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, soft misty early-morning light, the same lion as in <Image 1>, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a scar-free broad nose and amber eyes, walks slowly and heavily straight towards the camera, head low, eyes fixed ahead. Only one lion. Use the image only for the animal's look, not its background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_lion",
+     "t": 2.0
+    }
+   ]
+  },
+  {
+   "id": "K1_04",
+   "scene": 4,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, real animals, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Wide side shot, camera still. In front of a dark rock cave with a flat grey boulder in front, in an open dry teak forest with brown fallen leaves, soft morning light, on the right the same lion as in <Image 1>, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a scar-free broad nose and amber eyes, lies on the flat boulder facing left, head raised. On the left, several metres away, three real spotted deer and two real grey langur monkeys stand facing right, heads low. Only one lion. Use the image only for the animal's look, not its background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_lion",
+     "t": 2.0
+    }
+   ]
+  },
+  {
+   "id": "K1_05",
+   "scene": 5,
+   "size": "face",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Close shot from slightly below, three-quarter view, camera very slowly moving closer. In front of a dark rock cave with a flat grey boulder in front, in an open dry teak forest with brown fallen leaves, soft morning light, the same lion as in <Image 1>, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a scar-free broad nose and amber eyes, looks down to the left with half-closed cold eyes, then slowly bares its teeth a little. Whole head and mane in frame. Only one lion. Use the image only for the animal's look, not its background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_lion",
+     "t": 2.0
+    }
+   ]
+  },
+  {
+   "id": "K1_07",
+   "scene": 7,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, real animals, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Wide shot, camera slowly moving forward. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, soft morning light, the same hare as in <Image 1>, a real wild Indian hare (Lepus nigricollis, not a rabbit) with a long lean body, warm brown fur flecked with grey, very long ears, a black patch on the back of the neck and large dark-brown eyes, sits small and alone in the middle of a leaf-covered clearing, facing left. Far behind it three real spotted deer stand still, looking at it. Only one hare. Use the image only for the animal's look, not its background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_hare",
+     "t": 1.5
+    }
+   ]
+  },
+  {
+   "id": "K1_08",
+   "scene": 8,
+   "size": "face",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Close shot, three-quarter view, whole head and ears in frame, camera still. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, soft morning light, the same hare as in <Image 1>, a real wild Indian hare (Lepus nigricollis, not a rabbit) with a long lean body, warm brown fur flecked with grey, very long ears, a black patch on the back of the neck and large dark-brown eyes, sits calmly facing right, ears slowly rise one after the other, nose twitching. Only one hare. Use the image only for the animal's look, not its background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_hare",
+     "t": 1.5
+    }
+   ]
+  },
+  {
+   "id": "K1_09",
+   "scene": 9,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Side shot at the height of the rim, camera still. At the same well as in <Image 2>, a wide old round stone well with a low mossy stone rim about knee-high, in a clearing of an open dry teak forest with brown fallen leaves, bright soft midday light through the leaves, the same hare as in <Image 1>, a real wild Indian hare (Lepus nigricollis, not a rabbit) with a long lean body, warm brown fur flecked with grey, very long ears, a black patch on the back of the neck and large dark-brown eyes, stands with its front paws on the mossy rim, facing right, and leans forward to look down into the well, then suddenly freezes with ears straight up. Only one hare. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_hare",
+     "t": 1.5
+    },
+    {
+     "id": "K1_well",
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "K1_10",
+   "scene": 10,
+   "size": "detail",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. View from above over the edge of an old mossy stone well rim, camera still, bright soft midday light through the leaves. On the dark still water below, the mirrored face of the same hare as in <Image 1>, a real wild Indian hare (Lepus nigricollis, not a rabbit) with a long lean body, warm brown fur flecked with grey, very long ears, a black patch on the back of the neck and large dark-brown eyes, looking up, sharp and clear, tiny ripples passing through the reflection. Only the reflection is visible. Only one hare. Use the image only for the animal's look, not its background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_hare",
+     "t": 1.5
+    }
+   ]
+  },
+  {
+   "id": "K1_11",
+   "scene": 11,
+   "size": "face",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Medium shot at ground level, camera very slowly moving closer. Bright soft midday light through the leaves, the same hare as in <Image 1>, a real wild Indian hare (Lepus nigricollis, not a rabbit) with a long lean body, warm brown fur flecked with grey, very long ears, a black patch on the back of the neck and large dark-brown eyes, crouches relaxed on dry leaves against the mossy stones of the same well as in <Image 2>, facing left, slowly licking one front paw, ears lying back. Only one hare. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_hare",
+     "t": 1.5
+    },
+    {
+     "id": "K1_well",
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "K1_12",
+   "scene": 12,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Wide side shot, camera still. In front of a dark rock cave with a flat grey boulder in front, in an open dry teak forest with brown fallen leaves, hot hard afternoon light, the same lion as in <Image 1>, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a scar-free broad nose and amber eyes, paces restlessly from right to left, head low, tail whipping. The pacing never stops during the whole video. Only one lion. Use the image only for the animal's look, not its background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_lion",
+     "t": 2.0
+    }
+   ]
+  },
+  {
+   "id": "K1_13",
+   "scene": 13,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, real animals, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Low side shot at ground level, camera still. In front of a dark rock cave, hot hard afternoon light, on the right the same lion as in <Image 1>, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a scar-free broad nose and amber eyes, facing left, slowly lowers its giant head to the ground. On the left the same hare as in <Image 2>, a real wild Indian hare (Lepus nigricollis, not a rabbit) with a long lean body, warm brown fur flecked with grey, very long ears, a black patch on the back of the neck and large dark-brown eyes, sits upright facing right, completely still, about as tall as the lion's lower front leg. A clear gap of one metre stays between them. One lion and one hare only. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_lion",
+     "t": 2.0
+    },
+    {
+     "id": "K1_hare",
+     "t": 1.5
+    }
+   ]
+  },
+  {
+   "id": "K1_14",
+   "scene": 14,
+   "size": "face",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, real animals, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Close shot from slightly above, over the blurred dark mane of a lion in the right foreground, camera still. Hot hard afternoon light, grey rock behind, the same hare as in <Image 1>, a real wild Indian hare (Lepus nigricollis, not a rabbit) with a long lean body, warm brown fur flecked with grey, very long ears, a black patch on the back of the neck and large dark-brown eyes, sits upright facing the camera, ears half lowered, nose twitching, one front paw slightly raised. Only one hare is sharp. Use the image only for the animal's look, not its background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_hare",
+     "t": 1.5
+    }
+   ]
+  },
+  {
+   "id": "K1_15",
+   "scene": 15,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Medium shot at the hare's eye level, camera very slowly moving closer. In front of a dark rock cave, hot hard afternoon light, the same hare as in <Image 1>, a real wild Indian hare (Lepus nigricollis, not a rabbit) with a long lean body, warm brown fur flecked with grey, very long ears, a black patch on the back of the neck and large dark-brown eyes, rises onto its hind legs, chest and ears straight up, facing left, and holds still. Only one hare. Use the image only for the animal's look, not its background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_hare",
+     "t": 1.5
+    }
+   ]
+  },
+  {
+   "id": "K1_16",
+   "scene": 16,
+   "size": "face",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Extreme close shot, front view, eyes and nose fill the frame, camera very slowly moving closer. Hot hard afternoon light, the same lion as in <Image 1>, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a scar-free broad nose and amber eyes, nose wrinkled in a deep snarl, eyes fixed on the camera, wind moving the mane. Only one lion. Use the image only for the animal's look, not its background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_lion",
+     "t": 2.0
+    }
+   ]
+  },
+  {
+   "id": "K1_17",
+   "scene": 17,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, real animals, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Wide side tracking shot, camera moving beside the animals. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, low warm golden late-afternoon light, on the right the same hare as in <Image 2>, a real wild Indian hare (Lepus nigricollis, not a rabbit) with a long lean body, warm brown fur flecked with grey, very long ears, a black patch on the back of the neck and large dark-brown eyes, hops ahead from left to right along a narrow path. On the left, about four metres behind, the same lion as in <Image 1>, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a scar-free broad nose and amber eyes, strides after it from left to right, head low. They keep moving during the whole video. One lion and one hare only. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_lion",
+     "t": 2.0
+    },
+    {
+     "id": "K1_hare",
+     "t": 1.5
+    }
+   ]
+  },
+  {
+   "id": "K1_18",
+   "scene": 18,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, real animals, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Medium side shot, camera still. At a wide old round stone well with a low mossy stone rim about knee-high, in a clearing of an open dry teak forest with brown fallen leaves, low warm golden late-afternoon light, on the left the same hare as in <Image 2>, a real wild Indian hare (Lepus nigricollis, not a rabbit) with a long lean body, warm brown fur flecked with grey, very long ears, a black patch on the back of the neck and large dark-brown eyes, sits on the ground beside the well facing right, looking at the well. On the right, behind the well, the same lion as in <Image 1>, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a scar-free broad nose and amber eyes, stands facing left and stares at the well. A clear gap stays between them. One lion and one hare only. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_lion",
+     "t": 2.0
+    },
+    {
+     "id": "K1_hare",
+     "t": 1.5
+    }
+   ]
+  },
+  {
+   "id": "K1_19",
+   "scene": 19,
+   "size": "detail",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. View from above over the edge of an old mossy stone well rim, camera still, low warm golden late-afternoon light. On the dark still water below, the mirrored face of the same lion as in <Image 1>, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a scar-free broad nose and amber eyes, looking up with a snarl, sharp and clear, tiny ripples passing through the reflection. Only the reflection is visible. Only one lion. Use the image only for the animal's look, not its background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_lion",
+     "t": 2.0
+    }
+   ]
+  },
+  {
+   "id": "K1_19b",
+   "scene": 19,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Side shot at the height of the rim, camera still. At the same well as in <Image 2>, a wide old round stone well with a low mossy stone rim about knee-high, in a clearing of an open dry teak forest with brown fallen leaves, low warm golden late-afternoon light, the same lion as in <Image 1>, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a scar-free broad nose and amber eyes, stands behind the well with both front paws on the ground, facing left, and slowly lowers its head over the rim to look down. Only one lion. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_lion",
+     "t": 2.0
+    },
+    {
+     "id": "K1_well",
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "K1_20",
+   "scene": 20,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Low side shot, camera still. At the same well as in <Image 2>, a wide old round stone well with a low mossy stone rim about knee-high, in a clearing of an open dry teak forest with brown fallen leaves, low warm golden late-afternoon light, the same lion as in <Image 1>, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a scar-free broad nose and amber eyes, facing left, head over the rim, roars down into the well with all its strength, mane shaking. Only one lion. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_lion",
+     "t": 2.0
+    },
+    {
+     "id": "K1_well",
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "K1_21c",
+   "scene": 21,
+   "size": "face",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Medium shot at the hare's eye level, camera still. In a leaf-covered forest clearing, low warm golden late-afternoon light, the same hare as in <Image 1>, a real wild Indian hare (Lepus nigricollis, not a rabbit) with a long lean body, warm brown fur flecked with grey, very long ears, a black patch on the back of the neck and large dark-brown eyes, sits upright facing right, ears flicking back once as fine water drops fall around it, then stays calm. Only one hare. Use the image only for the animal's look, not its background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_hare",
+     "t": 1.5
+    }
+   ]
+  },
+  {
+   "id": "K1_22",
+   "scene": 22,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, real animals, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Medium side shot at the hare's eye level, camera still. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, golden evening light, on the left the same hare as in <Image 1>, a real wild Indian hare (Lepus nigricollis, not a rabbit) with a long lean body, warm brown fur flecked with grey, very long ears, a black patch on the back of the neck and large dark-brown eyes, sits upright facing right. On the right one real female spotted deer without antlers lowers its head gently towards it. One hare and one deer only. Use the image only for the animal's look, not its background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_hare",
+     "t": 1.5
+    }
+   ]
+  },
+  {
+   "id": "K1_23",
+   "scene": 23,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, real animals, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Wide shot, camera slowly moving back. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, golden evening light, the same hare as in <Image 1>, a real wild Indian hare (Lepus nigricollis, not a rabbit) with a long lean body, warm brown fur flecked with grey, very long ears, a black patch on the back of the neck and large dark-brown eyes, sits on top of a low flat rock, facing left, calm, ears raised, a golden rim of light around it. Behind it, softly blurred, spotted deer graze. Only one hare. Use the image only for the animal's look, not its background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_hare",
+     "t": 1.5
+    }
+   ]
+  }
+ ],
+ "order_text_only": [
+  "K1_lion",
+  "K1_hare",
+  "K1_well",
+  "K1_01",
+  "K1_birds",
+  "K1_02b",
+  "K1_03",
+  "K1_03b",
+  "K1_04b",
+  "K1_06",
+  "K1_06b",
+  "K1_12b",
+  "K1_21",
+  "K1_21b",
+  "K1_22b",
+  "K1_23b"
+ ],
+ "order_refs": [
+  "K1_02",
+  "K1_04",
+  "K1_05",
+  "K1_07",
+  "K1_08",
+  "K1_09",
+  "K1_10",
+  "K1_11",
+  "K1_12",
+  "K1_13",
+  "K1_14",
+  "K1_15",
+  "K1_16",
+  "K1_17",
+  "K1_18",
+  "K1_19",
+  "K1_19b",
+  "K1_20",
+  "K1_21c",
+  "K1_22",
+  "K1_23"
+ ]
+}
