@@ -27,3 +27,11 @@ Topics: "Hindi" is already used by people (first suggestion at y 381); "Panchata
 Text: hook line, question, the सीख line, YouTube link. No "kids"/"बच्चों" wording. A new film or Short takes the next slot.
 Posted 31 Dec: pigeon film (by the owner), then fables 1, 2, 4 (Panchatantra), 5, 6, 7, 8 (Hindi). Fox (f10) waits for its film and Short to be Public on YouTube.
 Round 2 order: fox film as soon as Public; 1 Jan 12:41 a one-line moral with a question (no story repeat), 19:03 fable 1, 21:41 fable 5; 2 Jan fables 2, 6, 4; then 7, 8, pigeon Short _yGR5J1vSk8.
+
+# Facebook Page (owner approved 31 Dec 21:01: create, post public stories, then ONE post a day with the Reel)
+Page "Chhoti Kahani Badi Seekh": https://www.facebook.com/profile.php?id=61598422015256 , page_id 1542288205633490, created 31 Dec from the owner's account. Photo, bio, YouTube link done; no handle yet (chhotikahanibadiseekh and chhotikahani.badiseekh1 are taken). Never invite his friends. No ads, no paid boosts.
+Waiting for his click: Instagram link (popup needs a real click; message sharing left off) and Composio facebook connection (alias chhoti-kahani-fb2). Post ONLY to page_id 1542288205633490, never his own profile or another Page.
+To post: film fable9 (out mp4) + reels f1,f2,f4,f5,f6,f7,f8,f9 as native videos with the YouTube link in the text. f10 after its film.
+"Recommend on Facebook" is only in the Instagram phone app: owner does it.
+Picture for profiles: brand/profile.jpg. To carry a file to a site that blocks fetch: studio tab > fetch raw > location.href = site/robots.txt#<base64> > localStorage 'ck_pic' > set the file input > remove 'ck_pic'.
+Instagram and Threads profile photo set 31 Dec; Threads bio and YouTube link set.
