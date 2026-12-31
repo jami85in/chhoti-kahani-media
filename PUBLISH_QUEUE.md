@@ -69,3 +69,9 @@ The ORIGINAL generator tab is still alive outside our tab group and runs the que
 - How: upload_asset with the raw GitHub url of reels/fN.mp4 -> create_post with assets [{video:{id}}], metadata.facebook.type "reel", NO linkAttachment. Text: name Hindi | Roman, hook question, सीख, YouTube link (the full film when there is one, else the channel), 2 hashtags.
 - After 7 Jan there are no unused Shorts left: only new Shorts, or edited repeats, never the identical file.
 - Insights: Creator Dashboard > Insights > Views, date menu "Today" (the default stops at yesterday). 31 Dec 22:32: 30 views, 2 viewers per post (us), 0 followers. Compare after a week.
+
+## Clip queue from 31 Dec 22:55 (owner: new clips must be realistic and top quality; overrides the 23:22 reminder)
+- Order: finish fable10 (F10_20 since 22:49, then 21, 22, retakes 08b, 10b) in its own look, then the REALISTIC test films/fable7/look_test.json (6 clips), then films 7, 1, 6 rewritten in the realistic look. Do NOT let the old cartoon F7_*, F1_*, F6_* items run.
+- The old generator tab holds those items in memory; the owner is asked to close it. When it is closed: reload tab 900467624, eval tools/queue_runner.js, set Q.items = remaining F10 items from localStorage 'ckq' + 08b, 10b (prompts in localStorage 'ckq_next') + look_test items, Q.results from 'ckq'. First check no job is running.
+- Reference pictures switch the generator to "Quality" (slower, richer motion; about 40 min instead of 19). The site also takes our own voice as audio for talking characters, untested.
+- Real-looking video: set "altered content" to Yes in YouTube Studio.

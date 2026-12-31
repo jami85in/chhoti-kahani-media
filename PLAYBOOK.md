@@ -112,3 +112,5 @@ Rules for every film from fable7 on:
 7. Hook: a question with a twist. The plainest video of the three had by far the most views.
 TEST: fable7 (hare and tortoise). Tonight's text-only clips are drafts and the source for the reference pictures; then make the first 6 scenes again with references and compare side by side (independent reviewers: consistency, faces, story with sound off). Adopt only if clearly better.
 Paid tools are NOT needed for the test. Kling's free plan excludes commercial use and has a watermark; Higgsfield's free plan has no monthly credits. Do not use either for the channel. No payments.
+8. REALISTIC from fable7 on (owner, 31 Dec 22:48): real animals, live-action camera look, not cartoon. Real Indian species keep their look between clips. Feelings through body language (ears, neck, pace), voices as narration over the picture, no clothes, no human poses. fable10 finishes in its old look.
+9. Say which side each animal stands on and which way it faces; one action; never list what must not look cartoon. Sleeping = crouched, chin on paws, never flat on the side (looks dead).

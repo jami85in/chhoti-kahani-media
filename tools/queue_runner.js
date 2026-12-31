@@ -7,7 +7,7 @@
 })();
 // Paste into the generator tab (theresanaiforthat.com/@taaft/video-generator/). One job at a time, inside the daily
 // allowance. Stops by itself on any check/captcha, on two failed submits, or at 0 videos left.
-// Q.items: {id, prompt, ori:'landscape'|'portrait', ref?:{id|src, t}}   Q.results: {id:url}   Q.log: [id, submitted, ahead, done]
+// Q.items: {id, prompt, ori:'landscape'|'portrait', ref?:{id|src, t}, refs?:[{id|src, t}, ...]}   Q.results: {id:url}   Q.log: [id, submitted, ahead, done]
 (() => {
   if (window.Q && window.Q.timer) clearInterval(window.Q.timer);
   const old = window.Q || {};
@@ -19,18 +19,22 @@
   const status = () => [...document.querySelectorAll('[role=status]')].map(x => x.innerText.trim()).filter(Boolean).join(' | ').slice(0, 120);
   const save = () => { try { localStorage.setItem('ckq', JSON.stringify({ items: Q.items, results: Q.results, log: Q.log, cur: Q.cur })); } catch (e) {} };
   const sleep = ms => new Promise(r => setTimeout(r, ms));
-  async function frame(src, t) {
+  async function frame(src, t, n = 1) {
     const v = document.createElement('video'); v.crossOrigin = 'anonymous'; v.muted = true; v.src = src + '?r=' + Date.now() % 1e5;
     await new Promise((r, j) => { v.onloadedmetadata = r; v.onerror = () => j('video error'); });
     v.currentTime = t; await new Promise(r => v.onseeked = r);
     const c = document.createElement('canvas'); c.width = v.videoWidth; c.height = v.videoHeight; c.getContext('2d').drawImage(v, 0, 0);
-    return new File([await new Promise(r => c.toBlob(r, 'image/png'))], 'ref.png', { type: 'image/png' });
+    return new File([await new Promise(r => c.toBlob(r, 'image/png'))], 'ref' + n + '.png', { type: 'image/png' });
   }
   async function submit(it) {
     const inp = document.querySelector('#videogen_image_input');
-    [...document.querySelectorAll('button')].filter(b => /remove image|clear image/i.test(b.getAttribute('aria-label') || '')).forEach(b => b.click());
+    for (let i = 0; i < 8; i++) {   // one per pass: the page redraws after each removal
+      const x = [...document.querySelectorAll('button')].find(b => /remove image|clear image/i.test(b.getAttribute('aria-label') || ''));
+      if (!x) break; x.click(); await sleep(400);
+    }
     const dt = new DataTransfer();
-    if (it.ref) dt.items.add(await frame(it.ref.src || Q.results[it.ref.id], it.ref.t));
+    const refs = it.refs || (it.ref ? [it.ref] : []);   // up to 6; in the prompt: <Image 1>, <Image 2> in this order
+    for (let i = 0; i < refs.length; i++) dt.items.add(await frame(refs[i].src || Q.results[refs[i].id], refs[i].t, i + 1));
     inp.files = dt.files; inp.dispatchEvent(new Event('change', { bubbles: true }));
     const ta = document.querySelector('textarea#user_input');
     Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, 'value').set.call(ta, it.prompt); ta.dispatchEvent(new Event('input', { bubbles: true }));
