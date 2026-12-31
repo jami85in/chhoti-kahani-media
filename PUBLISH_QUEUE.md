@@ -15,3 +15,10 @@ Deleted for good (owner said yes): wQlJ3NL_9vw, 1babB5BaxLs.
 # Instagram Reels posted
 f2 (29 Dec), f4 (30 Dec), f10 and f9 (31 Dec, owner asked for the new ones). Next daily: f5, f6, f7, f8.
 Instagram check 31 Dec 18:20: 4 Reels, 419 people reached, 538 views, 11 interactions, 0 profile visits, 0 link taps, 0 followers. Film address added as a comment on the f9 Reel.
+
+# Threads (owner approved 31 Dec 18:54: sign in, first post, then ONE post a day)
+Account @chhotikahani.badiseekh1, signed in inside the built-in browser (tab on threads.com). Composio cannot post there without the owner's own Meta developer app.
+How: threads.com > click "What's new?" > dispatch a paste event with the text into the contenteditable > check the picture card > Post > open the profile and check it is there once.
+Text: one hook line, one question or promise, the सीख line, the YouTube link (new film, or a new Short whose film is not out). No "kids"/"बच्चों" wording. Do it right after the daily Reel; skip if the browser is offline and say so.
+Posted: 31 Dec film Ko2Ydm71gZc https://www.threads.com/@chhotikahani.badiseekh1/post/DhnVCmho3yl
+Next: 1 Jan the fox film if Public, else Short triDKZsLYS4 (शेर और चूहा); then SPwR4mPemeo, 8bK-5szugGQ, AXy6jZi--Hc, NsDhmLfyI8E, DECIQQJ1WSk.
