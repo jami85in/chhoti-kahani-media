@@ -96,3 +96,8 @@ The ORIGINAL generator tab is still alive outside our tab group and runs the que
 - fable1 realistic list: films/fable1/shots_v2.json (built by an outside script; edit the json directly).
 - YouTube Studio: after choosing Public and Done, press Save and wait for the message "Changes saved"; the first click is sometimes ignored.
 - READY for Instagram 1 Jan 19:03: reels/f2_r2.mp4 (edited repeat of f2: opens on the laugh, new hook, shorter, clean sound), caption reels/f2_r2.txt. Not yet posted.
+
+## Clip state 1 Jan 04:50
+- fable7: also good R7_12, start, 21a, 21b, 23, 25 (17 of 32 in hand). fable1 masters good: K1_lion (face, t 5), K1_hare (t 1), K1_well (t 1). Redone: K1_lion2 (whole body), K1_cave2; old K1_cave rejected (stray animals, no opening).
+- fable6 realistic list ready (films/fable6/shots_v2.json, reviewed). Queue (81): K1_lion2 running, K1_cave2, W6 masters (crow, pot, spar, 10), rest of fable7, fable1, fable6.
+- Before the K1 and W6 clips with refs run: look at K1_lion2, K1_cave2, W6_pot, W6_crow, W6_spar, W6_10.
