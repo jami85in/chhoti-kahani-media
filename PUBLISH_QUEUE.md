@@ -45,5 +45,5 @@ The ORIGINAL generator tab is still alive outside our tab group and runs the que
 ## Instagram and Facebook link (31 Dec, 21:55)
 - Instagram @chhotikahani.badiseekh1 is connected to the Chhoti Kahani Facebook Page; seen on both sides.
 - "Recommend on Facebook" is not offered on this account's website settings and the owner cannot find it in the app. Do not ask him for it again.
-- Accounts Center > Cross-profile experiences > Your stories, reels and posts: Instagram stories and posts are set to share automatically to the owner's PERSONAL Facebook profile (both switches on, no Reels switch). Not changed; waiting for his yes to switch both off.
+- Accounts Center > Cross-profile experiences > Your stories, reels and posts: Instagram stories and posts no longer share to the owner's personal Facebook profile: both switches turned off with his yes (31 Dec, 21:55) and checked after a reload. No Reels had appeared on his timeline. Leave them off.
 - Keep posting to the Page by hand. Check the Page before each post, in case a Reel arrives there by itself.
