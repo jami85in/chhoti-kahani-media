@@ -61,3 +61,11 @@ The ORIGINAL generator tab is still alive outside our tab group and runs the que
 - YouTube through Composio (youtube_reeded-optive): reading works; upload gave 429, shared "Video Uploads per day" quota used up. Resets at midnight US Pacific = 13:30 IST, so upload right after 13:30. File route: workbench upload_local_file -> s3key -> YOUTUBE_UPLOAD_VIDEO (tags work, no made-for-kids or AI field: check both after). Not known yet: whether such uploads can go Public (unverified API projects are locked private).
 - Fallback that always works: YouTube Studio when the laptop is on for the clips anyway; upload there and set Studio's Schedule so it goes Public by itself with the laptop off. Related video still needs Studio.
 - The fox Short is NOT on YouTube yet (both tries failed, nothing was uploaded).
+
+## Facebook: REELS instead of link posts (owner's yes, 31 Dec 22:34; overrides the Facebook lines above)
+- Reason: links reach few strangers; content monetisation is by invitation and pays for content watched on Facebook. Goal 500 followers (Stars: 500 for 30 days; Subscriptions 5,000).
+- Pigeon Reel posted 31 Dec 22:34 as the test (https://www.facebook.com/reel/1657727525645373): plays, soundtrack, Public. The 7 scheduled link posts were deleted from Buffer.
+- Scheduled Reels, 19:11 daily: 1 Jan f5, 2 Jan f7, 3 Jan f8, 4 Jan f1, 5 Jan f6, 6 Jan f2, 7 Jan f4 (3 slots free). f10 (fox) after its film and Short are Public.
+- How: upload_asset with the raw GitHub url of reels/fN.mp4 -> create_post with assets [{video:{id}}], metadata.facebook.type "reel", NO linkAttachment. Text: name Hindi | Roman, hook question, सीख, YouTube link (the full film when there is one, else the channel), 2 hashtags.
+- After 7 Jan there are no unused Shorts left: only new Shorts, or edited repeats, never the identical file.
+- Insights: Creator Dashboard > Insights > Views, date menu "Today" (the default stops at yesterday). 31 Dec 22:32: 30 views, 2 viewers per post (us), 0 followers. Compare after a week.
