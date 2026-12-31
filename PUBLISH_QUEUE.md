@@ -36,3 +36,6 @@ To post: film fable9 (out mp4) + reels f1,f2,f4,f5,f6,f7,f8,f9 as native videos 
 "Recommend on Facebook" is only in the Instagram phone app: owner does it.
 Picture for profiles: brand/profile.jpg. To carry a file to a site that blocks fetch: studio tab > fetch raw > location.href = site/robots.txt#<base64> > localStorage 'ck_pic' > set the file input > remove 'ck_pic'.
 Instagram and Threads profile photo set 31 Dec; Threads bio and YouTube link set.
+
+# Clip queue note, 31 Dec 21:27 (overrides the 23:22 reminder text)
+The ORIGINAL generator tab is still alive outside our tab group and runs the queue by itself (it wrote 'ckq' at 21:23: F10_14 done 21:22, F10_16 since 21:23, then 17-22, then fable7). Tab 900467624 is only an observer: its timer is off, read results with JSON.parse(localStorage.getItem('ckq')). Do NOT start a second runner while the other one lives. Retakes F10_08b and F10_10b are NOT in that list; their prompts are in tab 900467624's Q.items[0..1] and must be added once the first tab stops or is closed.
