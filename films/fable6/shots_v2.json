@@ -1,0 +1,468 @@
+{
+ "note": "fable6 (thirsty crow) in the realistic look (v2). Script lines unchanged. Masters W6_crow, W6_pot, W6_spar first.",
+ "edit_notes": "1: W6_01b then W6_01. 5: W6_05, then first second of W6_10 (still water). 10: W6_10b, W6_10. 11: W6_11, 1 s of W6_10 ripples. 12: W6_12a, W6_12, splash of W6_10. 14: W6_14, W6_14b. 15: W6_15b, W6_15. 16: W6_16b, W6_16. 17: W6_17, W6_17b. 18: W6_18, W6_18b.",
+ "review": "Independent review 1 Jan 04:50: story 76, prompts 66; all 12 points applied, not re-scored.",
+ "items": [
+  {
+   "id": "W6_crow",
+   "scene": 3,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real bird, filmed on a 35mm cinema camera, shallow depth of field, lifelike feather and clay texture, natural bird movement, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. Medium side shot at the bird's eye level, camera still. In an old village courtyard of dry ochre earth with a low cracked mud wall and one green neem tree, bright afternoon light, a real Indian house crow with glossy black feathers, a clear ash-grey neck and breast, a strong black beak and dark-brown eyes stands on the low mud wall, body facing right, whole body in frame, then slowly turns its head towards the camera. Only one crow. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "W6_pot",
+   "scene": 4,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, empty courtyard, filmed on a 35mm cinema camera, deep focus, lifelike clay and dust texture, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. Wide shot, camera still. In an old village courtyard of dry ochre earth with a low cracked mud wall and one green neem tree, dappled neem shade at midday, one big round terracotta-red clay water pot with a wide round open mouth and a thick flat rim, about knee-high, stands upright on the ground touching the foot of the low mud wall; the wall is only a little higher than the pot, and several small grey pebbles lie on top of the wall right above the pot. The neem trunk is on the left. Leaf shadows move softly over the pot. The courtyard is empty and still. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "W6_spar",
+   "scene": 7,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real bird, filmed on a 35mm cinema camera, shallow depth of field, lifelike feather and clay texture, natural bird movement, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. Close side shot at the bird's eye level, camera still. In an old village courtyard of dry ochre earth with a low cracked mud wall and one green neem tree, dappled neem shade at midday, a real female Indian house sparrow, small and round, with streaked brown wings, a pale buff belly and a short beak sits on the low mud wall, body facing left, whole body in frame, then turns its head towards the camera. Only one sparrow. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "W6_01",
+   "scene": 1,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, empty landscape, filmed on a 35mm cinema camera, deep focus, lifelike clay and dust texture, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. Low wide shot, camera slowly moving forward. The dry bed of a village pond in harsh white midday sunlight, heat shimmer, grey mud split into deep cracks, an old wooden boat lying tilted on the dry mud. Nothing moves but the shimmering air. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "W6_01b",
+   "scene": 1,
+   "size": "detail",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, empty sky, filmed on a 35mm cinema camera, deep focus, lifelike clay and dust texture, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. Close shot, camera still. The bright white sun in a pale yellow dusty sky seen through bare dry branches, slow drifting dust. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "W6_10",
+   "scene": 10,
+   "size": "detail",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, close still life, filmed on a 35mm cinema camera, deep focus, lifelike clay and dust texture, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. View straight down into the round open mouth of the same clay pot as in <Image 1>, one big round terracotta-red clay water pot with a wide round open mouth and a thick flat rim, camera still, bright afternoon light. Far down inside, a small dark circle of still water. One small grey pebble falls into the water with a tiny splash and round ripples spread. No animals. Use <Image 1> only for the shape and clay of the pot. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "W6_pot",
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "W6_10b",
+   "scene": 10,
+   "size": "detail",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, close still life, filmed on a 35mm cinema camera, deep focus, lifelike clay and dust texture, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. High side shot looking down over the top of the wall, camera still, bright afternoon light. Several small grey pebbles lie on top of the low cracked mud wall. Directly below the wall edge is the wide open mouth of the same clay pot as in <Image 1>, one big round terracotta-red clay water pot with a wide round open mouth and a thick flat rim. One pebble rolls over the edge and falls straight down into the open mouth of the pot. All other pebbles stay still. No animals. Use <Image 1> only for the pot, the wall and the courtyard, not its light. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "W6_pot",
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "W6_15",
+   "scene": 15,
+   "size": "detail",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, close still life, filmed on a 35mm cinema camera, deep focus, lifelike clay and dust texture, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. View from above into the round open mouth of the same clay pot as in <Image 1>, one big round terracotta-red clay water pot with a wide round open mouth and a thick flat rim, camera still, low warm golden late-afternoon light. The clear water stands halfway up inside, many small grey pebbles visible under it. One more pebble drops in and ripples spread. No animals. Use <Image 1> only for the shape and clay of the pot, not its light or its water level. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "W6_10",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "W6_14b",
+   "scene": 14,
+   "size": "detail",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, close still life, filmed on a 35mm cinema camera, deep focus, lifelike clay and dust texture, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. View from above into the round open mouth of the same clay pot as in <Image 1>, one big round terracotta-red clay water pot with a wide round open mouth and a thick flat rim, camera still, low warm golden late-afternoon light. The clear water stands one third of the way up inside, a layer of small grey pebbles visible under it, the surface gently rippling. No animals. Use <Image 1> only for the shape and clay of the pot, not its light or its water level. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "W6_10",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "W6_15b",
+   "scene": 15,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real bird, filmed on a 35mm cinema camera, shallow depth of field, lifelike feather and clay texture, natural bird movement, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. Low side shot at ground level, camera still, low warm golden late-afternoon light, long shadows. The same crow as in <Image 1>, a real Indian house crow with glossy black feathers, a clear ash-grey neck and breast, a strong black beak and dark-brown eyes, walks slowly from left to right towards the same clay pot as in <Image 2>, one big round terracotta-red clay water pot with a wide round open mouth and a thick flat rim, on the right. It holds one small grey pebble in the tip of its closed beak the whole time. Only one crow and one pot. Use <Image 1> only for the crow's look, not its background, and <Image 2> only for the pot and the courtyard, not its light. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "W6_crow",
+     "t": 1.0
+    },
+    {
+     "id": "W6_pot",
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "W6_16b",
+   "scene": 16,
+   "size": "detail",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, close still life, filmed on a 35mm cinema camera, deep focus, lifelike clay and dust texture, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. View from above, camera still, low warm golden late-afternoon light. The same clay pot as in <Image 1>, one big round terracotta-red clay water pot with a wide round open mouth and a thick flat rim, filled with clear water right up to its round rim, small grey pebbles clearly visible just under the surface, a thin golden shine on one side of the water, a small ripple running across. No animals. Use <Image 1> only for the shape and clay of the pot, not its light or its water level. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "W6_10",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "W6_18b",
+   "scene": 18,
+   "size": "detail",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, close still life, filmed on a 35mm cinema camera, deep focus, lifelike clay and dust texture, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. Close shot at ground level, camera very slowly moving closer. One single small grey pebble lies on dry ochre ground in soft orange evening light, long shadow, courtyard blurred far behind. No animals. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "W6_02",
+   "scene": 2,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real bird, filmed on a 35mm cinema camera, shallow depth of field, lifelike feather and clay texture, natural bird movement, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. Side tracking shot, camera moving beside the bird. In the pale dusty sky over dry fields, harsh white midday sunlight, heat shimmer, the same crow as in <Image 1>, a real Indian house crow with glossy black feathers, a clear ash-grey neck and breast, a strong black beak and dark-brown eyes, flies steadily from left to right with slow heavy wing beats. The flying never stops during the whole video. Only one crow. Use <Image 1> only for the crow's look, not its background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "W6_crow",
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "W6_03",
+   "scene": 3,
+   "size": "face",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real bird, filmed on a 35mm cinema camera, shallow depth of field, lifelike feather and clay texture, natural bird movement, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. Close side shot, camera still. In harsh white midday sunlight, heat shimmer, the same crow as in <Image 1>, a real Indian house crow with glossy black feathers, a clear ash-grey neck and breast, a strong black beak and dark-brown eyes, sits on a bare dry branch facing right, beak a little open, panting in the heat. Head and shoulders in frame. Only one crow. Use <Image 1> only for the crow's look, not its background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "W6_crow",
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "W6_04",
+   "scene": 4,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, empty courtyard, filmed on a 35mm cinema camera, deep focus, lifelike clay and dust texture, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. High wide shot from above, camera slowly moving down. An old village courtyard of dry ochre earth with a low cracked mud wall and one green neem tree, dappled neem shade at midday, with the same clay pot as in <Image 1>, one big round terracotta-red clay water pot with a wide round open mouth and a thick flat rim, standing in the shade of the tree beside the wall. The courtyard is empty and still. Use <Image 1> only for the pot and the courtyard. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "W6_pot",
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "W6_05",
+   "scene": 5,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real bird, filmed on a 35mm cinema camera, shallow depth of field, lifelike feather and clay texture, natural bird movement, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. Medium side shot from slightly above the rim, so the round opening is visible, camera still. In dappled neem shade at midday, the same crow as in <Image 1>, a real Indian house crow with glossy black feathers, a clear ash-grey neck and breast, a strong black beak and dark-brown eyes, stands on the left edge of the rim of the same clay pot as in <Image 2>, one big round terracotta-red clay water pot with a wide round open mouth and a thick flat rim, facing right, its head above the open mouth, and bends its head to look down into the pot. Only one crow and one pot. Use <Image 1> only for the crow's look, not its background, and <Image 2> only for the pot and the courtyard, not its light. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "W6_crow",
+     "t": 1.0
+    },
+    {
+     "id": "W6_pot",
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "W6_06",
+   "scene": 6,
+   "size": "detail",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real bird, filmed on a 35mm cinema camera, shallow depth of field, lifelike feather and clay texture, natural bird movement, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. View from above into the round open mouth of the same clay pot as in <Image 2>, one big round terracotta-red clay water pot with a wide round open mouth and a thick flat rim, camera still, dappled neem shade at midday. The same crow as in <Image 1>, a real Indian house crow with glossy black feathers, a clear ash-grey neck and breast, a strong black beak and dark-brown eyes, stands on the left edge of the rim and stretches its neck down into the pot. Its beak stops high above the small dark circle of water, with a wide empty gap between beak and water. Only one crow. Use <Image 1> only for the crow's look, not its background, and <Image 2> only for the inside of the pot, not its light. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "W6_crow",
+     "t": 1.0
+    },
+    {
+     "id": "W6_10",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "id": "W6_07",
+   "scene": 7,
+   "size": "face",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real bird, filmed on a 35mm cinema camera, shallow depth of field, lifelike feather and clay texture, natural bird movement, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. Close shot, camera still. In dappled neem shade at midday, the same sparrow as in <Image 1>, a real female Indian house sparrow, small and round, with streaked brown wings, a pale buff belly and a short beak, sits fluffed up on a low neem branch among green leaves, facing left, beak slightly open, then slowly lowers its head. Only one sparrow. Use <Image 1> only for the sparrow's look. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "W6_spar",
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "W6_08",
+   "scene": 8,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real bird, filmed on a 35mm cinema camera, shallow depth of field, lifelike feather and clay texture, natural bird movement, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. Low side shot at ground level, camera still. In dappled neem shade at midday, on the left the same crow as in <Image 1>, a real Indian house crow with glossy black feathers, a clear ash-grey neck and breast, a strong black beak and dark-brown eyes, stands on the ground facing right and pushes with its breast and beak against the same clay pot as in <Image 2>, one big round terracotta-red clay water pot with a wide round open mouth and a thick flat rim. The heavy pot stays upright and completely still. Only one crow and one pot. Use <Image 1> only for the crow's look, not its background, and <Image 2> only for the pot and the courtyard, not its light. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "W6_crow",
+     "t": 1.0
+    },
+    {
+     "id": "W6_pot",
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "W6_09",
+   "scene": 9,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real bird, filmed on a 35mm cinema camera, shallow depth of field, lifelike feather and clay texture, natural bird movement, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. Wide shot, camera very slowly moving back. In an old village courtyard of dry ochre earth with a low cracked mud wall and one green neem tree, dappled neem shade at midday, the same crow as in <Image 1>, a real Indian house crow with glossy black feathers, a clear ash-grey neck and breast, a strong black beak and dark-brown eyes, sits hunched on top of the low mud wall, facing right, feathers flat, several small grey pebbles lying on the wall beside it. Directly below the pebbles, touching the foot of the wall, stands the same clay pot as in <Image 2>, one big round terracotta-red clay water pot with a wide round open mouth and a thick flat rim. Only one crow and one pot. Use <Image 1> only for the crow's look, not its background, and <Image 2> only for the pot and the courtyard, not its light. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "W6_crow",
+     "t": 1.0
+    },
+    {
+     "id": "W6_pot",
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "W6_11",
+   "scene": 11,
+   "size": "face",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real bird, filmed on a 35mm cinema camera, shallow depth of field, lifelike feather and clay texture, natural bird movement, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. Extreme close side shot, camera very slowly moving closer. In bright afternoon light, the same crow as in <Image 1>, a real Indian house crow with glossy black feathers, a clear ash-grey neck and breast, a strong black beak and dark-brown eyes, on the low mud wall, facing right, tilts its head to one side and looks down with one eye, then holds still. Blurred ochre wall behind. Only one crow. Use <Image 1> only for the crow's look, not its background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "W6_crow",
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "W6_12a",
+   "scene": 12,
+   "size": "detail",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real bird, filmed on a 35mm cinema camera, shallow depth of field, lifelike feather and clay texture, natural bird movement, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. Close side shot at ground level, camera still. In bright afternoon light, the same crow as in <Image 1>, a real Indian house crow with glossy black feathers, a clear ash-grey neck and breast, a strong black beak and dark-brown eyes, bends down to dry ochre ground, facing right, and picks up one of several small grey pebbles with the tip of its beak. Only one crow. Use <Image 1> only for the crow's look, not its background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "W6_crow",
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "W6_12",
+   "scene": 12,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real bird, filmed on a 35mm cinema camera, shallow depth of field, lifelike feather and clay texture, natural bird movement, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. Medium side shot from slightly above the rim, so the round opening is visible, camera still. In bright afternoon light, the same crow as in <Image 1>, a real Indian house crow with glossy black feathers, a clear ash-grey neck and breast, a strong black beak and dark-brown eyes, stands on the left edge of the rim of the same clay pot as in <Image 2>, one big round terracotta-red clay water pot with a wide round open mouth and a thick flat rim, facing right, its head above the open mouth, holds one small grey pebble in the tip of its beak, then opens its beak and the pebble falls into the pot. Only one pebble. Only one crow and one pot. Use <Image 1> only for the crow's look, not its background, and <Image 2> only for the pot and the courtyard, not its light. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "W6_crow",
+     "t": 1.0
+    },
+    {
+     "id": "W6_pot",
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "W6_13",
+   "scene": 13,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, two real birds, filmed on a 35mm cinema camera, shallow depth of field, lifelike feather and clay texture, natural bird movement, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. Medium side shot, camera still. In an old village courtyard of dry ochre earth with a low cracked mud wall and one green neem tree, bright afternoon light, on the left the same crow as in <Image 1>, a real Indian house crow with glossy black feathers, a clear ash-grey neck and breast, a strong black beak and dark-brown eyes, stands on the low mud wall facing right with one small grey pebble in its beak. On the right the same sparrow as in <Image 2>, a real female Indian house sparrow, small and round, with streaked brown wings, a pale buff belly and a short beak, much smaller, about one third of the crow's height, sits on the wall facing left and looks at it. A clear gap stays between them. One crow and one sparrow only. Use <Image 1> and <Image 2> only for the birds' look. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "W6_crow",
+     "t": 1.0
+    },
+    {
+     "id": "W6_spar",
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "W6_14",
+   "scene": 14,
+   "size": "face",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real bird, filmed on a 35mm cinema camera, shallow depth of field, lifelike feather and clay texture, natural bird movement, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. Close side shot from slightly above the rim, so the round opening is visible, camera still. In low warm golden late-afternoon light, the same sparrow as in <Image 1>, a real female Indian house sparrow, small and round, with streaked brown wings, a pale buff belly and a short beak, stands on the right edge of the rim of the same clay pot as in <Image 2>, one big round terracotta-red clay water pot with a wide round open mouth and a thick flat rim, facing left, leans forward and looks down into the pot, tail flicking. Only one sparrow and one pot. Use <Image 1> only for the sparrow's look and <Image 2> only for the pot, not its light. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "W6_spar",
+     "t": 1.0
+    },
+    {
+     "id": "W6_pot",
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "W6_16",
+   "scene": 16,
+   "size": "face",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real bird, filmed on a 35mm cinema camera, shallow depth of field, lifelike feather and clay texture, natural bird movement, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. Close side shot from slightly above the rim, so the round opening is visible, camera still. In low warm golden late-afternoon light, the same crow as in <Image 1>, a real Indian house crow with glossy black feathers, a clear ash-grey neck and breast, a strong black beak and dark-brown eyes, stands on the left edge of the rim of the same clay pot as in <Image 2>, one big round terracotta-red clay water pot with a wide round open mouth and a thick flat rim, filled to the rim with clear water, facing right, dips its beak into the water, then lifts its head to swallow, drops falling. Only one crow and one pot. Use <Image 1> only for the crow's look, not its background, and <Image 2> only for the pot and the courtyard, not its light. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "W6_crow",
+     "t": 1.0
+    },
+    {
+     "id": "W6_pot",
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "W6_17",
+   "scene": 17,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, two real birds, filmed on a 35mm cinema camera, shallow depth of field, lifelike feather and clay texture, natural bird movement, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. Medium side shot, camera still. In soft orange evening light, the same clay pot as in <Image 2>, one big round terracotta-red clay water pot with a wide round open mouth and a thick flat rim, is filled to the rim with clear water. On the left edge of its rim stands the same crow as in <Image 1>, a real Indian house crow with glossy black feathers, a clear ash-grey neck and breast, a strong black beak and dark-brown eyes, facing right, standing still with closed beak and watching. On the right edge of the rim stands the same sparrow as in <Image 3>, a real female Indian house sparrow, small and round, with streaked brown wings, a pale buff belly and a short beak, much smaller, about one third of the crow's height, facing left, and dips its beak into the water. The open water lies between them; they never touch. One crow, one sparrow and one pot only. Use <Image 1> and <Image 3> only for the birds' look and <Image 2> only for the pot, not its light. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "W6_crow",
+     "t": 1.0
+    },
+    {
+     "id": "W6_pot",
+     "t": 1.0
+    },
+    {
+     "id": "W6_spar",
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "W6_17b",
+   "scene": 17,
+   "size": "face",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real bird, filmed on a 35mm cinema camera, shallow depth of field, lifelike feather and clay texture, natural bird movement, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. Close side shot from slightly above the rim, so the round opening is visible, camera still, soft orange evening light. The same sparrow as in <Image 1>, a real female Indian house sparrow, small and round, with streaked brown wings, a pale buff belly and a short beak, stands on the right edge of the rim of the same clay pot as in <Image 2>, one big round terracotta-red clay water pot with a wide round open mouth and a thick flat rim, filled to the rim with clear water, facing left, dips its beak into the water and lifts its head to swallow. Only one sparrow and one pot. Use <Image 1> only for the sparrow's look and <Image 2> only for the pot, not its light. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "W6_spar",
+     "t": 1.0
+    },
+    {
+     "id": "W6_pot",
+     "t": 1.0
+    }
+   ]
+  },
+  {
+   "id": "W6_18",
+   "scene": 18,
+   "size": "wide",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, two real birds, filmed on a 35mm cinema camera, shallow depth of field, lifelike feather and clay texture, natural bird movement, fine film grain, muted earthy colours of dusty ochre, terracotta red and neem green. Wide shot, camera slowly moving back. In an old village courtyard of dry ochre earth with a low cracked mud wall and one green neem tree, soft orange evening light, seen from behind, on the rim of the same clay pot as in <Image 2>, one big round terracotta-red clay water pot with a wide round open mouth and a thick flat rim, the same crow as in <Image 1>, a real Indian house crow with glossy black feathers, a clear ash-grey neck and breast, a strong black beak and dark-brown eyes, sits on the left, and the same sparrow as in <Image 3>, a real female Indian house sparrow, small and round, with streaked brown wings, a pale buff belly and a short beak, about one third of the crow's height, sits on the right, a clear gap between them, both still, low sun ahead. One crow, one sparrow and one pot only. Use <Image 1> and <Image 3> only for the birds' look and <Image 2> only for the pot and the courtyard, not its light. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "W6_crow",
+     "t": 1.0
+    },
+    {
+     "id": "W6_pot",
+     "t": 1.0
+    },
+    {
+     "id": "W6_spar",
+     "t": 1.0
+    }
+   ]
+  }
+ ],
+ "order_text_only": [
+  "W6_crow",
+  "W6_pot",
+  "W6_spar",
+  "W6_01",
+  "W6_01b",
+  "W6_18b"
+ ],
+ "order_refs": [
+  "W6_10",
+  "W6_10b",
+  "W6_15",
+  "W6_14b",
+  "W6_15b",
+  "W6_16b",
+  "W6_02",
+  "W6_03",
+  "W6_04",
+  "W6_05",
+  "W6_06",
+  "W6_07",
+  "W6_08",
+  "W6_09",
+  "W6_11",
+  "W6_12a",
+  "W6_12",
+  "W6_13",
+  "W6_14",
+  "W6_16",
+  "W6_17",
+  "W6_17b",
+  "W6_18"
+ ],
+ "queue_order": [
+  "W6_crow",
+  "W6_pot",
+  "W6_spar",
+  "W6_10",
+  "W6_01",
+  "W6_01b",
+  "W6_18b",
+  "W6_10b",
+  "W6_15",
+  "W6_14b",
+  "W6_15b",
+  "W6_16b",
+  "W6_02",
+  "W6_03",
+  "W6_04",
+  "W6_05",
+  "W6_06",
+  "W6_07",
+  "W6_08",
+  "W6_09",
+  "W6_11",
+  "W6_12a",
+  "W6_12",
+  "W6_13",
+  "W6_14",
+  "W6_16",
+  "W6_17",
+  "W6_17b",
+  "W6_18"
+ ]
+}
