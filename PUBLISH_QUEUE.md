@@ -81,3 +81,9 @@ The ORIGINAL generator tab is still alive outside our tab group and runs the que
 - Order: F10_21 (since 23:10), F10_22, L7_hare, L7_tort (realistic masters, text only), F10_08b, F10_10b, L7_meet, L7_face, L7_feet, L7_hook (with reference pictures, about 40 min each). 49 videos left at 23:13, reset 05:30.
 - fable10 in hand and good: 01, 02b, 03-09, 11-20. 14: use only the first 2.5 s (later the eyes are closed and she looks dead). 20: camera tilts up, best from 2 s.
 - CHECK after L7_tort: choose reference times (full body, side view), update t in Q.items for the four later clips before L7_meet starts.
+
+## State 1 Jan 01:24
+- Realistic masters L7_hare, L7_tort: excellent, passed. Full realistic shot list films/fable7/shots_v2.json (27 clips, reviewed, fixes applied) is in the generator queue after the fox fixes. First clip with two reference pictures L7_meet: queue as fast as the others, but the making itself ("Preparing") is longer.
+- fable10 review round 1: pictures 76 FAIL, sound 84, packaging 82. Fix clips F10_21b (grapes fall), F10_09b (eyes with pupils), F10_20b (tall trellis with grapes), F10_07c (evening jump) are next in the queue; cut.json, voices (squirrel higher, fox lower), captions, chapters and description already changed. When the four are in: fetch, look, adjust t0, render, new contact sheets, re-review ONLY the picture reviewer's points (and voices), then publish.
+- Speed: 13 min a clip 00:38-01:03 (22 min in the evening).
+- Clips are 864x480 enlarged to 1080p. Idea for the owner's yes: free open-source upscaler (Real-ESRGAN) in the public repo's Actions.
