@@ -95,7 +95,7 @@
    "lines": [
     {
      "who": "sparrow",
-     "say": "रहने दो भाई। मैं सुबह से कोशिश कर रही हूँ।"
+     "say": "रहने दो भाई। मैं भी हार चुकी हूँ।"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Close shot in dappled neem shade: a tiny round brown cartoon sparrow with a cream belly sits on a low pale mud wall and looks sadly to the side. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
@@ -105,7 +105,7 @@
    "lines": [
     {
      "who": "narrator",
-     "say": "उसने घड़ा टेढ़ा करना चाहा। पर घड़ा हिला तक नहीं।"
+     "say": "कौए ने घड़ा टेढ़ा करना चाहा। पर घड़ा हिला तक नहीं।"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Low side view in dappled neem shade in an old village courtyard with pale mud walls: a slim glossy black cartoon crow with a grey neck and big bright brown eyes leans his whole body against a big round reddish-brown clay water pot with a wide round opening at the top, twice as tall as the crow, and pushes hard with his feet on the dusty ground; the heavy pot stays upright and perfectly still. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
@@ -181,7 +181,7 @@
    "lines": [
     {
      "who": "narrator",
-     "say": "धूप ढलती गई। और पानी चढ़ता गया।"
+     "say": "धूप ढलती गई... और घड़े में कंकड़ बढ़ते गए।"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Close shot from above in warm late afternoon light: a big round reddish-brown clay water pot with a wide round opening at the top, clear water slowly rising towards its rim, small grey pebbles lying under the water. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
@@ -191,7 +191,7 @@
    "lines": [
     {
      "who": "narrator",
-     "say": "और फिर... पानी उसकी चोंच तक आ पहुँचा।"
+     "say": "चोंच पानी तक नहीं पहुँची थी... अब पानी चोंच तक आ पहुँचा!"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Close side view in golden evening light: a slim glossy black cartoon crow with a grey neck and big bright brown eyes stands on the rim of a big round reddish-brown clay water pot with a wide round opening at the top, twice as tall as the crow, and dips his beak into clear water that reaches the rim. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
@@ -201,7 +201,7 @@
    "lines": [
     {
      "who": "sparrow",
-     "say": "सच में शाम हो गई, भाई!"
+     "say": "देखो, शाम हो ही गई, भाई!"
     },
     {
      "who": "crow",
