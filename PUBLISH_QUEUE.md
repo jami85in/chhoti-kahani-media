@@ -47,3 +47,9 @@ The ORIGINAL generator tab is still alive outside our tab group and runs the que
 - "Recommend on Facebook" is not offered on this account's website settings and the owner cannot find it in the app. Do not ask him for it again.
 - Accounts Center > Cross-profile experiences > Your stories, reels and posts: Instagram stories and posts no longer share to the owner's personal Facebook profile: both switches turned off with his yes (31 Dec, 21:55) and checked after a reload. No Reels had appeared on his timeline. Leave them off.
 - Keep posting to the Page by hand. Check the Page before each post, in case a Reel arrives there by itself.
+
+## Posting without the laptop (31 Dec, 22:12)
+- Plan: Facebook Page and Threads through the owner's free Buffer account (3 channels, 10 waiting posts each), YouTube through Composio (youtube_reeded-optive), Instagram as today through Composio.
+- Composio has no one-click Buffer sign-in. Use Buffer's official Claude connector instead (mcp.buffer.com); waiting for the owner to connect it.
+- When connected: list channels, check they are ONLY the Chhoti Kahani Page and @chhotikahani.badiseekh1, send one test post to each, confirm it is public, then fill the queues and drop the laptop reminders for Threads and Facebook.
+- Test YouTube: the next Short through Composio, Private then Public; check it is not locked private. Related video still needs Studio.
