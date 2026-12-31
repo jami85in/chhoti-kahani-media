@@ -114,3 +114,4 @@ TEST: fable7 (hare and tortoise). Tonight's text-only clips are drafts and the s
 Paid tools are NOT needed for the test. Kling's free plan excludes commercial use and has a watermark; Higgsfield's free plan has no monthly credits. Do not use either for the channel. No payments.
 8. REALISTIC from fable7 on (owner, 31 Dec 22:48): real animals, live-action camera look, not cartoon. Real Indian species keep their look between clips. Feelings through body language (ears, neck, pace), voices as narration over the picture, no clothes, no human poses. fable10 finishes in its old look.
 9. Say which side each animal stands on and which way it faces; one action; never list what must not look cartoon. Sleeping = crouched, chin on paws, never flat on the side (looks dead).
+10. A hero looking steeply up loses the pupils (blank white eyes) in most clips: film it from behind or from slightly above, or let it look sideways.
