@@ -20,5 +20,6 @@ Instagram check 31 Dec 18:20: 4 Reels, 419 people reached, 538 views, 11 interac
 Account @chhotikahani.badiseekh1, signed in inside the built-in browser (tab on threads.com). Composio cannot post there without the owner's own Meta developer app.
 How: threads.com > click "What's new?" > dispatch a paste event with the text into the contenteditable > check the picture card > Post > open the profile and check it is there once.
 Text: one hook line, one question or promise, the सीख line, the YouTube link (new film, or a new Short whose film is not out). No "kids"/"बच्चों" wording. Do it right after the daily Reel; skip if the browser is offline and say so.
-Posted: 31 Dec film Ko2Ydm71gZc https://www.threads.com/@chhotikahani.badiseekh1/post/DhnVCmho3yl
+FIRST open the profile: the owner sometimes posts himself; if today's post is there, skip (31 Dec: I posted a duplicate and had to delete it). Add the topic "Panchatantra" (the > + beside the name) like his post.
+Posted: 31 Dec film Ko2Ydm71gZc, by the owner, post DhnU8slI6ug
 Next: 1 Jan the fox film if Public, else Short triDKZsLYS4 (शेर और चूहा); then SPwR4mPemeo, 8bK-5szugGQ, AXy6jZi--Hc, NsDhmLfyI8E, DECIQQJ1WSk.
