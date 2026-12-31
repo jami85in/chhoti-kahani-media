@@ -58,7 +58,7 @@ def chunks(say, words, maxc):
     phrases, cur = [], []
     for t, w in pairs:                                # 1) break at sentence ends and pauses, and at commas once the phrase is long enough
         cur.append((t, w))
-        if t[-1] in "।!?:" or t.endswith("...") or (t[-1] in ",;" and width(cur) > maxc * 0.4): phrases.append(cur); cur = []
+        if t[-1] in "।!?" or (t[-1] == ":" and width(cur) > 8) or t.endswith("...") or (t[-1] in ",;" and width(cur) > maxc * 0.4): phrases.append(cur); cur = []
     if cur: phrases.append(cur)
     out = []
     for c in phrases:                                 # 2) a phrase that is still too long is cut into even pieces, never leaving an orphan word
@@ -112,10 +112,15 @@ def picture(cp, t0, t1, d, o, name):
     segs.append(seg); return fac
 
 
-def say(name, line, at, style="Cap", mv=0):
-    words = json.load(open(W / "audio" / f"{name}.json", encoding="utf-8")); a, b = words[0][0], words[-1][1]
-    voice.append((W / "audio" / f"{name}.mp3", max(0, a - 0.05), b - a + 0.22, at))
-    for c, x, y in chunks(line["say"], words, MAXC): events.append([at + x - a, at + y - a, c, style if style != "Cap" else ("Cap" if line["who"] == "narrator" else "Dlg"), mv])
+def say(name, line, at, style="Cap", mv=0, cd=0.0):
+    words = json.load(open(W / "audio" / f"{name}.json", encoding="utf-8")); mp3 = W / "audio" / f"{name}.mp3"
+    out, start, cutoff = [list(words[0])], max(0, words[0][0] - 0.05), 0.0; base = at - words[0][0]     # pauses over 1 s inside a line become 0.8 s
+    for p, w in zip(words, words[1:]):
+        if w[0] - p[1] > 1.0:
+            voice.append((mp3, start, p[1] + 0.2 - start, base + start + 0.05 - cutoff)); start = w[0] - 0.08; cutoff += w[0] - p[1] - 0.8
+        out.append([w[0] - cutoff, w[1] - cutoff, w[2]])
+    voice.append((mp3, start, words[-1][1] + 0.17 - start, base + start + 0.05 - cutoff)); words = out; a, b = words[0][0], words[-1][1]
+    for c, x, y in chunks(line["say"], words, MAXC): events.append([at + x - a + cd, at + y - a, c, style if style != "Cap" else ("Cap" if line["who"] == "narrator" else "Dlg"), mv])
     return b - a
 
 
@@ -125,26 +130,26 @@ if st.get("hook"):
     d = q(L + 0.9); say("hook", h, 0.25, "Hook"); hs = hc.get("shots") or [hc]; used = 0; tw = sum(k.get("w", 1) for k in hs)
     for j, k in enumerate(hs):
         cp = clip_path(k.get("clip", h["scene"])); dd = q(d * k.get("w", 1) / tw) if j < len(hs) - 1 else q(d - used)
-        picture(cp, k.get("t0", 2.5), k.get("t1"), dd, k, f"hook{j}"); amb.append((cp, k.get("t0", 2.5), dd, used, k.get("amb", 0.5))); used += dd
+        picture(cp, k.get("t0", 2.5), k.get("t1"), dd, k, f"hook{j}"); amb.append((cp, k.get("t0", 2.5), dd, used, k.get("amb", 0.5), order[0])); used += dd
     t = d
 title_at = t
 for n, sid in enumerate(order):
     s, o = scenes[sid], cut.get("scenes", {}).get(str(sid), {})
     x = LEAD + (o.get("lead", 0)) + (1.9 if n == 0 else 0)
     for i, l in enumerate(s["lines"]):
-        x += say(f"s{sid:02d}_{i + 1}", l, t + x, mv=o.get("mv", 0)) + GAP
+        x += say(f"s{sid:02d}_{i + 1}", l, t + x, mv=o.get("mv", 0), cd=o.get("capdelay", 0.0) if i == 0 else 0.0) + GAP
     d = q(max(x - GAP + TAIL + o.get("tail", 0), o.get("min", 0)))
     shots = o.get("shots") or [o]; tw = sum(k.get("w", 1) for k in shots); used = 0
     for j, k in enumerate(shots):
         k = {**{a: b for a, b in o.items() if a not in ("shots", "t0", "t1", "zoom")}, **k}
         dd = q(d * k.get("w", 1) / tw) if j < len(shots) - 1 else q(d - used); cp = clip_path(k.get("clip", sid))
-        picture(cp, k.get("t0", 0.0), k.get("t1"), dd, k, f"s{sid:02d}_{j}"); amb.append((cp, k.get("t0", 0.0), dd, t + used, k.get("amb", 0.22))); used += dd
+        picture(cp, k.get("t0", 0.0), k.get("t1"), dd, k, f"s{sid:02d}_{j}"); amb.append((cp, k.get("t0", 0.0), dd, t + used, k.get("amb", 0.22), sid)); used += dd
     if s.get("chapter"): chapters.append((t if chapters else 0.0, s["chapter"]))
     t += d
 end_at = t; END = 0.0 if not LAND else 7.0
 if END:
     cp = clip_path(cut.get("scenes", {}).get(str(order[-1]), {}).get("clip", order[-1]))
-    picture(cp, max(0, probe(cp) - 2.5), None, END, {"vf": "gblur=sigma=18,eq=brightness=-0.08"}, "end"); amb.append((cp, 0, 7.0, t, 0.18)); t += END
+    picture(cp, max(0, probe(cp) - 2.5), None, END, {"vf": "gblur=sigma=18,eq=brightness=-0.08"}, "end"); amb.append((cp, 0, 7.0, t, 0.18, order[-1])); t += END
 total = t
 # ---------- captions
 events.sort()
@@ -181,7 +186,19 @@ def put(buf, x, at): i = int(at * SR); m = min(len(x), N - i); buf[i:i + m] += x
 lev = lambda x: np.sqrt(np.mean(x[np.abs(x) > 0.01] ** 2)) if (np.abs(x) > 0.01).any() else 1
 for p, a, d, at in voice:
     x = fade(pcm(p, a, d).astype(float), 0.01, 0.06); put(vo, x * (0.12 / lev(x)), at - 0.05)
-for p, a, d, at, v in amb:
+sys.path.insert(0, str(Path(__file__).parent)); from voicecheck import share
+talk = {}
+def bed(sid):                                          # cut.json "beds": {"1-16": "04", "17-24": "17b"}  clean clip used where the scene's own clip talks
+    for k, c in cut.get("beds", {}).items():
+        lo, hi = (k.split("-") + [k])[:2]
+        if int(lo) <= sid <= int(hi): return clip_path(c)
+for p, a, d, at, v, sid in amb:
+    if p not in talk: talk[p] = share(p)
+    if talk[p] > 0.01:
+        p, a = bed(sid), 0.0
+        if p is None: continue
+        if p not in talk: talk[p] = share(p)
+        assert talk[p] <= 0.01, f"bed clip {p} contains speech"
     x = pcm(p, a, d).astype(float)
     if len(x) < SR // 5: continue
     need = int(d * SR)
@@ -193,7 +210,7 @@ mix[-int(1.2 * SR):] *= np.linspace(1, 0, int(1.2 * SR)); mix *= min(1, 0.95 / n
 with wave.open(str(tmp / "mix.wav"), "wb") as f: f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes((mix * 32767).astype("<i2").tobytes())
 r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(tmp / "mix.wav"), "-af", "loudnorm=I=-14.5:TP=-2:LRA=11:print_format=json", "-f", "null", "-"], stderr=subprocess.PIPE, text=True).stderr
 m = json.loads(r[r.rindex("{"):r.rindex("}") + 1])
-ff("-i", tmp / "mix.wav", "-af", f"loudnorm=I=-14.5:TP=-2:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true,alimiter=limit=0.79:level=0", "-ar", SR, "-ac", 2, tmp / "final.wav")
+ff("-i", tmp / "mix.wav", "-af", f"volume={-14.5 - float(m['input_i']):.2f}dB,alimiter=limit=0.82:attack=3:release=60:level=0", "-ar", SR, "-ac", 2, tmp / "final.wav")
 # ---------- picture + mux
 (tmp / "list.txt").write_text("".join(f"file '{s}'\n" for s in segs)); ff("-f", "concat", "-safe", 0, "-i", tmp / "list.txt", "-c", "copy", tmp / "joined.mp4")
 out = W / "out" / f"{st['out']}.mp4"; br = "3600k" if LAND else "4200k"
