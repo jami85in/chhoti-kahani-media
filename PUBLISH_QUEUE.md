@@ -1,8 +1,8 @@
 # Publishing queue (YouTube, in this order; one film a day, its Short after the film is Public)
 | # | What | State | Note |
 |---|---|---|---|
-| 1 | Film: कबूतर और जाल (fable9) | PUBLIC 31 Dec 16:15, https://youtu.be/Ko2Ydm71gZc | custom thumbnail waits for channel phone verification: films/fable9/thumbnail.jpg |
-| 2 | Short: कबूतर और जाल (clean sound) | PUBLIC 31 Dec 16:18, _yGR5J1vSk8 | film address in the description; set Related video = Ko2Ydm71gZc after the owner completes YouTube's one-time verification |
+| 1 | Film: कबूतर और जाल (fable9) | PUBLIC 31 Dec 16:15, https://youtu.be/Ko2Ydm71gZc | custom thumbnail set 31 Dec 18:03 |
+| 2 | Short: कबूतर और जाल (clean sound) | PUBLIC 31 Dec 16:18, _yGR5J1vSk8 | film address in the description; Related video = Ko2Ydm71gZc set 31 Dec 18:13 |
 | 3 | Film: लोमड़ी और अंगूर (fable10) | clips being generated | send in chat first |
 | 4 | Short: अंगूर खट्टे हैं | owner approved; upload reels/f10.mp4 (clean) as a new video | publish after 3, link |
 Then films for 7, 1, 6, 8, 4, 2, 3, 5.

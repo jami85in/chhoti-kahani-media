@@ -68,7 +68,7 @@ after a pause; caption on a face; picture contradicts the line.
 
 ## Upload
 See RUNBOOK in the private repo (shorts/RUNBOOK.md) "Uploading ... built-in browser": Studio takes a file fetched
-inside the page from this public repo. Works; the custom thumbnail input did not take on 31 Dec.
+inside the page from this public repo. Works, thumbnail included.
 
 **Colour words leak between characters (31 Dec, film fable9 clip 15).** "iridescent grey doves" gave the white king a green neck too. Leave special colour words off the crowd, and spell out every body part of the hero ("white head, plain white neck and white body").
 **Never show the thing the story says is out of reach being touched (fable 10).** Two reviewers failed the Short because the hook showed the fox holding the grapes. Cut before contact, or use a shot that misses.
@@ -89,5 +89,5 @@ inside the page from this public repo. Works; the custom thumbnail input did not
 - A character who speaks needs a face that can speak in the picture (not one with a rope in its mouth): split the scene.
 **The generator puts faint nonsense SPEECH into most clips although the prompt says "no speech" (found 31 Dec by the audio reviewer, confirmed by transcription: English, Chinese, Hindi-like babble).** Never use a clip's own sound unless `python3 tools/voicecheck.py clip.mp4` gives 1% or less. film.py now checks this itself and uses the clean "beds" clip from cut.json instead. Shorts' assemble.py must mute such clips too.
 **Owner's rule, 31 Dec: no generated clip sound at all.** He heard "a call centre, people talking in English" in the pilot. film.py now uses only narration, our own drone and our own breeze; it never touches clip audio. Shorts: mute every clip the same way (tools/remix_short_sound.py).
-**YouTube limits found 31 Dec:** custom thumbnails (web page and API) and "Related video" on Shorts both need the owner to verify the channel (youtube.com/verify, then Studio > Settings > Channel > Feature eligibility). Thumbnails can then be set through Composio: YOUTUBE_UPDATE_THUMBNAIL, account youtube_reeded-optive (channel id checked: UC4MccbSTnyuvTi51BUdoCfg).
+**YouTube features (31 Dec, all enabled at 18:12 after the owner verified phone and ID):** custom thumbnails and a Short's Related video now work. Thumbnail: DataTransfer into `ytcp-thumbnail-uploader input[type=file]` on the edit page, then Save (the Composio thumbnail tool often hits a shared quota). Related video: do NOT open the edit page by its address, because Studio then runs as Epic Bharat and the picker is empty. Open studio.youtube.com/channel/UC4MccbSTnyuvTi51BUdoCfg/videos/short, click the Short, check the rabbit picture in the corner, click `ytcp-shorts-content-links-picker ytcp-text-dropdown-trigger`, pick the film, Save. Do this for every Short once its film is public.
 **Studio description box:** its hashtag autocomplete changed "#moralstories" at the very end into "#moralstoriesforkids". End the text with a space and a line break, click elsewhere, and read the last line back before saving. Wait for "Changes saved".
