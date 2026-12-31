@@ -149,7 +149,7 @@ for n, sid in enumerate(order):
 end_at = t; END = 0.0 if not LAND else 7.0
 if END:
     cp = clip_path(cut.get("scenes", {}).get(str(order[-1]), {}).get("clip", order[-1]))
-    picture(cp, max(0, probe(cp) - 2.5), None, END, {"vf": "gblur=sigma=18,eq=brightness=-0.08"}, "end"); amb.append((cp, 0, 7.0, t, 0.18, order[-1])); t += END
+    picture(cp, max(0, probe(cp) - 2.5), None, END, {**{k: v for k, v in cut.get("scenes", {}).get(str(order[-1]), {}).items() if k in ("zoom", "zx", "zy", "grade")}, "vf": "gblur=sigma=18,eq=brightness=-0.08"}, "end"); amb.append((cp, 0, 7.0, t, 0.18, order[-1])); t += END
 total = t
 # ---------- captions
 events.sort()
