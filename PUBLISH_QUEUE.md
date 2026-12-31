@@ -48,8 +48,13 @@ The ORIGINAL generator tab is still alive outside our tab group and runs the que
 - Accounts Center > Cross-profile experiences > Your stories, reels and posts: Instagram stories and posts no longer share to the owner's personal Facebook profile: both switches turned off with his yes (31 Dec, 21:55) and checked after a reload. No Reels had appeared on his timeline. Leave them off.
 - Keep posting to the Page by hand. Check the Page before each post, in case a Reel arrives there by itself.
 
-## Posting without the laptop (31 Dec, 22:12)
-- Plan: Facebook Page and Threads through the owner's free Buffer account (3 channels, 10 waiting posts each), YouTube through Composio (youtube_reeded-optive), Instagram as today through Composio.
-- Composio has no one-click Buffer sign-in. Use Buffer's official Claude connector instead (mcp.buffer.com); waiting for the owner to connect it.
-- When connected: list channels, check they are ONLY the Chhoti Kahani Page and @chhotikahani.badiseekh1, send one test post to each, confirm it is public, then fill the queues and drop the laptop reminders for Threads and Facebook.
-- Test YouTube: the next Short through Composio, Private then Public; check it is not locked private. Related video still needs Studio.
+## Posting without the laptop (LIVE since 31 Dec 22:14; overrides the Threads and Facebook "How" steps and the reminder texts above)
+- THREADS AND FACEBOOK GO THROUGH BUFFER (connector mcp__Buffer__*). Do NOT also post there from the built-in browser: it would be a duplicate. The 19:03 reminder still mentions a Threads post: skip that part, Buffer sends it.
+- Organization "My organization" 6b36840da075dbdab1646979, free plan: 3 channels, 10 waiting posts each. Threads channel 6b368514ff36e1dda25cb734, Facebook Page channel 6b368462ff36e1dda25cae78. Only these two; never another Page or profile.
+- Tested 31 Dec 22:11 with a New Year post on each: once each; Threads readable signed out, Facebook "Shared with Public".
+- How: create_post, schedulingType automatic, mode customScheduled, dueAt with +05:30, text with the link, and metadata.<service>.linkAttachment.url = the same YouTube link (gives the picture card). Threads: metadata.threads.topic Hindi or Panchatantra. Facebook: metadata.facebook.type post, two hashtags, no "kids".
+- Scheduled: Threads 1 Jan 12:41 question, 19:03 f1, 21:41 f5; 2 Jan 12:41 f2, 19:03 f6, 21:41 f4; 3 Jan 12:41 f7, 19:03 f8 (2 slots free). Facebook 19:11 daily: 1 Jan guess the story, 2 Jan ताक़त/रफ़्तार question, 3 Jan f8, 4 Jan f7, 5 Jan f6, 6 Jan f5, 7 Jan f4 (3 slots free).
+- FOX FILM: as soon as film and Short are Public, use the free slots for both; on Facebook replace the 2 Jan question (edit_post) if the film is ready by then.
+- REFILL in the daily 19:03 run: check list_posts for status error, then top up Threads (3 a day, no story within 2 days) and Facebook (1 a day, no story within 3 days), always with new text; keep 2 slots free for new films.
+- Instagram: through Composio, no laptop.
+- YouTube: Buffer's connector also takes full films (regularVideo, up to 15 min) and Shorts, with privacy, madeForKids false, isAiGenerated true, category; no custom thumbnail. Suggested to the owner as the third channel (Chhoti Kahani only, never Epic Bharat). Upload Private, check, then Public. Thumbnail through Composio, or Studio when its quota is out. Related video still needs Studio.
