@@ -49,7 +49,7 @@
    "lines": [
     {
      "who": "narrator",
-     "say": "यह था भासुरक। भूख न हो, तब भी शिकार करता।"
+     "say": "यह था भासुरक। भूख न हो, तब भी शिकार करता था।"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Front view in misty early morning light: a huge realistic-proportioned Asiatic lion with pale-gold fur, a curly black mane and a broad nose walks slowly towards the camera between tall sal trees, eyes narrow, heavy steps. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
@@ -73,7 +73,7 @@
     },
     {
      "who": "deer",
-     "say": "महाराज, रोज़ एक जानवर ख़ुद आपके पास आएगा।"
+     "say": "महाराज, शिकार छोड़ दीजिए। रोज़ एक जानवर ख़ुद आ जाएगा।"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Wide shot in soft morning light in front of a dark rocky cave: a huge realistic-proportioned Asiatic lion with pale-gold fur, a curly black mane and a broad nose sits on a flat rock, while cartoon deer, cartoon monkeys, a cartoon peacock and cartoon wild boars stand low before him with bowed heads. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
@@ -124,7 +124,7 @@
    "lines": [
     {
      "who": "narrator",
-     "say": "रास्ते में एक पुराना कुआँ था। उसने झाँका, और रुक गया।"
+     "say": "रास्ते में एक पुराना कुआँ मिला। खरगोश ने झाँका... और ठिठक गया।"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Side view in bright midday light: a tiny snow-white cartoon rabbit with long pink-lined ears and big dark eyes stands on the rim of a wide old round stone well with a low mossy rim in a forest clearing and looks down into it. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
@@ -143,11 +143,11 @@
    "id": 11,
    "lines": [
     {
-     "who": "narrator",
-     "say": "वह मुस्कुराया... और वहीं धूप में बैठ गया।"
+     "who": "rabbit",
+     "say": "भूखा शेर सोचता कम है। थोड़ा इंतज़ार कराते हैं।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Medium shot in bright midday light: a tiny snow-white cartoon rabbit with long pink-lined ears and big dark eyes sits relaxed on the grass, leaning back against a wide old round stone well with a low mossy rim in a forest clearing, eyes closed, smiling. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Medium shot in bright midday light: a tiny snow-white cartoon rabbit with long pink-lined ears and big dark eyes sits relaxed on the grass, leaning back against a wide old round stone well with a low mossy rim in a forest clearing, looking up at the sky with a sly little smile. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 12,
@@ -185,7 +185,7 @@
    "lines": [
     {
      "who": "rabbit",
-     "say": "वह बोला... इस जंगल का राजा तो मैं हूँ!"
+     "say": "वह बोला... राजा तो मैं हूँ! यह भासुरक कौन होता है?"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Medium shot in hot afternoon light: a tiny snow-white cartoon rabbit with long pink-lined ears and big dark eyes stands upright in front of a dark rocky cave, chest puffed out proudly. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
@@ -216,7 +216,7 @@
    "lines": [
     {
      "who": "rabbit",
-     "say": "वह इसी के अंदर रहता है, महाराज। झाँककर देखिए।"
+     "say": "आपको आते देख वह इसमें छिप गया, महाराज! झाँककर देखिए।"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Medium shot in warm late afternoon light: a tiny snow-white cartoon rabbit with long pink-lined ears and big dark eyes stands on the rim of a wide old round stone well with a low mossy rim in a forest clearing looking down into it, while a huge realistic-proportioned Asiatic lion with pale-gold fur, a curly black mane and a broad nose stands behind him. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
@@ -246,7 +246,7 @@
    "lines": [
     {
      "who": "narrator",
-     "say": "ग़ुस्से में उसने छलाँग लगा दी... अपनी ही परछाईं पर!"
+     "say": "ग़ुस्से में वह अपनी ही परछाईं पर कूद पड़ा... और फिर कभी बाहर नहीं निकला।"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Wide shot in warm late afternoon light: a huge fountain of water splashes high out of a wide old round stone well with a low mossy rim in a forest clearing, while a tiny snow-white cartoon rabbit with long pink-lined ears and big dark eyes stands on the grass far from the well, watching. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
@@ -263,14 +263,14 @@
      "say": "अब किसी की बारी नहीं आएगी।"
     }
    ],
-   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Front view in golden evening light: a tiny snow-white cartoon rabbit with long pink-lined ears and big dark eyes walks out of the forest into a clearing with a calm smile, water drops on his fur. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Front view in golden evening light: a tiny snow-white cartoon rabbit with long pink-lined ears and big dark eyes walks out of the forest into a clearing with a calm smile, water drops on his fur, while cartoon deer, cartoon monkeys and a cartoon peacock wait there and look at him in surprise. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": 23,
    "lines": [
     {
      "who": "narrator",
-     "say": "सीख: ताक़त बड़ी हो सकती है। पर सूझ-बूझ उससे भी बड़ी है।"
+     "say": "इसीलिए पंचतंत्र कहता है... जिसके पास बुद्धि है, असली बल उसी के पास है।"
     }
    ],
    "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Wide shot in golden evening light in a forest clearing: a tiny snow-white cartoon rabbit with long pink-lined ears and big dark eyes rides happily on the back of a cartoon deer, while cartoon monkeys and a cartoon peacock dance around them. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
