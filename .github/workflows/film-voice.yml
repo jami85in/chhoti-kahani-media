@@ -30,15 +30,16 @@ jobs:
                   try:
                       c = edge_tts.Communicate(l["say"], v["voice"], rate=v["rate"], pitch=v["pitch"], boundary="WordBoundary")
                       words, audio = [], b""
-                      async for ch in c.stream():
+                      async with asyncio.timeout(25):  # the service sometimes hangs without an error
+                        async for ch in c.stream():
                           if ch["type"] == "audio": audio += ch["data"]
                           elif ch["type"] == "WordBoundary":
                               words.append([ch["offset"]/1e7, (ch["offset"]+ch["duration"])/1e7, ch["text"]])
                       if len(audio) > 2000 and words:
                           (out/f"{name}.mp3").write_bytes(audio)
                           json.dump(words, open(out/f"{name}.json", "w"), ensure_ascii=False)
-                          return
-                  except Exception as e: print(name, a, e)
+                          print(name, "ok", flush=True); return
+                  except Exception as e: print(name, a, type(e).__name__, e, flush=True)
                   await asyncio.sleep(5 + 5*a)
               raise SystemExit("voice failed " + name)
           async def main():
