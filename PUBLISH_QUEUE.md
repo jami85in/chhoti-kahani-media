@@ -18,10 +18,12 @@ f2 and f4 on Instagram still have the old background voices.
 REPEATS: never the identical file. Instagram's own page (creators.instagram.com/recommendations-and-Originality) says of identical content only the original is recommended; edited content counts as original. So a repeat = new opening shot, new hook text, new caption (or a scene cut from the full film). Order: f2 and f4 first (clean sound, new opening), then whichever had the most views (INSTAGRAM insights). One a day, a new Short takes the slot when there is one.
 Instagram check 31 Dec 18:20: 4 Reels, 419 people reached, 538 views, 11 interactions, 0 profile visits, 0 link taps, 0 followers. Film address added as a comment on the f9 Reel.
 
-# Threads (owner approved 31 Dec 18:54: sign in, first post, then ONE post a day)
-Account @chhotikahani.badiseekh1, signed in inside the built-in browser (tab on threads.com). Composio cannot post there without the owner's own Meta developer app.
-How: threads.com > click "What's new?" > dispatch a paste event with the text into the contenteditable > check the picture card > Post > open the profile and check it is there once.
-Text: one hook line, one question or promise, the सीख line, the YouTube link (new film, or a new Short whose film is not out). No "kids"/"बच्चों" wording. Do it right after the daily Reel; skip if the browser is offline and say so.
-FIRST open the profile: the owner sometimes posts himself; if today's post is there, skip (31 Dec: I posted a duplicate and had to delete it). Add the topic "Panchatantra" (the > + beside the name) like his post.
-Posted: 31 Dec film Ko2Ydm71gZc, by the owner, post DhnU8slI6ug
-Next: 1 Jan the fox film if Public, else Short triDKZsLYS4 (शेर और चूहा); then SPwR4mPemeo, 8bK-5szugGQ, AXy6jZi--Hc, NsDhmLfyI8E, DECIQQJ1WSk.
+# Threads (owner approved 31 Dec: THREE posts a day, repeats allowed)
+Account @chhotikahani.badiseekh1, signed in inside the built-in browser (threads.com). Composio cannot post there without the owner's own Meta developer app.
+Times (IST): 12:41, 19:03 (with the Reel), 21:41. Skip a slot, and say so, if the browser is offline.
+BEFORE EACH: open the profile and read the posts; the owner also posts himself. Do not repeat a story within 2 days, and never with the same text: new hook line and question every time.
+How: profile > "What's new?" > click "+ Community or topic" (660,326 on the 1280 frame) > type topic, wait 3 s, pick the first suggestion > dispatch a paste event with the text into the contenteditable, wait 6 s for the picture card > check text and topic > Post (1008,623) > reload the profile and check it is there once.
+Topics: "Hindi" is already used by people (first suggestion at y 381); "Panchatantra" and "Hindi Kahani" are new and unused. Try both kinds and compare views in Insights.
+Text: hook line, question, the सीख line, YouTube link. No "kids"/"बच्चों" wording. A new film or Short takes the next slot.
+Posted 31 Dec: pigeon film (by the owner), then fables 1, 2, 4 (Panchatantra), 5, 6, 7, 8 (Hindi). Fox (f10) waits for its film and Short to be Public on YouTube.
+Round 2 order: fox film as soon as Public; 1 Jan 12:41 a one-line moral with a question (no story repeat), 19:03 fable 1, 21:41 fable 5; 2 Jan fables 2, 6, 4; then 7, 8, pigeon Short _yGR5J1vSk8.
