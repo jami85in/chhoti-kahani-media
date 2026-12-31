@@ -177,7 +177,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 L = [f"Dialogue: 0,{ts(a)},{ts(b)},{sty},,0,0,{m},,{{\\fad(40,40)}}{c}" for a, b, c, sty, m in events]
 if LAND:
     L += [f"Dialogue: 2,{ts(title_at + .15)},{ts(title_at + 2.0)},Title,,0,0,0,,{{\\fad(200,250)\\pos({VW // 2},{int(VH * cut.get("title_y", .20))})}}{st['title']}",
-          f"Dialogue: 2,{ts(title_at + .15)},{ts(title_at + 2.0)},Sub,,0,0,0,,{{\\fad(200,250)\\pos({VW // 2},{int(VH * (cut.get("title_y", .20) + .15))})}}छोटी कहानी, बड़ी सीख",
+          f"Dialogue: 2,{ts(title_at + .15)},{ts(title_at + 2.0)},Sub,,0,0,0,,{{\\fad(200,250)\\pos({VW // 2},{int(VH * cut.get("sub_y", cut.get("title_y", .20) + .15))})}}छोटी कहानी, बड़ी सीख",
           f"Dialogue: 2,{ts(end_at + .2)},{ts(total - .1)},Sub,,0,0,0,,{{\\fad(300,300)\\pos({VW // 2},{int(VH * .16)})}}कहानी अच्छी लगी? चैनल को Subscribe कीजिए"]
 (tmp / "caps.ass").write_text(head + "\n".join(L) + "\n", encoding="utf-8")
 # ---------- sound (own pass)
