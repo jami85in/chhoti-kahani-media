@@ -98,3 +98,17 @@ inside the page from this public repo. Works, thumbnail included.
 2. Simplest thing that works: no new tool or script when an existing one does the job.
 3. Surgical: change only the clip, line or file that is wrong; never touch a finished film to tidy it.
 4. Goal first: write the pass test before starting, then check it. Clip: right animal, right action, right place, no stray parts. Film: three reviewers at 80 or more, 0% speech in the background, captions in time. Upload: Public, right title, thumbnail, link opens the film. Post: right account, there exactly once, link opens.
+
+## Look v2: what better AI films do that ours did not (31 Dec, studied from three posts the owner sent)
+Studied: "The Last Stone" by david_j_design (AI artist, captions name Higgsfield + Kling; 41 s, 21 shots, about 2 s each), a Hanuman story by yatharth.vani (31 s, one courtyard), a comedy by magicalaifun (42 s, twist ending, 249K views with the plainest look). Learn the craft only: never copy their characters, stories, sets or shots.
+Ours for comparison: pigeon film, 168 s, 28 detected cuts, about 6 s a shot; king's colour changes from shot to shot; mostly mid shots with the birds in a row.
+Rules for every film from fable7 on:
+1. PICTURES FIRST. Before any scene clip, fix one clean reference per character (full body + face) and one per place. Attach them to EVERY clip as references (the generator takes up to 6, "the same hare as in <Image 1>"). Waits are about 2x: accepted.
+2. ONE place, ONE light, 3-4 colours per film. Write the palette in story.json and repeat it word for word.
+3. Shot plan before prompts: each beat = wide, then face, then detail (hand, paw, eye, object). Never two shots of the same size in a row. Average shot 2-3 s in Shorts, 3-4 s in films: one 8 s clip gives two or three shots.
+4. Faces act: every character shot names ONE feeling and how it shows (ears drop, eyes widen). No line-ups facing the camera.
+5. Something physical changes across the film and returns at the end (stones thrown become a house). Story must work with the sound off.
+6. Final grade: one colour look over all clips, soft grain, same contrast.
+7. Hook: a question with a twist. The plainest video of the three had by far the most views.
+TEST: fable7 (hare and tortoise). Tonight's text-only clips are drafts and the source for the reference pictures; then make the first 6 scenes again with references and compare side by side (independent reviewers: consistency, faces, story with sound off). Adopt only if clearly better.
+Paid tools are NOT needed for the test. Kling's free plan excludes commercial use and has a watermark; Higgsfield's free plan has no monthly credits. Do not use either for the channel. No payments.
