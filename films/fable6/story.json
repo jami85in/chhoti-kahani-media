@@ -1,0 +1,230 @@
+{
+ "slug": "fable6",
+ "kind": "film",
+ "format": "landscape",
+ "title": "प्यासा कौआ",
+ "out": "Pyaasa_Kauaa_Full",
+ "source": "Aesop, Perry 390 (public domain), told in Indian schools. Own Hindi retelling; the sparrow and the falling pebble are our additions.",
+ "voices": {
+  "narrator": {
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "-3%",
+   "pitch": "+0Hz"
+  },
+  "crow": {
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "+4%",
+   "pitch": "+16Hz"
+  },
+  "sparrow": {
+   "voice": "hi-IN-SwaraNeural",
+   "rate": "+6%",
+   "pitch": "+38Hz"
+  }
+ },
+ "hook": {
+  "who": "narrator",
+  "say": "पानी सामने था... पर प्यास बुझाने का कोई रास्ता नहीं!",
+  "scene": 7
+ },
+ "scenes": [
+  {
+   "id": 1,
+   "chapter": "तपती दोपहर",
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "आसमान से जैसे आग बरस रही थी।"
+    }
+   ],
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Wide shot in harsh white midday sun: a dry golden Indian countryside with bare fields and a few small mud huts, hot air shimmering over the ground. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 2,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "तालाब सूख चुका था। कुएँ भी सूख चुके थे।"
+    }
+   ],
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Low wide shot in harsh midday sun: the dry bed of a village pond, covered with deep cracks, an old wooden boat lying on the cracked mud. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 3,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "और इसी धूप में उड़ रहा था एक कौआ... सुबह से प्यासा।"
+    }
+   ],
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Side tracking shot in harsh midday sun: a slim glossy black cartoon crow with a grey neck and big bright brown eyes flies slowly and tiredly over dry golden fields. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 4,
+   "lines": [
+    {
+     "who": "crow",
+     "say": "बस एक घूँट पानी... कहीं तो होगा।"
+    }
+   ],
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Close shot in harsh midday sun: a slim glossy black cartoon crow with a grey neck and big bright brown eyes sits on a bare dry branch, beak open, breathing hard, shoulders low. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 5,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "तभी दूर एक आँगन में, नीम के नीचे, कुछ दिखा।"
+    }
+   ],
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. High wide shot from above in bright midday sun: a sunny old village courtyard with pale mud walls, one green neem tree in the middle, and a big round reddish-brown clay water pot with an open mouth standing in its shade. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 6,
+   "chapter": "घड़े का पानी",
+   "lines": [
+    {
+     "who": "crow",
+     "say": "घड़ा! और इसमें पानी भी है!"
+    }
+   ],
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Medium shot in dappled neem shade in a sunny old village courtyard with pale mud walls: a slim glossy black cartoon crow with a grey neck and big bright brown eyes stands on the rim of a big round reddish-brown clay water pot with an open mouth and looks down into it with wide happy eyes. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 7,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "पर पानी बहुत नीचे था। चोंच वहाँ तक पहुँची ही नहीं।"
+    }
+   ],
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Side view in dappled neem shade: a slim glossy black cartoon crow with a grey neck and big bright brown eyes stands on the rim of a big round reddish-brown clay water pot with an open mouth, his whole head deep inside the pot, tail up, wings half open for balance. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 8,
+   "lines": [
+    {
+     "who": "sparrow",
+     "say": "रहने दो भाई। मैं सुबह से कोशिश कर रही हूँ।"
+    }
+   ],
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Close shot in dappled neem shade: a tiny round brown cartoon sparrow with a cream belly sits on a low pale mud wall and looks sadly to the side. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 9,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "कौए ने घड़े को धक्का दिया। घड़ा हिला तक नहीं।"
+    }
+   ],
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Low side view in dappled neem shade in a sunny old village courtyard with pale mud walls: a slim glossy black cartoon crow with a grey neck and big bright brown eyes leans his whole body against a big round reddish-brown clay water pot with an open mouth and pushes hard with his feet on the dusty ground; the heavy pot does not move. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 10,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "थककर वह दीवार पर जा बैठा। पानी पास था... और बहुत दूर भी।"
+    }
+   ],
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Wide shot in dappled neem shade in a sunny old village courtyard with pale mud walls: a slim glossy black cartoon crow with a grey neck and big bright brown eyes sits with drooping wings on a low pale mud wall, while a big round reddish-brown clay water pot with an open mouth stands on the ground just below him. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 11,
+   "chapter": "एक कंकड़",
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "तभी दीवार से एक कंकड़ लुढ़का... और सीधा घड़े में जा गिरा। छप!"
+    }
+   ],
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Close shot from above in bright afternoon light: one small grey pebble drops through the open mouth of a big round reddish-brown clay water pot with an open mouth into the water below, making a small splash. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 12,
+   "lines": [
+    {
+     "who": "crow",
+     "say": "रुको... पानी ज़रा-सा ऊपर आया क्या?"
+    }
+   ],
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Extreme close shot in bright afternoon light: the face of a slim glossy black cartoon crow with a grey neck and big bright brown eyes, head tilted, eyes slowly growing wide with a sudden idea. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 13,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "उसने एक कंकड़ उठाया, और घड़े में डाल दिया। फिर दूसरा।"
+    }
+   ],
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Medium shot in bright afternoon light in a sunny old village courtyard with pale mud walls: a slim glossy black cartoon crow with a grey neck and big bright brown eyes stands on the rim of a big round reddish-brown clay water pot with an open mouth and holds one small grey pebble in his beak above the open mouth of the pot. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 14,
+   "lines": [
+    {
+     "who": "sparrow",
+     "say": "कंकड़ों से? ऐसे तो शाम हो जाएगी!"
+    },
+    {
+     "who": "crow",
+     "say": "तो हो जाए।"
+    }
+   ],
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Medium shot in bright afternoon light in a sunny old village courtyard with pale mud walls: a tiny round brown cartoon sparrow with a cream belly sits on a low pale mud wall and stares in surprise at a slim glossy black cartoon crow with a grey neck and big bright brown eyes, who stands on the ground beside a few small grey pebbles. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 15,
+   "chapter": "बूँद-बूँद ऊपर",
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "एक कंकड़... एक और... और फिर एक और।"
+    }
+   ],
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Low close shot at ground level in warm late afternoon light: a slim glossy black cartoon crow with a grey neck and big bright brown eyes walks across the dusty ground of a village courtyard, carrying one small grey pebble in his beak. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 16,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "धूप ढलती गई। और पानी चढ़ता गया।"
+    }
+   ],
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Close shot from above in warm late afternoon light: a big round reddish-brown clay water pot with an open mouth, filled with small grey pebbles, clear water shining just below its rim, tiny ripples on the surface. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 17,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "और फिर... पानी उसकी चोंच तक आ पहुँचा।"
+    }
+   ],
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Close side view in golden evening light: a slim glossy black cartoon crow with a grey neck and big bright brown eyes stands on the rim of a big round reddish-brown clay water pot with an open mouth and dips his beak into clear water that reaches the rim. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 18,
+   "lines": [
+    {
+     "who": "crow",
+     "say": "आओ बहन, तुम भी पियो। पानी सबका है।"
+    }
+   ],
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Medium shot in golden evening light in a sunny old village courtyard with pale mud walls: a slim glossy black cartoon crow with a grey neck and big bright brown eyes and a tiny round brown cartoon sparrow with a cream belly stand on opposite sides of the rim of a big round reddish-brown clay water pot with an open mouth, filled to the rim with clear water, and look at each other happily. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": 19,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "बड़ी मुश्किल का रास्ता हमेशा बड़ा नहीं होता। कभी वह एक कंकड़ जितना छोटा होता है।"
+    }
+   ],
+   "prompt": "Wide 16:9 landscape video, 8 seconds, stylised 3D animated family film look, rich natural colours. Wide shot in soft orange evening light: a sunny old village courtyard with pale mud walls with one neem tree, many small birds sitting around a big round reddish-brown clay water pot with an open mouth and drinking, long shadows on the ground. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  }
+ ]
+}
