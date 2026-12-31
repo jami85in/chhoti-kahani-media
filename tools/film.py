@@ -122,8 +122,11 @@ def say(name, line, at, style="Cap", mv=0):
 # hook: cold open on the strongest shot with a spoken question
 if st.get("hook"):
     h, hc = st["hook"], cut.get("hook", {}); wd = json.load(open(W / "audio/hook.json", encoding="utf-8")); L = wd[-1][1] - wd[0][0]
-    d = q(L + 0.9); cp = clip_path(hc.get("clip", h["scene"])); say("hook", h, 0.25, "Hook")
-    picture(cp, hc.get("t0", 2.5), hc.get("t1"), d, hc, "hook"); amb.append((cp, hc.get("t0", 2.5), d, 0.0, hc.get("amb", 0.5))); t = d
+    d = q(L + 0.9); say("hook", h, 0.25, "Hook"); hs = hc.get("shots") or [hc]; used = 0; tw = sum(k.get("w", 1) for k in hs)
+    for j, k in enumerate(hs):
+        cp = clip_path(k.get("clip", h["scene"])); dd = q(d * k.get("w", 1) / tw) if j < len(hs) - 1 else q(d - used)
+        picture(cp, k.get("t0", 2.5), k.get("t1"), dd, k, f"hook{j}"); amb.append((cp, k.get("t0", 2.5), dd, used, k.get("amb", 0.5))); used += dd
+    t = d
 title_at = t
 for n, sid in enumerate(order):
     s, o = scenes[sid], cut.get("scenes", {}).get(str(sid), {})
@@ -199,5 +202,5 @@ ff("-i", tmp / "joined.mp4", "-i", tmp / "final.wav", "-filter_complex", f"[0:v]
 json.dump([[round(a, 3), round(b, 3), c, s_] for a, b, c, s_, _ in events], open(W / "out/events.json", "w"), ensure_ascii=False)
 srt = lambda t: f"{int(t // 3600):02d}:{int(t % 3600 // 60):02d}:{int(t % 60):02d},{int(t % 1 * 1000):03d}"
 (W / "out/captions_hi.srt").write_text("".join(f"{i + 1}\n{srt(a)} --> {srt(b)}\n{c}\n\n" for i, (a, b, c, *_ ) in enumerate(events)), encoding="utf-8")
-(W / "out/chapters.txt").write_text("".join(f"{int(a // 60)}:{int(a % 60):02d} {c}\n" for a, c in chapters), encoding="utf-8")
+(W / "out/chapters.txt").write_text("".join(f"{int(-(-a // 1) // 60)}:{int(-(-a // 1) % 60):02d} {c}\n" for a, c in chapters), encoding="utf-8")
 print(out, f"{total:.2f}s", len(events), "captions, shortest", round(min(e[1] - e[0] for e in events), 2), "| scenes end", round(end_at, 1))
