@@ -1,0 +1,41 @@
+name: sharpen clips
+# Real-ESRGAN (BSD-3) on clips of films/<slug>/clips.json, one machine per clip -> added to branch sharp-<slug>
+on:
+  workflow_dispatch:
+    inputs:
+      slug: { description: "folder under films/", default: "fable7" }
+      clips: { description: 'JSON list, e.g. ["R7_25","L7_hare"]', required: true }
+permissions: { contents: write }
+jobs:
+  clip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix: { clip: "${{ fromJSON(inputs.clips) }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - env: { SLUG: "${{ inputs.slug }}", C: "${{ matrix.clip }}" }
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
+          pip install -q numpy torch --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple
+          mkdir -p /tmp/w out
+          for m in realesr-general-x4v3 realesr-general-wdn-x4v3; do curl -fsSL --retry 4 -o /tmp/w/$m.pth https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/$m.pth; done
+          u=$(python3 -c "import json,sys;print(json.load(open(f'films/{sys.argv[1]}/clips.json'))[sys.argv[2]])" "$SLUG" "$C")
+          curl -fsSL --retry 4 -o /tmp/in.mp4 "$u"; python3 tools/sharpen.py /tmp/in.mp4 "out/$C.mp4"
+      - uses: actions/upload-artifact@v4
+        with: { name: "s-${{ matrix.clip }}", path: out/, retention-days: 2 }
+  collect:
+    needs: clip
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: "s-*", path: /tmp/new, merge-multiple: true }
+      - env: { SLUG: "${{ inputs.slug }}" }
+        run: |
+          git config user.name "chhoti-kahani-bot"; git config user.email "actions@users.noreply.github.com"
+          mkdir -p /tmp/all; git fetch -q --depth 1 origin sharp-$SLUG && git archive FETCH_HEAD | tar -x -C /tmp/all || true
+          cp /tmp/new/*.mp4 /tmp/all/; git checkout --orphan tmp && git rm -rfq . && git clean -fdq
+          cp -r /tmp/all/. . && git add -A && git commit -qm "sharpened clips" && git push -f origin HEAD:sharp-$SLUG
