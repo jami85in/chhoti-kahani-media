@@ -1,0 +1,28 @@
+name: sharpen test
+# Real-ESRGAN (BSD-3) on a few clips of films/<slug>/clips.json -> branch sharp-<slug>
+on:
+  workflow_dispatch:
+    inputs:
+      slug: { default: "fable7" }
+      clips: { default: "R7_25" }
+      seconds: { default: "4" }
+permissions: { contents: write }
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - env: { SLUG: "${{ inputs.slug }}", CLIPS: "${{ inputs.clips }}", SEC: "${{ inputs.seconds }}" }
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg > /dev/null
+          pip install -q numpy torch --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple
+          mkdir -p /tmp/w /tmp/in /tmp/out
+          for m in realesr-general-x4v3 realesr-general-wdn-x4v3; do curl -fsSL -o /tmp/w/$m.pth https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/$m.pth; done
+          for c in $CLIPS; do
+            u=$(python3 -c "import json,sys;print(json.load(open(f'films/{sys.argv[1]}/clips.json'))[sys.argv[2]])" "$SLUG" "$c")
+            curl -fsSL -o /tmp/in/$c.mp4 "$u"; python3 tools/sharpen.py /tmp/in/$c.mp4 /tmp/out/$c.mp4 $SEC
+          done
+          git config user.name "chhoti-kahani-bot"; git config user.email "actions@users.noreply.github.com"
+          git checkout --orphan tmp && git rm -rfq . && git clean -fdq
+          cp -r /tmp/out/. . && git add -A && git commit -qm "sharpened" && git push -f origin HEAD:sharp-$SLUG
