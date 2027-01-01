@@ -115,3 +115,10 @@ Paid tools are NOT needed for the test. Kling's free plan excludes commercial us
 8. REALISTIC from fable7 on (owner, 31 Dec 22:48): real animals, live-action camera look, not cartoon. Real Indian species keep their look between clips. Feelings through body language (ears, neck, pace), voices as narration over the picture, no clothes, no human poses. fable10 finishes in its old look.
 9. Say which side each animal stands on and which way it faces; one action; never list what must not look cartoon. Sleeping = crouched, chin on paws, never flat on the side (looks dead).
 10. A hero looking steeply up loses the pupils (blank white eyes) in most clips: film it from behind or from slightly above, or let it look sideways.
+
+## Audience (owner's decision, 1 Jan 2027 05:35; overrides every older "not made for kids" line)
+The stories are meant for children AND adults. YouTube calls that mixed audience, which must be set "Yes, it's made for kids". All 11 public videos switched and checked. Every new upload: VIDEO_MADE_FOR_KIDS_MFK. Effects: no comments, no notification bell, no personalised ads, no end screens or cards; Related video on Shorts still works. Words like बच्चों are allowed again when true.
+
+## Ideas taken from pedrambuilds/youtube-agent-skill (read 1 Jan, not installed, not run)
+1. Retention: once a video has enough views for a retention graph, note the seconds where viewers leave, read what was said and shown there, write the cause here, and change the next script.
+2. Outliers: compare a video with the usual views of its OWN channel, not with others. Use it to pick the next fables from Hindi story channels; borrow the topic's shape, never words or pictures.
