@@ -1,0 +1,136 @@
+{
+ "slug": "short7r",
+ "kind": "short",
+ "format": "portrait",
+ "title": "खरगोश और कछुआ",
+ "out": "Khargosh_aur_Kachhua_Short_realistic",
+ "source": "Aesop, Perry 226 (public domain), widely retold in India. Own Hindi retelling; the owl, the stream and the climb are our additions.",
+ "voices": {
+  "narrator": {
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "+0%",
+   "pitch": "+0Hz"
+  },
+  "hare": {
+   "voice": "hi-IN-SwaraNeural",
+   "rate": "+10%",
+   "pitch": "+22Hz"
+  },
+  "tortoise": {
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "-9%",
+   "pitch": "-22Hz"
+  },
+  "owl": {
+   "voice": "hi-IN-MadhurNeural",
+   "rate": "-4%",
+   "pitch": "+14Hz"
+  }
+ },
+ "hook": {
+  "who": "narrator",
+  "say": "कछुए ने सोते हुए खरगोश को जगाया क्यों नहीं?",
+  "scene": 7
+ },
+ "scenes": [
+  {
+   "id": 1,
+   "lines": [
+    {
+     "who": "hare",
+     "say": "मुझसे तेज़ तो हवा भी नहीं!"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "lines": [
+    {
+     "who": "tortoise",
+     "say": "तो मुझसे दौड़ लगा लो!"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "lines": [
+    {
+     "who": "owl",
+     "say": "तैयार? दौड़ो!"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "खरगोश पल भर में ओझल हो गया।"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "lines": [
+    {
+     "who": "hare",
+     "say": "कछुआ तो शाम तक आएगा। थोड़ा सो लेता हूँ।"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "कछुआ पहाड़ी चढ़ता रहा। एक क़दम... फिर एक और।"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "और रास्ते में दिखा, सोता हुआ खरगोश! जगा दे?"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "lines": [
+    {
+     "who": "tortoise",
+     "say": "नहीं। सोना उसका फ़ैसला है। मेरा काम है चलते रहना।"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "खरगोश की आँख खुली, तो शाम हो चुकी थी!"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "और पेड़ के नीचे... कछुआ पहले से खड़ा था।"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "lines": [
+    {
+     "who": "narrator",
+     "say": "जो चलता रहता है, वही जीतता है।"
+    }
+   ]
+  }
+ ]
+}
