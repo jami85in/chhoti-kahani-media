@@ -108,3 +108,6 @@ The ORIGINAL generator tab is still alive outside our tab group and runs the que
 - fable1: K1_cave2 good (t 2). K1_lion2 REJECTED (two lions overlap); K1_lion3 (text only, full body) running; refs point to it at t 2.
 - fable6 masters all good (crow, pot, spar, 10 at t 0.5). In W6_10 the pebble itself is not seen, only the ripples: W6_10b must show it.
 - Uploads from now: Made for kids = YES (see PLAYBOOK, Audience); realistic films: altered content = Yes.
+
+## State 1 Jan 07:30
+- fable7: cut.json + youtube.json + thumb.ass ready; rough cut watched, works (144 s). Missing clips R7_15b, 16b, 19, 22 (text only), 24 (refs), eye. R7_16 (both) rejected: flat ground. Sharpening of 26 clips running: workflow sharpen.yml run 53071940511 -> branch sharp-fable7 (L7_hare there is only 4 s: redo). Render film with sharpened clips: put them in /home/claude/films/fable7/clips_sharp and point clips/ there.
