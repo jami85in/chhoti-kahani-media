@@ -21,6 +21,7 @@ W = Path(sys.argv[sys.argv.index("--work") + 1]) if "--work" in sys.argv else Pa
 DRAFT = "--draft" in sys.argv
 st = json.load(open(SRC / "story.json", encoding="utf-8"))
 cut = json.load(open(SRC / "cut.json", encoding="utf-8")) if (SRC / "cut.json").exists() else {}
+KEEP = set(cut.get("keep", []))
 LAND = st.get("format", "landscape") == "landscape"
 VW, VH = (1920, 1080) if LAND else (1080, 1920)
 FPS, SR = 24, 44100
@@ -68,7 +69,7 @@ def chunks(say, words, maxc):
         while c:
             k = -(-width(c) // maxc)
             if k <= 1: out.append(c); break
-            goal = width(c) / k; i = min(range(1, len(c)), key=lambda i: abs(width(c[:i]) - goal) + 9 * (c[i][0].strip('।,!?') in TAIL_WORDS)); out.append(c[:i]); c = c[i:]
+            goal = width(c) / k; i = min(range(1, len(c)), key=lambda i: abs(width(c[:i]) - goal) + 9 * (c[i][0].strip('।,!?') in TAIL_WORDS | KEEP)); out.append(c[:i]); c = c[i:]
     merged = []
     for c in out:                                     # 3) a lone short word joins the piece before it when it fits
         if merged and len(c) == 1 and width(merged[-1] + c) <= maxc and merged[-1][-1][0][-1] not in "।!?": merged[-1] += c
