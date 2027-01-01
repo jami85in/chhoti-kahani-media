@@ -47,6 +47,9 @@ def fade(x, i=0.02, o=0.05):
     return x
 
 
+TAIL_WORDS = set("में भी से को का की के पर तक ने ही नहीं था थी थे है हैं गया गई गए".split())   # never open a caption line
+
+
 def chunks(say, words, maxc):
     """Caption pieces with exact times: break at punctuation or at maxc characters."""
     toks = [t for t in say.split() if any(c.isalnum() or '\u0900' <= c <= '\u097f' and c != '।' for c in t)]
@@ -65,7 +68,7 @@ def chunks(say, words, maxc):
         while c:
             k = -(-width(c) // maxc)
             if k <= 1: out.append(c); break
-            goal = width(c) / k; i = min(range(1, len(c)), key=lambda i: abs(width(c[:i]) - goal)); out.append(c[:i]); c = c[i:]
+            goal = width(c) / k; i = min(range(1, len(c)), key=lambda i: abs(width(c[:i]) - goal) + 9 * (c[i][0].strip('।,!?') in TAIL_WORDS)); out.append(c[:i]); c = c[i:]
     merged = []
     for c in out:                                     # 3) a lone short word joins the piece before it when it fits
         if merged and len(c) == 1 and width(merged[-1] + c) <= maxc and merged[-1][-1][0][-1] not in "।!?": merged[-1] += c
@@ -106,7 +109,7 @@ def picture(cp, t0, t1, d, o, name):
     if o.get("flip"): vf += ",hflip"
     if z != 1.0: vf += f",scale=iw*{z}:-2:flags=lanczos,crop={VW}:{VH}:(iw-{VW})*{o.get('zx', .5)}:(ih-{VH})*{o.get('zy', .5)}"
     if o.get("push"): vf += f",fps={FPS},scale={VW*2}:-2,zoompan=z='1+{o['push']}*on/{int(d*FPS)}':x='iw/2-iw/zoom/2':y='ih*{o.get('zy',.5)}-ih/zoom*{o.get('zy',.5)}':d=1:s={VW}x{VH}:fps={FPS}"
-    vf += ",unsharp=5:5:0.6:5:5:0.0" + ("," + o["grade"] if o.get("grade") else "") + (("," + o["vf"]) if o.get("vf") else "")
+    vf += f",unsharp=5:5:{cut.get('sharp', 0.6)}:5:5:0.0" + ("," + o["grade"] if o.get("grade") else "") + (("," + o["vf"]) if o.get("vf") else "")
     seg = tmp / f"{name}.mp4"
     ff("-ss", t0, "-i", cp, "-an", "-vf", vf + f",fps={FPS},format=yuv420p", "-t", f"{d:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-video_track_timescale", "12288", seg)
     segs.append(seg); return fac
@@ -156,7 +159,7 @@ events.sort()
 for k in range(len(events)):
     nxt = events[k + 1][0] if k + 1 < len(events) else end_at
     events[k][1] = min(max(events[k][1] + 0.25, events[k][0] + 0.7), nxt - 0.02)
-size, mv, hook, hmv = (102, 50, 132, 80) if LAND else (128, 520, 175, 1180)
+size, mv, hook, hmv = (cut.get("cap", 102), 50, 132, 80) if LAND else (128, 520, 175, 1180)
 head = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {VW}
@@ -169,7 +172,7 @@ Style: Cap,Poppins,{size},&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,10
 Style: Dlg,Poppins,{size},&H008CE6FF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,{5 if LAND else 10},2,2,90,90,{mv},1
 Style: Hook,Poppins,{hook},&H0040D8FF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,{8 if LAND else 11},4,2,80,80,{hmv},1
 Style: Title,Poppins,{170 if LAND else 190},&H0040D8FF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,11,5,5,60,60,0,1
-Style: Sub,Poppins,{84 if LAND else 70},&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,5,2,5,60,60,0,1
+Style: Sub,Poppins,{cut.get('sub', 84) if LAND else 70},&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,5,2,5,60,60,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
