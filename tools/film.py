@@ -204,9 +204,9 @@ m = json.loads(r[r.rindex("{"):r.rindex("}") + 1])
 ff("-i", tmp / "mix.wav", "-af", f"volume={-14.5 - float(m['input_i']):.2f}dB,alimiter=limit=0.82:attack=3:release=60:level=0", "-ar", SR, "-ac", 2, tmp / "final.wav")
 # ---------- picture + mux
 (tmp / "list.txt").write_text("".join(f"file '{s}'\n" for s in segs)); ff("-f", "concat", "-safe", 0, "-i", tmp / "list.txt", "-c", "copy", tmp / "joined.mp4")
-out = W / "out" / f"{st['out']}.mp4"; br = "3600k" if LAND else "4200k"
+out = W / "out" / f"{st['out']}.mp4"; br = cut.get("bitrate", "3600k" if LAND else "4200k")
 ff("-i", tmp / "joined.mp4", "-i", tmp / "final.wav", "-filter_complex", f"[0:v]ass={tmp}/caps.ass:fontsdir={FONTS},fade=t=out:st={total - .6:.3f}:d=0.6[v]", "-map", "[v]", "-map", "1:a", "-t", f"{total:.3f}",
-   "-c:v", "libx264", "-preset", "veryfast" if DRAFT else "medium", "-b:v", br, "-maxrate", "5500k", "-bufsize", "9000k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out)
+   "-c:v", "libx264", "-preset", "veryfast" if DRAFT else "medium", "-b:v", br, "-maxrate", f"{max(5500, int(br[:-1]) * 3 // 2)}k", "-bufsize", "12000k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out)
 json.dump([[round(a, 3), round(b, 3), c, s_] for a, b, c, s_, _ in events], open(W / "out/events.json", "w"), ensure_ascii=False)
 srt = lambda t: f"{int(t // 3600):02d}:{int(t % 3600 // 60):02d}:{int(t % 60):02d},{int(t % 1 * 1000):03d}"
 (W / "out/captions_hi.srt").write_text("".join(f"{i + 1}\n{srt(a)} --> {srt(b)}\n{c}\n\n" for i, (a, b, c, *_ ) in enumerate(events)), encoding="utf-8")
