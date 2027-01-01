@@ -188,26 +188,14 @@
    "scene": 19,
    "size": "face",
    "ori": "landscape",
-   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike skin and shell texture, natural animal movement, fine film grain, muted earthy colours of gold, grey stone and deep green. Close three-quarter front shot at ground level, camera moving slowly backwards. In a golden grassland on a rocky Deccan hillside, tall dry golden grass, flat grey rocks, a narrow dirt path, low deep-golden late-afternoon sunlight from behind, light dust in the air, the same tortoise as in <Image 1>, a real Indian star tortoise with a high domed dark shell, each raised plate marked with thin cream-yellow lines radiating from its centre, scaly yellowish-brown legs and small dark eyes, walks steadily forward, heading towards the right side of the frame, head held level, looking straight ahead. Only one tortoise. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
-   "refs": [
-    {
-     "id": "L7_tort",
-     "t": 2.2
-    }
-   ]
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike skin and shell texture, natural animal movement, fine film grain, muted earthy colours of gold, grey stone and deep green. Close three-quarter front shot at ground level, camera moving slowly backwards. In a golden grassland on a rocky Deccan hillside, tall dry golden grass, flat grey rocks, a narrow dirt path, low deep-golden late-afternoon sunlight from behind, light dust in the air, a real Indian star tortoise with a high domed dark shell, each raised plate marked with thin cream-yellow lines radiating from its centre, scaly yellowish-brown legs and small dark eyes, walks steadily forward, heading towards the right side of the frame, head held level, looking straight ahead. Only one tortoise. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": "R7_22",
    "scene": 22,
    "size": "detail",
    "ori": "landscape",
-   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike skin and shell texture, natural animal movement, fine film grain, muted earthy colours of gold, grey stone and deep green. Extreme close side shot at ground level, camera still. In low deep-golden late-afternoon sunlight from behind, light dust in the air, one scaly, clawed front foot of the same Indian star tortoise as in <Image 1> rises slowly and comes down on a thick grey root of an old mango tree, dry leaves around it. Only one tortoise. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
-   "refs": [
-    {
-     "id": "L7_tort",
-     "t": 2.2
-    }
-   ]
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike skin and shell texture, natural animal movement, fine film grain, muted earthy colours of gold, grey stone and deep green. Extreme close side shot at ground level, camera still. In low deep-golden late-afternoon sunlight from behind, light dust in the air, one scaly, clawed front foot of a real Indian star tortoise rises slowly and comes down on a thick grey root of an old mango tree, dry leaves around it. Only one tortoise. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": "R7_24",
@@ -231,13 +219,7 @@
    "scene": 18,
    "size": "detail",
    "ori": "landscape",
-   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike skin and shell texture, natural animal movement, fine film grain, muted earthy colours of gold, grey stone and deep green. Extreme close side shot of the head, camera still. In low deep-golden late-afternoon sunlight from behind, light dust in the air, the small dark eye of the same Indian star tortoise as in <Image 1> faces right and blinks slowly once, sunlight shining in the eye. Only one tortoise. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
-   "refs": [
-    {
-     "id": "L7_tort",
-     "t": 2.2
-    }
-   ]
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike skin and shell texture, natural animal movement, fine film grain, muted earthy colours of gold, grey stone and deep green. Extreme close side shot of the head, camera still. In low deep-golden late-afternoon sunlight from behind, light dust in the air, the scaly head of a real Indian star tortoise fills the frame, facing right; its small dark eye blinks slowly once, sunlight shining in the eye. Only one tortoise. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   },
   {
    "id": "R7_start",
@@ -259,6 +241,13 @@
    "size": "medium",
    "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of gold, grey stone and deep green. Medium shot, camera still. On a hilltop in a golden grassland on a rocky Deccan hillside, tall dry golden grass, flat grey rocks, a narrow dirt path, low deep-golden late-afternoon sunlight from behind, light dust in the air, one grey langur monkey with a black face sits on a flat rock under the branches of one old mango tree, facing left, and calls loudly with its mouth open. Only one monkey. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
    "ori": "landscape"
+  },
+  {
+   "id": "R7_16b",
+   "scene": 16,
+   "size": "close",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike skin and shell texture, natural animal movement, fine film grain, muted earthy colours of gold, grey stone and deep green. Side shot from a little distance, camera still, the ground itself rises steeply like stairs from the lower left corner to the upper right corner of the frame. In a golden grassland on a rocky Deccan hillside, tall dry golden grass, flat grey rocks, a narrow dirt path, soft bright midday sunlight, light haze, a real Indian star tortoise with a high domed dark shell, each raised plate marked with thin cream-yellow lines radiating from its centre, scaly yellowish-brown legs and small dark eyes, climbs slowly up this steep pile of stones from left to right, body tilted upwards, front legs reaching up onto the next stone, neck stretched forward. Only one tortoise. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
   }
  ],
  "order_text_only": [

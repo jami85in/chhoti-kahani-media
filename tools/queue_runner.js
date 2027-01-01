@@ -61,7 +61,7 @@
       if (!Q.items.length) return;
       if (left() === 0) return;                       // wait for the daily reset
       const it = Q.items[0], last = newest();
-      try { const ahead = await submit(it); Q.items.shift(); Q.wait = 0; Q.cur = { id: it.id, item: it, last, at: now(), ms: Date.now(), ahead }; Q.fails = 0; }
+      try { const ahead = await submit(it); Q.items.splice(Q.items.indexOf(it), 1); Q.wait = 0; Q.cur = { id: it.id, item: it, last, at: now(), ms: Date.now(), ahead }; Q.fails = 0; }
       catch (e) { Q.fails++; Q.err = it.id + ': ' + e; if (Q.fails >= 2) Q.stop = 'two failed submits: ' + Q.err; }
       save();
     } finally { Q.busy = false; }
