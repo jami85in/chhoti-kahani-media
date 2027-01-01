@@ -92,7 +92,7 @@ def drone(total):
     return (y / (np.abs(y).max() + 1e-9))[:int(total * SR)]
 
 
-MAXC = 38 if LAND else 17
+MAXC = 38 if LAND else cut.get('maxc', 17)
 order = cut.get("order") or [s["id"] for s in st["scenes"]]
 scenes = {s["id"]: s for s in st["scenes"]}
 voice, amb, events, segs, chapters = [], [], [], [], []
