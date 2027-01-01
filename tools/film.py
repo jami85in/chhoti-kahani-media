@@ -112,7 +112,7 @@ def picture(cp, t0, t1, d, o, name):
     if o.get("push"): vf += f",fps={FPS},scale={VW*2}:-2,zoompan=z='1+{o['push']}*on/{int(d*FPS)}':x='iw/2-iw/zoom/2':y='ih*{o.get('zy',.5)}-ih/zoom*{o.get('zy',.5)}':d=1:s={VW}x{VH}:fps={FPS}"
     vf += f",unsharp=5:5:{cut.get('sharp', 0.6)}:5:5:0.0" + ("," + o["grade"] if o.get("grade") else "") + (("," + o["vf"]) if o.get("vf") else "")
     seg = tmp / f"{name}.mp4"
-    ff("-ss", t0, "-i", cp, "-an", "-vf", vf + f",fps={FPS},format=yuv420p", "-t", f"{d:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-video_track_timescale", "12288", seg)
+    ff("-ss", t0, "-i", cp, "-an", "-vf", vf + f",fps={FPS},tpad=stop_mode=clone:stop=4,format=yuv420p", "-frames:v", round(d * FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-video_track_timescale", "12288", seg)
     segs.append(seg); return fac
 
 
