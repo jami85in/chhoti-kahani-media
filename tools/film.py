@@ -139,7 +139,7 @@ if st.get("hook"):
 title_at = t
 for n, sid in enumerate(order):
     s, o = scenes[sid], cut.get("scenes", {}).get(str(sid), {})
-    x = LEAD + (o.get("lead", 0)) + (1.9 if n == 0 else 0)
+    x = LEAD + (o.get("lead", 0)) + (1.9 if n == 0 and LAND else 0)
     for i, l in enumerate(s["lines"]):
         x += say(f"s{sid:02d}_{i + 1}", l, t + x, mv=o.get("mv", 0), cd=o.get("capdelay", 0.0) if i == 0 else 0.0) + GAP
     d = q(max(x - GAP + TAIL + o.get("tail", 0), o.get("min", 0)))
