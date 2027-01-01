@@ -101,3 +101,10 @@ The ORIGINAL generator tab is still alive outside our tab group and runs the que
 - fable7: also good R7_12, start, 21a, 21b, 23, 25 (17 of 32 in hand). fable1 masters good: K1_lion (face, t 5), K1_hare (t 1), K1_well (t 1). Redone: K1_lion2 (whole body), K1_cave2; old K1_cave rejected (stray animals, no opening).
 - fable6 realistic list ready (films/fable6/shots_v2.json, reviewed). Queue (81): K1_lion2 running, K1_cave2, W6 masters (crow, pot, spar, 10), rest of fable7, fable1, fable6.
 - Before the K1 and W6 clips with refs run: look at K1_lion2, K1_cave2, W6_pot, W6_crow, W6_spar, W6_10.
+
+## State 1 Jan 06:00
+- Sharpening (Real-ESRGAN realesr-general-x4v3, owner approved): tools/sharpen.py + workflow sharpen-test.yml -> branch sharp-<slug>. About 5 s per frame on a free runner, so one 2-minute film is about 4 h: split the used pieces over 10-20 jobs (strategy matrix). Sharpen clips BEFORE titles and captions are burned in.
+- fable7: L7_feet, L7_face, R7_pass, R7_call, R7_dust, R7_17 good (R7_17 walks left: mirror it in the edit). 11 clips left: R7_15, 02, 05, 06, 13, 14, 16, 19, 22, 24, eye.
+- fable1: K1_cave2 good (t 2). K1_lion2 REJECTED (two lions overlap); K1_lion3 (text only, full body) running; refs point to it at t 2.
+- fable6 masters all good (crow, pot, spar, 10 at t 0.5). In W6_10 the pebble itself is not seen, only the ripples: W6_10b must show it.
+- Uploads from now: Made for kids = YES (see PLAYBOOK, Audience); realistic films: altered content = Yes.
