@@ -22,6 +22,11 @@ Best Short so far: fable 9 (doves): no angle under 77, final scores 80-88. Why i
 ## Script
 - Real plot beats only; every action has a reason; if the king warns and then joins in, say why.
 - 14-18 Hindi words per 8 s clip (2.6 words a second). One idea per line. Dialogue beats narration.
+- SHORTS, before any clip is made (owner's yes, 1 Jan 2027): write all THREE hooks in the script: (1) picture hook: what
+  is seen in the first 3 seconds, (2) spoken hook: the first line said, (3) text hook: the words on screen. All three
+  point at the same event. If one is missing, the script is not ready for review.
+- SHORTS: the finished video is 55 seconds or less, hook and ending included. Measure the mp4 with ffprobe; if it is
+  longer, cut lines. Films are not affected.
 - Cheap first: have the SCRIPT and the PROMPTS reviewed by two cold reviewers before spending any clip.
   On the first film they found 10 script faults and 11 prompt faults for free.
 
