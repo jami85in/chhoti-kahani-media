@@ -118,3 +118,4 @@ The ORIGINAL generator tab is still alive outside our tab group and runs the que
 - NEXT: a new vertical realistic Short cut from this film (Instagram, Facebook, YouTube); then fable1 film when its clips are in.
 - fable1 clips good so far: K1_lion3, cave2, hare, well, birds, 03, 04b, 06, 06b, 21b, 22b, 23b, 15b, 01. Queue: 24 with references, then fable6.
 - Edit lessons: check every sleeping animal's eyes frame by frame; two heads close together merge; film.py now cuts by frame count (no sound drift), caption lines never open with में/भी/से...
+- 1 Jan 09:13: five Epic Bharat cinematic test clips (EB_*) were put at the FRONT of the generator queue; at the 10:20 check fetch them (not into this public repo's films: use the private repo's route or the CDN link), look at them and SEND them to the owner.

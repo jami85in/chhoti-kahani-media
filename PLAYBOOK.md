@@ -126,3 +126,8 @@ The stories are meant for children AND adults. YouTube calls that mixed audience
 ## Reference pictures: when they hurt (1 Jan)
 A tortoise clip with one reference starts as an exact copy of the reference frame: every shot is the same side walk (R7_05, 15, 16). Use references only when the shot is close to the reference's angle and pose, or to keep two animals together. For another angle, slope or an extreme close-up write the look in words only: the look stays the same and it is twice as fast.
 Queue: add items only while Q.cur is set (a clip is being made), else the runner may drop the new one.
+
+## From the channel TheVibeFounder | Bharat (105 of 114 Shorts read, descriptions only, 1 Jan)
+- Re-made Shorts on the same subject can beat the first: "3M brand in 30 days" 45K, later remake 294K. So remake our best stories with a new opening instead of only new stories.
+- Numbers and a named person or object in the title do best there (robot "780g" 456K, "744B on a laptop" 307K).
+- HyperFrames (Apache 2.0, HTML to video) for title cards or explainers; not needed for the animal films.
