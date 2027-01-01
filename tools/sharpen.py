@@ -1,8 +1,9 @@
-"""sharpen.py in.mp4 out.mp4 [seconds]   864x480 -> 1920x1080 with Real-ESRGAN's small photo/video model (realesr-general-x4v3), CPU only."""
+"""sharpen.py in.mp4 out.mp4 [seconds]   864x480 -> 1920x1080 (portrait: 480x864 -> 1080x1920) with Real-ESRGAN's small photo/video model (realesr-general-x4v3), CPU only."""
 import subprocess, sys, time
 import numpy as np, torch
 from torch import nn
-W, H = 864, 480
+d = [int(x) for x in subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", sys.argv[1]], text=True).strip().strip(",").split(",")]
+W, H, FIT = (864, 480, "scale=1944:1080:flags=lanczos,crop=1920:1080") if d[0] > d[1] else (480, 864, "scale=1080:1944:flags=lanczos,crop=1080:1920")
 
 
 class Net(nn.Module):
@@ -24,7 +25,7 @@ a, b = (torch.load(f"/tmp/w/{n}.pth", map_location="cpu", weights_only=True)["pa
 net = Net(); net.load_state_dict({k: 0.5 * a[k] + 0.5 * b[k] for k in a}); net.eval()
 src, out = sys.argv[1:3]; lim = ["-t", sys.argv[3]] if len(sys.argv) > 3 else []
 r = subprocess.Popen(["ffmpeg", "-v", "error", "-i", src, *lim, "-an", "-vf", f"scale={W}:{H}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
-w = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W*4}x{H*4}", "-r", "24", "-i", "-", "-vf", "scale=1944:1080:flags=lanczos,crop=1920:1080,format=yuv420p", "-c:v", "libx264", "-crf", "17", "-preset", "medium", out], stdin=subprocess.PIPE)
+w = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W*4}x{H*4}", "-r", "24", "-i", "-", "-vf", FIT + ",format=yuv420p", "-c:v", "libx264", "-crf", "17", "-preset", "medium", out], stdin=subprocess.PIPE)
 n, t = 0, time.time()
 with torch.inference_mode():
     while len(f := r.stdout.read(W * H * 3)) == W * H * 3:
