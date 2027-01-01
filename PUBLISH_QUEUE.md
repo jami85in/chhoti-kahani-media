@@ -130,3 +130,7 @@ The ORIGINAL generator tab is still alive outside our tab group and runs the que
 - YouTube: realistic hare and tortoise Short PUBLIC, C7vq5ymyRYU (independent review 86, PASS). Known small point: hare's eyes are shut when it says "thoda so leta hoon" (cut at 16.58 s, line starts 16.81 s).
 - Facebook Reel scheduled 9 Jan 19:11 (reels/f7_r2.mp4). Threads 4 Jan 12:41. Instagram: f2_r2 on 1 Jan 19:03, then f7_r2 on 2 Jan.
 - Studio tip: in the visibility box click Public, then Done TWICE (the box moves after the first click), then Save; done only when "Changes saved" shows.
+
+## State 1 Jan 19:10
+- Instagram: f2_r2 posted 19:05 (https://www.instagram.com/reel/Dhp66V3BpTX/). Totals: 10 Reels, 983 reached, 1,337 views, 1 profile visit, 0 taps, 0 followers. Best: lion and hare 194 views. Next: f7_r2 on 2 Jan 19:03 (is_ai_generated true, realistic film).
+- Buffer: no errors; Threads waiting until 4 Jan 12:41 (8 of 10 slots), Facebook until 9 Jan.
