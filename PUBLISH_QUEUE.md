@@ -125,3 +125,8 @@ The ORIGINAL generator tab is still alive outside our tab group and runs the que
 - IN PROGRESS: Short "hare and tortoise remake" films/short7r (story.json, cut.json, voices ready in branch film-audio-short7r, /home/claude/films/short7r/audio). Vertical clips V7_* are at the front of the generator queue: V7_hook good from 3.0 s (hare's eyes open before that; tortoise's head leaves at 4.6 s), V7_hook2 (tortoise stops and looks), boast, tort, owl, run, sleep, climb, face, race, win. Then: fetch_clips.sh short7r ..., check eyes and limbs, adjust cut.json, film.py short7r, sharpen, independent review, YouTube (Private then Public, made for kids yes, altered content yes, first description line = https://youtu.be/srOHUJdvzBg), then Instagram/Facebook slots.
 - fable1 sharpening of 22 clips started 10:46 (sharpen.yml -> branch sharp-fable1). K1_07, K1_08 in hand (07 good, 08 not looked at).
 - WAITING for the owner's yes: restore the Oracle blog's theme (Blogger blog 3823054739807060414, theme "Classic" holds only sample HTML; plan: download backup, apply Contempo Light, check posts show); Epic Bharat look.
+
+## State 1 Jan 13:45
+- YouTube: realistic hare and tortoise Short PUBLIC, C7vq5ymyRYU (independent review 86, PASS). Known small point: hare's eyes are shut when it says "thoda so leta hoon" (cut at 16.58 s, line starts 16.81 s).
+- Facebook Reel scheduled 9 Jan 19:11 (reels/f7_r2.mp4). Threads 4 Jan 12:41. Instagram: f2_r2 on 1 Jan 19:03, then f7_r2 on 2 Jan.
+- Studio tip: in the visibility box click Public, then Done TWICE (the box moves after the first click), then Save; done only when "Changes saved" shows.
