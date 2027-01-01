@@ -111,3 +111,10 @@ The ORIGINAL generator tab is still alive outside our tab group and runs the que
 
 ## State 1 Jan 07:30
 - fable7: cut.json + youtube.json + thumb.ass ready; rough cut watched, works (144 s). Missing clips R7_15b, 16b, 19, 22 (text only), 24 (refs), eye. R7_16 (both) rejected: flat ground. Sharpening of 26 clips running: workflow sharpen.yml run 53071940511 -> branch sharp-fable7 (L7_hare there is only 4 s: redo). Render film with sharpened clips: put them in /home/claude/films/fable7/clips_sharp and point clips/ there.
+
+## State 1 Jan 09:10 (overrides earlier fable7 lines)
+- HARE AND TORTOISE PUBLIC: https://youtu.be/srOHUJdvzBg (2:24, first realistic + sharpened film; made for kids yes, altered content yes). Review 74 FAIL -> ten fixes -> 84 and 88 PASS. Short AXy6jZi--Hc: film address on top of its description.
+- Threads 2 Jan 19:03 = this film; fable 6 (crow) moved to 3 Jan 12:41. Facebook Reel 2 Jan 19:11 (f7) now links to this film.
+- NEXT: a new vertical realistic Short cut from this film (Instagram, Facebook, YouTube); then fable1 film when its clips are in.
+- fable1 clips good so far: K1_lion3, cave2, hare, well, birds, 03, 04b, 06, 06b, 21b, 22b, 23b, 15b, 01. Queue: 24 with references, then fable6.
+- Edit lessons: check every sleeping animal's eyes frame by frame; two heads close together merge; film.py now cuts by frame count (no sound drift), caption lines never open with में/भी/से...

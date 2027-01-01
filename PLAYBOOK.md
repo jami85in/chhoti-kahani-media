@@ -117,7 +117,7 @@ Paid tools are NOT needed for the test. Kling's free plan excludes commercial us
 10. A hero looking steeply up loses the pupils (blank white eyes) in most clips: film it from behind or from slightly above, or let it look sideways.
 
 ## Audience (owner's decision, 1 Jan 2027 05:35; overrides every older "not made for kids" line)
-The stories are meant for children AND adults. YouTube calls that mixed audience, which must be set "Yes, it's made for kids". All 11 public videos switched and checked. Every new upload: VIDEO_MADE_FOR_KIDS_MFK. Effects: no comments, no notification bell, no personalised ads, no end screens or cards; Related video on Shorts still works. Words like बच्चों are allowed again when true.
+The stories are meant for children AND adults. YouTube calls that mixed audience, which must be set "Yes, it's made for kids". All 11 public videos switched and checked. Every new upload: VIDEO_MADE_FOR_KIDS_MFK. Effects: no comments, no notification bell, no personalised ads, no end screens or cards, and NO Related video on Shorts (Studio: 'disabled on videos made for children'; the old values stay stored but viewers do not see them). Instead: the film's address as first line of the Short's description. Words like बच्चों are allowed again when true.
 
 ## Ideas taken from pedrambuilds/youtube-agent-skill (read 1 Jan, not installed, not run)
 1. Retention: once a video has enough views for a retention graph, note the seconds where viewers leave, read what was said and shown there, write the cause here, and change the next script.
