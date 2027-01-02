@@ -150,3 +150,8 @@ The ORIGINAL generator tab is still alive outside our tab group and runs the que
 - CROW FILM (fable6, realistic, 1:48) uploaded 16:13: https://youtu.be/V4tj4FtU8dM, made for kids yes, altered content yes, goes Public by YouTube's own timer on 3 Jan 10:30 (one film a day). Independent review 80 FAIL -> fixed -> 88 PASS. Old crow Short: put the film's address on top after it is Public; then Threads and Facebook.
 - Scheduling in Studio: expand "Schedule", set the time, Schedule, then a second box "We're still checking" needs "Got it"; otherwise it stays a draft.
 - NEXT FILM fable5 (lion and mouse): script fixed after a cold review, voices on film-audio-fable5, 24 clips M5_* in the generator since 16:06.
+
+## State 2 Jan 19:15
+- Instagram f7_r2 posted 19:04 (https://www.instagram.com/reel/Dhsfr_iqfOn/). Totals before it: 1,168 reached, 1,566 views, 33 interactions, 1 profile visit. Best: croc r2 (edited repeat) 221 views in one day, lion and hare 196. Edited repeats work. Next: f1_r2 on 3 Jan 19:03.
+- Threads waiting until 5 Jan 12:41 (three question posts without links). Facebook until 9 Jan. No Buffer errors. Buffer also lists the YouTube channel (sees our uploads): possible upload route without the laptop, not tried.
+- fable5 clips M5_mouse net 11 13b 13c 16b 01: all good.
