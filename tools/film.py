@@ -137,7 +137,7 @@ if st.get("hook"):
         cp = clip_path(k.get("clip", h["scene"])); dd = q(d * k.get("w", 1) / tw) if j < len(hs) - 1 else q(d - used)
         picture(cp, k.get("t0", 2.5), k.get("t1"), dd, k, f"hook{j}"); amb.append((cp, k.get("t0", 2.5), dd, used, k.get("amb", 0.5), order[0])); used += dd
     t = d
-title_at = t; scene_at = {}
+title_at = t; scene_at = {"hook": 0.0}
 for n, sid in enumerate(order):
     s, o = scenes[sid], cut.get("scenes", {}).get(str(sid), {})
     x = LEAD + (o.get("lead", 0)) + (1.9 if n == 0 and LAND else 0)

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Our own sound effects, pure synthesis, no samples: roar, growl, splash. sfx.make(name, dur, seed) -> mono float array, peak 1."""
+"""Our own sound effects, pure synthesis, no samples: roar, growl, splash, plop. sfx.make(name, dur, seed) -> mono float array, peak 1."""
 import numpy as np
 SR = 44100
 
@@ -53,4 +53,14 @@ def splash(dur=2.6, seed=5):
     y *= np.minimum((dur - t) / .3, 1); y = _room(y, 1.1, .5, rng, .012); return y / np.abs(y).max()
 
 
-def make(name, dur=None, seed=None): return {"roar": roar, "growl": growl, "splash": splash}[name](**{k: v for k, v in (("dur", dur), ("seed", seed)) if v})
+def plop(dur=0.9, seed=7):
+    """Pebble into the water of a clay pot: short click, hollow drop whose pitch rises, small splash, pot echo."""
+    rng = np.random.default_rng(seed); n = int(dur * SR); t = np.arange(n) / SR
+    y = np.zeros(n)
+    for a, f, g, k in ((.0, 330, 1.0, 16), (.075, 520, .55, 22), (.16, 410, .3, 20)):      # main cavity and two after-drops
+        i = int(a * SR); q = t[:n - i]; y[i:] += g * np.sin(2 * np.pi * (f * q + f * 1.5 * np.minimum(q, .12) ** 2 * 2)) * np.exp(-q * k) * np.minimum(q / .004, 1)
+    w = _band(rng.standard_normal(n), [(200, -14), (900, 0), (3500, -3), (9000, -16), (20000, -40)]); y += .22 * w / w.std() * np.minimum(t / .008, 1) * np.exp(-t * 17)
+    y = _room(y, .55, .6, rng, .006); return y / np.abs(y).max()
+
+
+def make(name, dur=None, seed=None): return {"roar": roar, "growl": growl, "splash": splash, "plop": plop}[name](**{k: v for k, v in (("dur", dur), ("seed", seed)) if v})
