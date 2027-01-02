@@ -62,7 +62,7 @@ def chunks(say, words, maxc):
     phrases, cur = [], []
     for t, w in pairs:                                # 1) break at sentence ends and pauses, and at commas once the phrase is long enough
         cur.append((t, w))
-        if t[-1] in "।!?" or (t[-1] == ":" and width(cur) > 8) or t.endswith("...") or (t[-1] in ",;" and width(cur) > maxc * 0.3): phrases.append(cur); cur = []
+        if t[-1] in "।!?" or (t[-1] == ":" and width(cur) > 8) or t.endswith("...") or " ".join(x for x, _ in cur) in BREAKS or (t[-1] in ",;" and width(cur) > maxc * 0.3): phrases.append(cur); cur = []
     if cur: phrases.append(cur)
     out = []
     for c in phrases:                                 # 2) a phrase that is still too long is cut into even pieces, never leaving an orphan word
@@ -92,6 +92,7 @@ def drone(total):
     return (y / (np.abs(y).max() + 1e-9))[:int(total * SR)]
 
 
+BREAKS = set(cut.get("breaks", []))          # phrases after which a caption line must end
 MAXC = 38 if LAND else cut.get('maxc', 17)
 order = cut.get("order") or [s["id"] for s in st["scenes"]]
 scenes = {s["id"]: s for s in st["scenes"]}
@@ -110,7 +111,7 @@ def picture(cp, t0, t1, d, o, name):
     if o.get("flip"): vf += ",hflip"
     if z != 1.0: vf += f",scale=iw*{z}:-2:flags=lanczos,crop={VW}:{VH}:(iw-{VW})*{o.get('zx', .5)}:(ih-{VH})*{o.get('zy', .5)}"
     if o.get("push"): vf += f",fps={FPS},scale={VW*2}:-2,zoompan=z='1+{o['push']}*on/{int(d*FPS)}':x='iw/2-iw/zoom/2':y='ih*{o.get('zy',.5)}-ih/zoom*{o.get('zy',.5)}':d=1:s={VW}x{VH}:fps={FPS}"
-    vf += f",unsharp=5:5:{cut.get('sharp', 0.6)}:5:5:0.0" + ("," + o["grade"] if o.get("grade") else "") + (("," + o["vf"]) if o.get("vf") else "")
+    vf += f",unsharp=5:5:{cut.get('sharp', 0.6)}:5:5:0.0" + ("," + o["grade"] if o.get("grade") else "") + (f",noise=alls={cut['grain']}:allf=t" if cut.get("grain") else "") + (("," + o["vf"]) if o.get("vf") else "")
     seg = tmp / f"{name}.mp4"
     ff("-ss", t0, "-i", cp, "-an", "-vf", vf + f",fps={FPS},tpad=stop_mode=clone:stop=4,format=yuv420p", "-frames:v", round(d * FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-video_track_timescale", "12288", seg)
     segs.append(seg); return fac
@@ -136,7 +137,7 @@ if st.get("hook"):
         cp = clip_path(k.get("clip", h["scene"])); dd = q(d * k.get("w", 1) / tw) if j < len(hs) - 1 else q(d - used)
         picture(cp, k.get("t0", 2.5), k.get("t1"), dd, k, f"hook{j}"); amb.append((cp, k.get("t0", 2.5), dd, used, k.get("amb", 0.5), order[0])); used += dd
     t = d
-title_at = t
+title_at = t; scene_at = {}
 for n, sid in enumerate(order):
     s, o = scenes[sid], cut.get("scenes", {}).get(str(sid), {})
     x = LEAD + (o.get("lead", 0)) + (1.9 if n == 0 and LAND else 0)
@@ -148,12 +149,13 @@ for n, sid in enumerate(order):
         k = {**{a: b for a, b in o.items() if a not in ("shots", "t0", "t1", "zoom")}, **k}
         dd = q(d * k.get("w", 1) / tw) if j < len(shots) - 1 else q(d - used); cp = clip_path(k.get("clip", sid))
         picture(cp, k.get("t0", 0.0), k.get("t1"), dd, k, f"s{sid:02d}_{j}"); amb.append((cp, k.get("t0", 0.0), dd, t + used, k.get("amb", 0.22), sid)); used += dd
+    scene_at[sid] = t
     if s.get("chapter"): chapters.append((t if chapters else 0.0, s["chapter"]))
     t += d
 end_at = t; END = 0.0 if not LAND else 7.0
 if END:
     cp = clip_path(cut.get("scenes", {}).get(str(order[-1]), {}).get("clip", order[-1]))
-    picture(cp, max(0, probe(cp) - 2.5), None, END, {**{k: v for k, v in cut.get("scenes", {}).get(str(order[-1]), {}).items() if k in ("zoom", "zx", "zy", "grade")}, "vf": "gblur=sigma=18,eq=brightness=-0.08"}, "end"); amb.append((cp, 0, 7.0, t, 0.18, order[-1])); t += END
+    picture(cp, cut.get("end_t0", max(0, probe(cp) - 2.5)), None, END, {**{k: v for k, v in cut.get("scenes", {}).get(str(order[-1]), {}).items() if k in ("zoom", "zx", "zy", "grade")}, "vf": "gblur=sigma=18,eq=brightness=-0.08"}, "end"); amb.append((cp, 0, 7.0, t, 0.18, order[-1])); t += END
 total = t
 # ---------- captions
 events.sort()
@@ -182,7 +184,7 @@ L = [f"Dialogue: 0,{ts(a)},{ts(b)},{sty},,0,0,{m},,{{\\fad(40,40)}}{c}" for a, b
 if LAND:
     L += [f"Dialogue: 2,{ts(title_at + .15)},{ts(title_at + 2.0)},Title,,0,0,0,,{{\\fad(200,250)\\pos({VW // 2},{int(VH * cut.get("title_y", .20))})}}{st['title']}",
           f"Dialogue: 2,{ts(title_at + .15)},{ts(title_at + 2.0)},Sub,,0,0,0,,{{\\fad(200,250)\\pos({VW // 2},{int(VH * cut.get("sub_y", cut.get("title_y", .20) + .15))})}}छोटी कहानी, बड़ी सीख",
-          f"Dialogue: 2,{ts(end_at + .2)},{ts(total - .1)},Sub,,0,0,0,,{{\\fad(300,300)\\pos({VW // 2},{int(VH * .16)})}}कहानी अच्छी लगी? चैनल को Subscribe कीजिए"]
+          f"Dialogue: 2,{ts(end_at + .2)},{ts(total - .1)},Sub,,0,0,0,,{{\\fad(300,300)\\pos({VW // 2},{int(VH * .16)})\\fs{cut.get("end_size", cut.get("sub", 84))}}}कहानी अच्छी लगी? चैनल को Subscribe कीजिए"]
 (tmp / "caps.ass").write_text(head + "\n".join(L) + "\n", encoding="utf-8")
 # ---------- sound (own pass)
 N = int(total * SR); vo, am = np.zeros(N), np.zeros(N)
@@ -198,7 +200,11 @@ def breeze(total):
     return x * k
 am = breeze(total) * st.get("breeze", 0.011)
 env = np.convolve(np.abs(vo), np.ones(SR // 5) / (SR // 5), "same"); duck = 1 - 0.6 * np.clip(env / 0.03, 0, 1)
-back = am * duck + drone(total) * st.get("drone", 0.022)
+lift = np.interp(np.arange(N) / SR, [end_at - .5, end_at + 1], [1, cut.get("end_music", 1.0)])
+back = am * duck + drone(total) * st.get("drone", 0.022) * lift
+for e in cut.get("sfx", []):                         # our own synthesised effects (tools/sfx.py), ducked under the voice
+    import sfx
+    x = sfx.make(e["name"], e.get("dur"), e.get("seed")); b = np.zeros(N); put(b, x * e.get("gain", 0.3), scene_at[e["scene"]] + e["at"]); back += b * (1 - e.get("duck", 0.6) * np.clip(env / 0.03, 0, 1))
 mix = vo + back
 mix[-int(1.2 * SR):] *= np.linspace(1, 0, int(1.2 * SR)); mix *= min(1, 0.95 / np.abs(mix).max())
 with wave.open(str(tmp / "background_only.wav"), "wb") as f: f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes((np.clip(back, -1, 1) * 32767).astype("<i2").tobytes())
