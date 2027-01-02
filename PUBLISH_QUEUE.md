@@ -145,3 +145,8 @@ The ORIGINAL generator tab is still alive outside our tab group and runs the que
 - NEW tools/sfx.py: our own roar, growl, splash (synthesis, no samples, no clip sound). cut.json: "sfx", "breaks", "grain", "end", "end_title", "end_music".
 - REVIEW CHECK for every animal film: no visible private parts in any frame (zoom in), made-for-kids films have no end screen.
 - fable6 (crow): W6_01 01b 02 03 04 05 10b 14b 15 15b 16b 18b in; 12 left in the queue.
+
+## State 2 Jan 16:20
+- CROW FILM (fable6, realistic, 1:48) uploaded 16:13: https://youtu.be/V4tj4FtU8dM, made for kids yes, altered content yes, goes Public by YouTube's own timer on 3 Jan 10:30 (one film a day). Independent review 80 FAIL -> fixed -> 88 PASS. Old crow Short: put the film's address on top after it is Public; then Threads and Facebook.
+- Scheduling in Studio: expand "Schedule", set the time, Schedule, then a second box "We're still checking" needs "Got it"; otherwise it stays a draft.
+- NEXT FILM fable5 (lion and mouse): script fixed after a cold review, voices on film-audio-fable5, 24 clips M5_* in the generator since 16:06.
