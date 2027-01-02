@@ -152,7 +152,7 @@ for n, sid in enumerate(order):
     scene_at[sid] = t
     if s.get("chapter"): chapters.append((t if chapters else 0.0, s["chapter"]))
     t += d
-end_at = t; END = 0.0 if not LAND else 7.0
+end_at = t; END = 0.0 if not LAND else cut.get("end", 7.0)
 if END:
     cp = clip_path(cut.get("scenes", {}).get(str(order[-1]), {}).get("clip", order[-1]))
     picture(cp, cut.get("end_t0", max(0, probe(cp) - 2.5)), None, END, {**{k: v for k, v in cut.get("scenes", {}).get(str(order[-1]), {}).items() if k in ("zoom", "zx", "zy", "grade")}, "vf": "gblur=sigma=18,eq=brightness=-0.08"}, "end"); amb.append((cp, 0, 7.0, t, 0.18, order[-1])); t += END
@@ -184,7 +184,7 @@ L = [f"Dialogue: 0,{ts(a)},{ts(b)},{sty},,0,0,{m},,{{\\fad(40,40)}}{c}" for a, b
 if LAND:
     L += [f"Dialogue: 2,{ts(title_at + .15)},{ts(title_at + 2.0)},Title,,0,0,0,,{{\\fad(200,250)\\pos({VW // 2},{int(VH * cut.get("title_y", .20))})}}{st['title']}",
           f"Dialogue: 2,{ts(title_at + .15)},{ts(title_at + 2.0)},Sub,,0,0,0,,{{\\fad(200,250)\\pos({VW // 2},{int(VH * cut.get("sub_y", cut.get("title_y", .20) + .15))})}}छोटी कहानी, बड़ी सीख",
-          f"Dialogue: 2,{ts(end_at + .2)},{ts(total - .1)},Sub,,0,0,0,,{{\\fad(300,300)\\pos({VW // 2},{int(VH * .16)})\\fs{cut.get("end_size", cut.get("sub", 84))}}}कहानी अच्छी लगी? चैनल को Subscribe कीजिए"]
+          f"Dialogue: 2,{ts(end_at + .2)},{ts(total - .1)},Sub,,0,0,0,,{{\\fad(300,300)\\pos({VW // 2},{int(VH * .16)})\\fs{cut.get("end_size", cut.get("sub", 84))}}}कहानी अच्छी लगी? चैनल को Subscribe कीजिए"] + ([f"Dialogue: 2,{ts(end_at + .2)},{ts(total - .1)},Title,,0,0,0,,{{\\fad(300,300)\\pos({VW // 2},{int(VH * .5)})}}{cut['end_title']}"] if cut.get("end_title") else [])
 (tmp / "caps.ass").write_text(head + "\n".join(L) + "\n", encoding="utf-8")
 # ---------- sound (own pass)
 N = int(total * SR); vo, am = np.zeros(N), np.zeros(N)
