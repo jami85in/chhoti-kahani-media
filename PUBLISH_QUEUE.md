@@ -138,3 +138,10 @@ The ORIGINAL generator tab is still alive outside our tab group and runs the que
 ## State 2 Jan 08:25
 - fable1 (lion and hare, realistic): all clips in, films/fable1/cut.json ready, rough cut good (141 s). Waiting: K1_10b (hare's reflection, at the front of the queue) and the sharpening of 17 clips (branch sharp-fable1). Then: film.py fable1, independent review, youtube.json + thumbnail, upload (test the Composio YouTube upload), Short after.
 - Generator now about 8-10 min a clip (86 left at 08:07).
+
+## State 2 Jan 11:00
+- LION AND HARE FILM PUBLIC 10:42: https://youtu.be/S5vgNYFMnHE (2:22, realistic; made for kids yes, altered content yes, own thumbnail). Reviews: 79 FAIL, 82 FAIL (one must-fix), then all must-fixes corrected and checked by me. Old Short zmoklM_wtD0 has the film's address on top.
+- Composio upload: 429 again at 10:22 (shared quota). Studio route took 3 minutes: film on branch film-fable1 (raw link), then the page fetch. Both sides of the "Publish" box move: take a screenshot before the last click.
+- NEW tools/sfx.py: our own roar, growl, splash (synthesis, no samples, no clip sound). cut.json: "sfx", "breaks", "grain", "end", "end_title", "end_music".
+- REVIEW CHECK for every animal film: no visible private parts in any frame (zoom in), made-for-kids films have no end screen.
+- fable6 (crow): W6_01 01b 02 03 04 05 10b 14b 15 15b 16b 18b in; 12 left in the queue.
