@@ -1,0 +1,302 @@
+{
+ "note": "fable5 (lion and mouse), realistic look. Lion = K1_lion3 of fable1. Masters M5_mouse, M5_net first. Lion only as head, mane, front.",
+ "items": [
+  {
+   "id": "M5_mouse",
+   "scene": 2,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real tiny animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Close side shot at the animal's eye level, camera still. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, warm sunny midday light with soft patches of sun, a real tiny Indian field mouse with warm brown fur, a cream-white belly, big round ears, shiny black eyes, long whiskers and a thin tail sits on brown fallen leaves, body facing right, whole body in frame, then slowly turns its head towards the camera, whiskers moving. Only one mouse. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "M5_net",
+   "scene": 12,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one object, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. High side shot, camera still. On a bare brown forest floor with a few dry leaves, low golden evening light, one thick brown jute rope net with big square openings lies spread flat on the ground, every rope clearly visible, thick, frayed and worn. The net does not move. No animals. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "M5_01",
+   "scene": 1,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Side shot at ground level, camera slowly moving closer. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, warm sunny midday light with soft patches of sun, the same lion as in <Image 1>, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a broad smooth nose and amber eyes, lies fast asleep, chin resting on its front paws, eyes closed, head, mane and front paws fill the frame, its mane moves softly with each slow breath. Only one lion. Use the reference images only for the animals' look, not their background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_lion3",
+     "t": 2
+    }
+   ]
+  },
+  {
+   "id": "M5_02",
+   "scene": 2,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real tiny animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Close shot at ground level, camera still. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, warm sunny midday light with soft patches of sun, the same mouse as in <Image 1>, a real tiny Indian field mouse with warm brown fur, a cream-white belly, big round ears, shiny black eyes, long whiskers and a thin tail, runs in short quick steps between brown fallen leaves, stops, holds one small seed in its front paws and nibbles it. Only one mouse. Use the reference images only for the animals' look, not their background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "M5_mouse",
+     "t": 2
+    }
+   ]
+  },
+  {
+   "id": "M5_03",
+   "scene": 3,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real tiny animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Shot at ground level from behind the mouse, camera still. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, warm sunny midday light with soft patches of sun, the same mouse as in <Image 1>, a real tiny Indian field mouse with warm brown fur, a cream-white belly, big round ears, shiny black eyes, long whiskers and a thin tail, stands on its hind legs in the foreground and looks up at a soft golden-brown furry mound, out of focus, that fills the background and rises and falls very slowly. Only one mouse. Use the reference images only for the animals' look, not their background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "M5_mouse",
+     "t": 2
+    }
+   ]
+  },
+  {
+   "id": "M5_04",
+   "scene": 4,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, two real animals, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Extreme close shot, camera still. Warm sunny midday light with soft patches of sun, the same mouse as in <Image 2>, a real tiny Indian field mouse with warm brown fur, a cream-white belly, big round ears, shiny black eyes, long whiskers and a thin tail, climbs over the thick dark-brown and golden mane of the sleeping lion of <Image 1>, pushes through the long hair and stops on top, ears up. Only the mane and the mouse are visible. Only one mouse. Use the reference images only for the animals' look, not their background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_lion3",
+     "t": 2
+    },
+    {
+     "id": "M5_mouse",
+     "t": 2
+    }
+   ]
+  },
+  {
+   "id": "M5_05",
+   "scene": 5,
+   "size": "face",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Extreme close front shot of the face, camera still. Warm sunny midday light with soft patches of sun, the same lion as in <Image 1>, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a broad smooth nose and amber eyes, lies with its chin on the ground, eyes closed; then both amber eyes open slowly and look straight up. Only one lion. Use the reference images only for the animals' look, not their background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_lion3",
+     "t": 2
+    }
+   ]
+  },
+  {
+   "id": "M5_06",
+   "scene": 6,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, two real animals, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Low shot at ground level, camera still. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, warm sunny midday light with soft patches of sun, one huge tawny lion paw comes down softly on the leaves on the left, leaves fly up, and stops a hand's width in front of the same mouse as in <Image 1>, a real tiny Indian field mouse with warm brown fur, a cream-white belly, big round ears, shiny black eyes, long whiskers and a thin tail, which sits on the right, frozen, and looks up at it. Only the front paw and leg of the lion are in the picture. The mouse is not touched. One paw and one mouse only. Use the reference images only for the animals' look, not their background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "M5_mouse",
+     "t": 2
+    }
+   ]
+  },
+  {
+   "id": "M5_07",
+   "scene": 7,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, two real animals, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Low side shot at ground level, camera still. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, warm sunny midday light with soft patches of sun, on the left the big head of the same lion as in <Image 1>, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a broad smooth nose and amber eyes, lying with its chin low on the leaves, mouth closed, facing right. On the right the same mouse as in <Image 2>, a real tiny Indian field mouse with warm brown fur, a cream-white belly, big round ears, shiny black eyes, long whiskers and a thin tail, sits upright on its hind legs facing left, its two front paws held together at its chest, and looks up at the lion. A clear gap stays between them. Only the head, mane and front paws of the lion are in the picture. One lion and one mouse only. Use the reference images only for the animals' look, not their background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_lion3",
+     "t": 2
+    },
+    {
+     "id": "M5_mouse",
+     "t": 2
+    }
+   ]
+  },
+  {
+   "id": "M5_08",
+   "scene": 8,
+   "size": "face",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Close shot from slightly below, camera still. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, warm sunny midday light with soft patches of sun, the same lion as in <Image 1>, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a broad smooth nose and amber eyes, head and mane only, throws its head back, opens its mouth wide and closes it again, shaking its mane, as if laughing, eyes half closed, relaxed. Only one lion. Use the reference images only for the animals' look, not their background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_lion3",
+     "t": 2
+    }
+   ]
+  },
+  {
+   "id": "M5_09",
+   "scene": 9,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Close side shot, camera still. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, warm sunny midday light with soft patches of sun, the same lion as in <Image 1>, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a broad smooth nose and amber eyes, head, mane and front paws only, lying down, lifts one front paw slowly aside, lowers its head on its paws again and closes its eyes. Only one lion. Use the reference images only for the animals' look, not their background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_lion3",
+     "t": 2
+    }
+   ]
+  },
+  {
+   "id": "M5_10",
+   "scene": 10,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real tiny animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Low shot at ground level, camera still. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, warm sunny midday light with soft patches of sun, the same mouse as in <Image 1>, a real tiny Indian field mouse with warm brown fur, a cream-white belly, big round ears, shiny black eyes, long whiskers and a thin tail, runs away from the camera over brown leaves, stops once on a small root, looks back over its shoulder, then slips under the leaves and is gone. Only one mouse. Use the reference images only for the animals' look, not their background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "M5_mouse",
+     "t": 2
+    }
+   ]
+  },
+  {
+   "id": "M5_11",
+   "scene": 11,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Extreme close shot at ground level, camera still. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, low golden evening light, the two front paws of a tawny lion walk slowly through dry leaves from left to right; one paw presses down on a thick brown rope half hidden under the leaves, and the rope jerks tight. Only the front paws and lower front legs are in the picture. Only one lion. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "M5_12",
+   "scene": 12,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Front shot at eye level, camera still. On open bare ground with no trees near, low golden evening light, the same lion as in <Image 1>, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a broad smooth nose and amber eyes, lies on its belly facing the camera under one thick brown jute rope net with big square openings as in <Image 2>, which lies over its head, mane, shoulders and back like a heavy blanket; it pushes its head and front paws against the ropes, and the net holds. Its eyes are wide and tired. Only the front of the lion is visible. Only one lion, no injury. Use the reference images only for the animals' and the net's look, not their background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_lion3",
+     "t": 2
+    },
+    {
+     "id": "M5_net",
+     "t": 2
+    }
+   ]
+  },
+  {
+   "id": "M5_13",
+   "scene": 13,
+   "size": "face",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Close front shot of the head, camera still. On open bare ground, low golden evening light, the same lion as in <Image 1>, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a broad smooth nose and amber eyes, under the thick brown ropes of the net of <Image 2>, lifts its head and roars loudly with its mouth wide open, ropes pressed into its mane. Only one lion, no injury. Use the reference images only for the animals' and the net's look, not their background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_lion3",
+     "t": 2
+    },
+    {
+     "id": "M5_net",
+     "t": 2
+    }
+   ]
+  },
+  {
+   "id": "M5_13b",
+   "scene": 13,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, real birds and deer, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Wide shot, camera still. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, low golden evening light, a small herd of spotted deer lifts their heads at the same moment and runs away to the right, while a flock of dark birds bursts out of the tree tops. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "M5_14",
+   "scene": 14,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real tiny animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Close shot at ground level, camera moving along beside it. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, low golden evening light, the same mouse as in <Image 1>, a real tiny Indian field mouse with warm brown fur, a cream-white belly, big round ears, shiny black eyes, long whiskers and a thin tail, runs very fast from left to right over leaves and roots, ears back, tail stretched out. Only one mouse. Use the reference images only for the animals' look, not their background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "M5_mouse",
+     "t": 2
+    }
+   ]
+  },
+  {
+   "id": "M5_15",
+   "scene": 15,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, two real animals, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Low side shot at ground level, camera still. On open bare ground, low golden evening light, on the left the head of the same lion as in <Image 1>, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a broad smooth nose and amber eyes, lying flat on the ground under the thick brown ropes of a jute net, mouth closed, looking tired. On the right, outside the net, the same mouse as in <Image 2>, a real tiny Indian field mouse with warm brown fur, a cream-white belly, big round ears, shiny black eyes, long whiskers and a thin tail, stands upright on its hind legs facing left and puts one front paw on a rope. Only the head and mane of the lion are in the picture. One lion and one mouse only. Use the reference images only for the animals' look, not their background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_lion3",
+     "t": 2
+    },
+    {
+     "id": "M5_mouse",
+     "t": 2
+    }
+   ]
+  },
+  {
+   "id": "M5_16",
+   "scene": 16,
+   "size": "face",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real tiny animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Extreme close side shot, camera still. Low golden evening light, the same mouse as in <Image 1>, a real tiny Indian field mouse with warm brown fur, a cream-white belly, big round ears, shiny black eyes, long whiskers and a thin tail, holds one thick brown jute rope with both front paws and gnaws at it with quick small bites; single fibres snap one after another, and the rope gets thinner and thinner and breaks in two. Soft tawny fur, out of focus, behind it. Only one mouse. Use the reference images only for the animals' look, not their background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "M5_mouse",
+     "t": 2
+    }
+   ]
+  },
+  {
+   "id": "M5_16b",
+   "scene": 16,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one object, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Extreme close shot, camera still. Low golden evening light, one thick brown jute rope of a net is stretched tight across the picture against blurred tawny fur; its fibres are chewed almost through, the last fibres snap one by one, and the two ends spring apart. No animals' faces. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark."
+  },
+  {
+   "id": "M5_17",
+   "scene": 17,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, one real animal, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Front shot at eye level, camera still. On open bare ground at night, soft blue moonlight, a big full moon low behind it, the same lion as in <Image 1>, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a broad smooth nose and amber eyes, head, mane and front legs, rises slowly to its feet, and the loose brown rope net slides off its mane and shoulders down to the ground. Only the front of the lion is visible. Only one lion. Use the reference images only for the animals' look, not their background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_lion3",
+     "t": 2
+    }
+   ]
+  },
+  {
+   "id": "M5_18",
+   "scene": 18,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, two real animals, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Low side shot at ground level, camera still. On open bare ground at night, soft blue moonlight, on the left the head of the same lion as in <Image 1>, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a broad smooth nose and amber eyes, lowers itself gently down to the ground, mouth closed, facing right, until its nose is close to the same mouse as in <Image 2>, a real tiny Indian field mouse with warm brown fur, a cream-white belly, big round ears, shiny black eyes, long whiskers and a thin tail, which sits upright on the right facing left and looks up calmly. Both stay still, breath visible. Only the head and mane of the lion are in the picture. One lion and one mouse only. Use the reference images only for the animals' look, not their background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_lion3",
+     "t": 2
+    },
+    {
+     "id": "M5_mouse",
+     "t": 2
+    }
+   ]
+  },
+  {
+   "id": "M5_19",
+   "scene": 19,
+   "size": "mid",
+   "ori": "landscape",
+   "prompt": "Wide 16:9 landscape video, 8 seconds. Photorealistic live-action wildlife film, two real animals, filmed on a 35mm cinema camera, shallow depth of field, lifelike fur texture, natural animal movement, fine film grain, muted earthy colours of forest green, brown earth and pale gold. Side shot, camera slowly moving back. In an open dry teak forest with tall straight trunks, brown fallen leaves and patches of green undergrowth, soft golden early-morning light, the same lion as in <Image 1>, a real male Asiatic lion with tawny sandy fur, a short dark-brown and golden mane that leaves the ears visible, a broad smooth nose and amber eyes, lies relaxed with its head up, seen from the front, front paws stretched out, and the same mouse as in <Image 2>, a real tiny Indian field mouse with warm brown fur, a cream-white belly, big round ears, shiny black eyes, long whiskers and a thin tail, sits on top of its front paw. Both look at the rising sun on the right. One lion and one mouse only. Use the reference images only for the animals' look, not their background. No people. Natural ambient sounds only, no speech, no narration, no music, no text, no subtitles, no logo, no watermark.",
+   "refs": [
+    {
+     "id": "K1_lion3",
+     "t": 2
+    },
+    {
+     "id": "M5_mouse",
+     "t": 2
+    }
+   ]
+  }
+ ]
+}
