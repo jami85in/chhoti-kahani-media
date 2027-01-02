@@ -134,3 +134,7 @@ The ORIGINAL generator tab is still alive outside our tab group and runs the que
 ## State 1 Jan 19:10
 - Instagram: f2_r2 posted 19:05 (https://www.instagram.com/reel/Dhp66V3BpTX/). Totals: 10 Reels, 983 reached, 1,337 views, 1 profile visit, 0 taps, 0 followers. Best: lion and hare 194 views. Next: f7_r2 on 2 Jan 19:03 (is_ai_generated true, realistic film).
 - Buffer: no errors; Threads waiting until 4 Jan 12:41 (8 of 10 slots), Facebook until 9 Jan.
+
+## State 2 Jan 08:25
+- fable1 (lion and hare, realistic): all clips in, films/fable1/cut.json ready, rough cut good (141 s). Waiting: K1_10b (hare's reflection, at the front of the queue) and the sharpening of 17 clips (branch sharp-fable1). Then: film.py fable1, independent review, youtube.json + thumbnail, upload (test the Composio YouTube upload), Short after.
+- Generator now about 8-10 min a clip (86 left at 08:07).
